@@ -1,0 +1,129 @@
+2026-11-29 21:06:10 CT | STATUS   | Bot started pid=2234 PAPER mode, start balance $70.00, liquidity floor $15k, window 2026-11-29T21:05:10 -> 2026-11-29T21:26:10 CT
+2026-11-29 21:06:10 CT | HEARTBEAT | alive pid=2234 up 0 min | cycles=0 last_scan=None | open=0 cash=$70.00 equity=$70.00 | status=RUNNING | gaps so far=0
+2026-11-29 21:06:21 CT | FILTERED | SPCX (SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb) UNIVERSE: pair age 4091.2h > 6h
+2026-11-29 21:06:21 CT | FILTERED | KMNO (KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS) UNIVERSE: pair age 18736.8h > 6h
+2026-11-29 21:06:21 CT | FILTERED | DADDY (4Cnk9EPnW5ixfLZatCPJjDB1PUtcRpVVgTQukm9epump) UNIVERSE: pair age 21678.8h > 6h
+2026-11-29 21:06:21 CT | FILTERED | HYPE (98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g) UNIVERSE: pair age 9588.8h > 6h
+2026-11-29 21:06:21 CT | FILTERED | BRUH (PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump) UNIVERSE: pair age 550.6h > 6h
+2026-11-29 21:06:21 CT | FILTERED | mihao (4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump) UNIVERSE: pair age 850.4h > 6h
+2026-11-29 21:06:22 CT | FILTERED | AVREN (3DQ2gKpyHQsn2sddJgGyxkTsxGmkUCrt8jYRRQn4uMHV) UNIVERSE: RugCheck report unavailable -> cannot verify mint/freeze/LP/holders, skip
+2026-11-29 21:06:22 CT | FILTERED | KarenBench (6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump) UNIVERSE: pair age 28.5h > 6h
+2026-11-29 21:06:22 CT | FILTERED | SKHY (HXpPD3iYTv2UFG7dVg9GJYjkxMdGPXTsu9a1RyMSSEPd) UNIVERSE: RugCheck report unavailable -> cannot verify mint/freeze/LP/holders, skip
+2026-11-29 21:06:23 CT | FILTERED | TikTok (ED1NxXcAp2uJVHF9y9TkPLa23zUbx1gFh1EPS8bgWygn) UNIVERSE: RugCheck report unavailable -> cannot verify mint/freeze/LP/holders, skip
+2026-11-29 21:06:24 CT | FILTERED | JINGWA (8jLrV3M5h3RyM1JG2MmCmkVxVxbjBVWYvLsDDpDaiQG) UNIVERSE: RugCheck report unavailable -> cannot verify mint/freeze/LP/holders, skip
+2026-11-29 21:06:24 CT | FILTERED | Dogetimus (7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump) UNIVERSE: 5m volume $5,926 < $25k (liq $128,483)
+2026-11-29 21:06:24 CT | FILTERED | JINGWA (MR15c1PqX4bmcvYYAcPAwc682HrKYjakfyti3NbtwV3) UNIVERSE: RugCheck report unavailable -> cannot verify mint/freeze/LP/holders, skip
+2026-11-29 21:06:25 CT | FILTERED | JINGWA (MXWjaY6CpyNsp8d1jHcpBgdHcxEF9iisserZU9nZbpR) UNIVERSE: RugCheck report unavailable -> cannot verify mint/freeze/LP/holders, skip
+2026-11-29 21:06:25 CT | FILTERED | STEADY (AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT) UNIVERSE: pair age 51.0h > 6h
+2026-11-29 21:06:25 CT | FILTERED | TRUMP (6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN) UNIVERSE: pair age 16331.2h > 6h
+2026-11-29 21:06:25 CT | FILTERED | MoonBoy (GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump) UNIVERSE: pair age 54.5h > 6h
+2026-11-29 21:06:25 CT | FILTERED | Fortnite2 (Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw) UNIVERSE: pair age 27.8h > 6h
+2026-11-29 21:06:25 CT | FILTERED | DIGS (9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump) UNIVERSE: pair age 782.6h > 6h
+2026-11-29 21:06:25 CT | FILTERED | PumpMas (EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump) UNIVERSE: pair age 366.1h > 6h
+2026-11-29 21:06:25 CT | FILTERED | XRP1000 (BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump) UNIVERSE: pair age 31.3h > 6h
+2026-11-29 21:06:25 CT | FILTERED | fuck (4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump) UNIVERSE: 5m volume $2,241 < $25k (liq $30,244)
+2026-11-29 21:06:25 CT | FILTERED | PNC (AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump) UNIVERSE: 5m volume $20,861 < $25k (liq $30,118)
+2026-11-29 21:06:26 CT | FILTERED | TikTok (2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK) UNIVERSE: RugCheck report unavailable -> cannot verify mint/freeze/LP/holders, skip
+2026-11-29 21:06:26 CT | FILTERED | DELTA (FBh7rNk63RD5FQz8bdgURVXoSqyY4voJtnT6hfUu8WCq) UNIVERSE: 5m volume $1,379 < $25k (liq $29,673)
+2026-11-29 21:06:26 CT | FILTERED | Peepleware (9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump) UNIVERSE: 5m volume $10,420 < $25k (liq $23,910)
+2026-11-29 21:06:26 CT | FILTERED | SBB (eyQ3pBUJrM4nUzNQqoY6yoGvjDyJFGEtDinvibncSBB) UNIVERSE: 5m volume $3,882 < $25k (liq $22,465)
+2026-11-29 21:06:26 CT | FILTERED | HEPE (HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump) UNIVERSE: RugCheck report unavailable -> cannot verify mint/freeze/LP/holders, skip
+2026-11-29 21:06:26 CT | FILTERED | MOSTO (RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump) UNIVERSE: pair age 67.1h > 6h
+2026-11-29 21:06:26 CT | FILTERED | SOLBRO (FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump) UNIVERSE: pair age 6.5h > 6h
+2026-11-29 21:06:26 CT | FILTERED | Split (HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump) UNIVERSE: pair age 58.0h > 6h
+2026-11-29 21:06:26 CT | FILTERED | Cooke (GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump) UNIVERSE: pair age 27.9h > 6h
+2026-11-29 21:06:26 CT | FILTERED | Instagram  (6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump) UNIVERSE: 5m volume $12,242 < $25k (liq $17,469)
+2026-11-29 21:06:26 CT | FILTERED | HODL (6roVXGp6izrreewkZNbuAd5yZrzwLfX4Zmyh1U5nLeEp) UNIVERSE: pair age 1438.1h > 6h
+2026-11-29 21:06:27 CT | FILTERED | SOCIAL (J5ZCZtN4HUPDZutJTqnQvhK9jX7mpMkWTWyCJhC8Kgw8) UNIVERSE: RugCheck report unavailable -> cannot verify mint/freeze/LP/holders, skip
+2026-11-29 21:06:27 CT | FILTERED | AURA (AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe) UNIVERSE: pair age 6.9h > 6h
+2026-11-29 21:06:27 CT | FILTERED | HarryBōlz (EHJMZdc43u4dcQ9uDcUv5VuB9podCoPhx8PDtByzpump) UNIVERSE: pair age 2383.1h > 6h
+2026-11-29 21:06:27 CT | FILTERED | DRAKE (Ef762wN5dESWVoxpme57gBhJYXgL5mcsfmQLLiHcpump) UNIVERSE: liquidity $10,471 < $15k
+2026-11-29 21:06:27 CT | FILTERED | ELF (3Ua7gFgKKLUNZy7rKeMXECRvHVVkJTjKS8kdiwp6pump) UNIVERSE: liquidity $10,281 < $15k
+2026-11-29 21:06:27 CT | FILTERED | SANTA (34WzfPysegNWGzYRSUV49SfwHFiwsHpRRK173Psrpump) UNIVERSE: pair age 20.7h > 6h
+2026-11-29 21:06:27 CT | FILTERED | TOYS (CMfGCUAbxAQsxJXPYJKK8cyPS91DXUXSajtmRSAfpump) UNIVERSE: liquidity $7,016 < $15k
+2026-11-29 21:06:27 CT | FILTERED | ROCKET (6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump) UNIVERSE: pair age 207.4h > 6h
+2026-11-29 21:06:27 CT | FILTERED | 30 (9gkkMxxfz6Xyj8a2Sj98cJgMMS1Por8z3ou59ghRpump) UNIVERSE: liquidity $4,951 < $15k
+2026-11-29 21:06:27 CT | FILTERED | Pingu (FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump) UNIVERSE: pair age 140.1h > 6h
+2026-11-29 21:06:27 CT | FILTERED | Herd (8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump) UNIVERSE: liquidity $4,413 < $15k
+2026-11-29 21:06:27 CT | FILTERED | GPU (DT5hmUppUXvcziVxoAkLk6sjNJU8G9fqyXmGPx75pump) UNIVERSE: pair age 40.1h > 6h
+2026-11-29 21:06:27 CT | FILTERED | ben (28L3dMxHoqXeENe9EMqVwGXThuuQJWYEGt2CeWuSpump) UNIVERSE: liquidity $2,205 < $15k
+2026-11-29 21:06:27 CT | FILTERED | MemeGuys (5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump) UNIVERSE: pair age 23.6h > 6h
+2026-11-29 21:06:27 CT | FILTERED | MIM (4nTd5yajwEZxmQ9KBWBBScpcEoo6r4SX6gymRWnipump) UNIVERSE: liquidity $1,603 < $15k
+2026-11-29 21:06:27 CT | FILTERED | Anthropic (GhDXG9RC5PFzWESPmpy19J7zHE7KbQ6J3vzqdzxgpump) UNIVERSE: liquidity $1,407 < $15k
+2026-11-29 21:06:27 CT | FILTERED | Macca (F5j564NUm4UwEML4nsaWyW2ktHqDjSDWqQ685GZBpump) UNIVERSE: liquidity $21 < $15k
+2026-11-29 21:06:27 CT | FILTERED | Peepleware (62Z1evWSoEzsk3fqzZ4NegfzBaph9eh7Xn23x1RCNqRN) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | $STNICK (AQFiiZLF6PrV4C2bLKjP953jqgSEzH3yFhGcuZt9pump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | ALICE (93kWMeM85ZhUF7tnwMcdhUbmCiuxwgbeZ5n3ZTwypump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | WIFRINGS (2dcceYSJ5v1jhHyE1pM7eHTVkZC3cBwh7vC2vWmgtT2g) UNIVERSE: pair age 52.6h > 6h
+2026-11-29 21:06:27 CT | FILTERED | X (8Z4xgU5Tx4s4DuhjUZMEJJVxYUJ2XWd8QSyCKJazfu7G) UNIVERSE: pair age 128.5h > 6h
+2026-11-29 21:06:27 CT | FILTERED | CHRISTMAS (Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | BELLS (HSmVCgRGrK4A1ADrzzFUkczJBP2JrWrUXsB1YzzSpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | DIRTYCOIN (6BFK6Jn5s9KaPEvwM6yKpA1dq2G1seMaRAAZH1iupump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | lolcoin (2xg3of6DLQToC7BtEvJmqskNijbPNCQCDvHyzwuspump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | dawg (CCuDY3x45aCQsSrGaEGQRZ3nVgbqxq9LUBUbshBRpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | TUNDRAVES (9qZrHqZQyLQ4maNW419R5mNSz8LFZDWubypiDJRipump) UNIVERSE: pair age 266.4h > 6h
+2026-11-29 21:06:27 CT | FILTERED | HUTTER (pvyZoi8epxDMMLP8sUovfpDD8ZLQqukQC41xRzpRiZE) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | LUNARIANS (HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump) UNIVERSE: pair age 118.1h > 6h
+2026-11-29 21:06:27 CT | FILTERED | Fernanda (Bt7mToUwMb2byNt7znrvotP5zM6XFXoW1nWAr9G3pump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | CHADEX (2pzAL1WFNu6MJApbu5fQv1fzjbyoHNVUdFJ3Sgikpump) UNIVERSE: pair age 12.2h > 6h
+2026-11-29 21:06:27 CT | FILTERED | ECLYON (9pZAm3rRzeQQiGrBdcLaQqjYaM1yRNjFtWrw7FpKpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | MEDUSA (EGDvFynTkZzq4XN5hVMd4WrbPDTZafvhMbmqf6SSpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | FRENZY (5Em1TLkH2PNooHTM4VmW12fCY8W1MC8rrB9GcLM9pump) UNIVERSE: pair age 8.1h > 6h
+2026-11-29 21:06:27 CT | FILTERED | CHEESEBALL (28KXiRnu15osVQCoLapCu92s5SNjAFCntLiuxccxpump) UNIVERSE: pair age 10.6h > 6h
+2026-11-29 21:06:27 CT | FILTERED | $Fusion (EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump) UNIVERSE: pair age 131.4h > 6h
+2026-11-29 21:06:27 CT | FILTERED | XMAS (9nBjn9KdRseJSEAMXA9DayZy8LCaw8V44vdVqZcmpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | SI (8d5nvtUXtsMxLuCfhzY55kXS3jJ89x5LiZXqeZMk2GqQ) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | SOLPEPE (GqaSkauEsnHxxtCPc61vM4W8gMcJQszWpQoAFExEpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | $AURA (H9m1zFiU8fK7NXNM44utv2iRyDSFC4M3XQfR6A1Xpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | Nstagrams (CqvDj9pZtmxreNhSKyrXfaoqZeTr2LdPv5V1uHbZpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | LimeWire (6BiYNR58eygoYXP63frZufmGHb4wCtoDdKjnBBhupump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | SNAPCOIN (CRLdS2zafRDNB9xQtt8Av9BUYNp6S6weWocYxEjppump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | Fox (5ETcSFqBqYxGLLDJEpiB58dv2QFJNV1c6z8g3RCMpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | INUX (7rcvLgb8E1ZaSXy3xFXqz68ZJzPZCWzAxwps7TU3pump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | uinhim (871uqscGpNUuYEKxAW7LgE77qvB7dgF6MNYacj39pump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | BQC (BwZg7CWpGPp1jEcGakMJfe9Zg2S6Fbz77rEBCU9avXnC) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | TIKTOKCOIN (ArKcuwSaFaqynk7fWTB2h65bJMvVEmQbWPTTwymUjXNL) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | GROKTIMUS (CbzSTuH4XvAFt4LHfzD5fteBgqFPoNiyK646hGoii8NC) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | ChudMouse (88r584hbpJmiUXDQ3mvvUfKp6PidLqPj8fPCTLJ1pump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | sol (4952sm9ceE896BySs4RckQVCXAkhbqZGBMGQLYk2pump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | CAT (wzikdRQcXPxG1NTQDiUKSH1rCJYQAPfHbYAZVzPTDnP) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | Haiku 5.6 (3JUkprkjR4noAeto3m1cZhy3kMCnPhjEHGHK9idnpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | RICK (Am13AGBsSyDjc4dzaiyCNsazhys8XJ2bzvghpaLQpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | FOMOCAT (6ie3NoC8kptjdheni12asDJiKMhWhDMCBLrHZ7Ccpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | Stoned (7FaDseUnBHb52KVBaedK1i8KraRKqBPsDn2VENCXpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | TIKPAD (GXBLvmuBAZ8EHas7yvMk3gVj5YxkKJpXnchm5VySpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | GTAVI (GTUH3vKoHiVVUa9ANxJ4SuGQnbWCxrNWPxe6uXc2pump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | $LA BEAST (DLNCXNkArvLW4rxRv28UhvPHx86kBSrnCAoF5wYBpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | $3AMAI (J8C46JZJNcEVHHhmnmZhwWTuccJxWr5PzuvFHb7Gpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | TikTok (BpLCd2Xiz3kFkKYmvGyzo6iyxMYwqZ96pyyES6Vn5FJi) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | Peepleware (AH17ZUZvn4oHdUTE9bur5BPp3Mwd1Y8JWLaqVHB3jJw) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | TikTok (Fy4ieUtv7F4r8YPBYeY3cDs7VrGyMJgtzvy6UXwGjKi3) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | TikTok (BKVXruuMohz1okg8GNAuJpFe2akincYCxJoEWpf9KCRH) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | TikTok (Epwq5N5sGg9ZvCxVCgnZkDBpRZZj7LBJfpdudkadV1Nf) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | FILTERED | PUMPFUN (5oap59ohgz7vsMKKQ5ZBcx3vpDcXPzYiNHukVA8Npump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:06:27 CT | SIT_OUT  | no coin qualified this cycle (universe pass=0, flagged=0) - staying in cash
+2026-11-29 21:06:27 CT | SCAN     | cycle 1: watchlist=101 pairs=101 passed_universe=0 flagged=[] open=0 cash=$70.00 equity=$70.00 SOL=$71.79379787988147
+2026-11-29 21:07:24 CT | FILTERED | PNC (AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump) UNIVERSE: RugCheck report unavailable -> cannot verify mint/freeze/LP/holders, skip
+2026-11-29 21:07:26 CT | FILTERED | Instagram  (6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump) UNIVERSE: liquidity $14,741 < $15k
+2026-11-29 21:07:26 CT | FILTERED | AKUT (CEnx1YYY2CNy91n9gc8FSE5tEKdd1XJsJS1pKePBNboe) UNIVERSE: liquidity $10,806 < $15k
+2026-11-29 21:07:26 CT | FILTERED | GROKTIMUS (3PvVQDqx5KQs1PKTiPyWEPeyJQc3MmLxvbGZYQ29965B) UNIVERSE: liquidity $9,670 < $15k
+2026-11-29 21:07:26 CT | FILTERED | Her (CbRpQnSfC1o8NTaCVHRo9jgweCoZQZyd4NGDFWEEpump) UNIVERSE: liquidity $19 < $15k
+2026-11-29 21:07:26 CT | FILTERED | VESPER (31RSxrE7pcds4vUDRYfWhPPYSvzgCiK78NkwvBMYpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | BRAINROT (EjGDADGzeNMAMZggCWEnBy3rxvxxWfkNiyEyz2oHpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | DIP (6tPPfDU5traYkjae72rfyj8VceejE1JZ9ii4rHzs8Mtp) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | vrl (Ahq68aQBGtC8fXPxjVavEkmvBVYcLJVfiFMX5L1hpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | DRAKE (ARrcsDUpuWoyFxts5pgqszN3bEScNWShPTNwKGPnpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | POCKETDOG (8YFaZ5E6kZZUUmEux9CZbWdjKqA2Tw48YBnCF6hpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | MEOW (63bpv18DnyZmU8LvyuGUUHr3qEthsYTaE5JDk3KZpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | ULTRA (9tFmZEEUJTdbUXkKetBjsAszReVDLgBQBPaJA6QTpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | X (2VfGQadQus17VR8EXVMM9L2GmDchAbhNHbgdThLrpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | SOLPEPE (7Bb3meTMejNWRTqEnrCpecvc5RGHCDjgLVpnnYWFpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | SC (6BrjCn68kpjzHFKsV7MA7thqSRNeMmvjLjPpw1T6Ggvo) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | ELF (BKMsePK7hi3HMfg4embWUUHxkBwdtSKCHWizbCAimPLM) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | shailushai (AaSaJ3mJNjmtUgVeFoi8XkdePQWQc5XfiFWq3NK6pump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | song (DZYaiJSG2ZHay9STC2GTVAqEwcASjqv96Zt4nPTRpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | SOOTS (6k9w5t7ABACNE9XzRSAG32Vxiusnra9VrsziHqoJpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | FILTERED | INUX (GBH8nznAsRUKadKmasrbQA7v4VKpTa8Lwe9yr9bCpump) UNIVERSE: liquidity $0 < $15k
+2026-11-29 21:07:26 CT | SIT_OUT  | no coin qualified this cycle (universe pass=0, flagged=0) - staying in cash
+2026-11-29 21:07:26 CT | SCAN     | cycle 2: watchlist=86 pairs=86 passed_universe=0 flagged=[] open=0 cash=$70.00 equity=$70.00 SOL=$71.79379787988147
+2026-11-29 21:07:26 CT | STATUS   | DRY RUN: stopping after 2 cycles
