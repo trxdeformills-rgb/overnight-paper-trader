@@ -1,21 +1,21 @@
 # Overnight paper-trading recap (SIMULATED - no real trades)
 
-Generated 2026-11-30 04:30 CT. Session 2026-11-29 23:51:15 CT -> 2026-11-30T07:00:00 CT. Status: **HANDOFF** force-end 2026-11-30T04:30:00 CT
+Generated 2026-11-30 07:00 CT. Session 2026-11-29 23:51:15 CT -> 2026-11-30T07:00:00 CT. Status: **FINISHED** 07:00 CT session end
 
 ## Balance
 - Start balance: $70.00
-- End balance (cash): $97.09
-- End equity (incl. any open): $97.09
-- Net P/L: $+27.09 (+38.7%)
+- End balance (cash): $89.72
+- End equity (incl. any open): $89.72
+- Net P/L: $+19.72 (+28.2%)
 - Peak equity: $106.40 | max drawdown from peak: -22.1%
 - Drawdown pause triggered: no
 
 ## Trades
-- Total trades (closed positions): 11 | wins 3 / losses 8 | win rate 27%
+- Total trades (closed positions): 15 | wins 3 / losses 12 | win rate 20%
 - Open positions at recap time: 0
 - Best trade: BUBBLE (Dx7YzRpxZa1yDDvRZSMnXhrkbavhdSxj6JnKuQMpump) $+21.64 (+156.7%), exit: TIME_STOP 25 min (x2.56)
 - Worst trade: RIKU (CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump) $-6.10 (-28.9%), exit: HARD_STOP -25.7%
-- Avg trade P/L: $+2.46; avg hold: n/a
+- Avg trade P/L: $+1.31; avg hold: n/a
 
 ## Top 3 coins by profit
 1. BUBBLE (Dx7YzRpxZa1yDDvRZSMnXhrkbavhdSxj6JnKuQMpump): $+21.64
@@ -23,7 +23,7 @@ Generated 2026-11-30 04:30 CT. Session 2026-11-29 23:51:15 CT -> 2026-11-30T07:0
 3. DUCK (7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump): $+4.38
 
 ## Exit reasons
-- HARD_STOP: 7
+- HARD_STOP: 11
 - TIME_STOP: 4
 
 ## All trades
@@ -40,22 +40,26 @@ Generated 2026-11-30 04:30 CT. Session 2026-11-29 23:51:15 CT -> 2026-11-30T07:0
 | 9 | Bully | 2026-11-30 03:13:43 CT | $20.71 | -0.03 | -0.1% | NEW_PAIR+BUY_RATIO | TIME_STOP 25 min (x1.00) |
 | 10 | RIKU | 2026-11-30 03:42:46 CT | $21.11 | -6.10 | -28.9% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -25.7% |
 | 11 | RIKU | 2026-11-30 03:50:35 CT | $9.94 | -2.34 | -23.6% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -24.2% |
+| 12 | tremps | 2026-11-30 06:06:39 CT | $9.71 | -1.51 | -15.6% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -15.2% |
+| 13 | tremps | 2026-11-30 06:08:27 CT | $9.56 | -3.11 | -32.5% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -16.8% |
+| 14 | tremps | 2026-11-30 06:20:30 CT | $9.25 | -1.93 | -20.8% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -15.8% |
+| 15 | tremps | 2026-11-30 06:22:15 CT | $9.05 | -0.81 | -9.0% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -12.5% |
 
 ## Scanner / filter stats
-- Scan cycles: 313 | unique tokens discovered: 6255 | pair evaluations: 146753 | filter hits: 146582 | errors: 0 | restarts: 0
-- universe_liq: 125902
-- universe_vol: 8866
-- universe_age: 4959
-- universe_lp: 4426
-- universe_dex: 2338
-- scanner_lt2: 55
-- universe_holders: 30
+- Scan cycles: 414 | unique tokens discovered: 8575 | pair evaluations: 197421 | filter hits: 197237 | errors: 0 | restarts: 1
+- universe_liq: 168674
+- universe_vol: 12089
+- universe_age: 6471
+- universe_lp: 6209
+- universe_dex: 3654
+- scanner_lt2: 73
+- universe_holders: 42
+- rugcheck_fail: 20
 - no_chase: 4
 - executor_reject: 1
-- rugcheck_fail: 1
 
 ## Scan coverage
-- Cycles: 313 | first: 2026-11-29 23:51:33 CT | last: 2026-11-30 04:29:45 CT | heartbeats: 27
+- Cycles: 414 | first: 2026-11-29 23:51:33 CT | last: 2026-11-30 07:00:32 CT | heartbeats: 36
 - Gaps > 5 min: 1, total 51 min uncovered
   - 2026-11-29 23:00:00 CT -> 2026-11-29 23:51:15 CT (51.3 min, bot first ran late (box/supervisor not running at session start))
 
@@ -68,15 +72,15 @@ Generated 2026-11-30 04:30 CT. Session 2026-11-29 23:51:15 CT -> 2026-11-30T07:0
 - KOL_BUY: UNAVAILABLE - user confirmed no KOL wallet list is coming; signal dropped. Never counted as fired.
 
 ## Data sources (ok / fail calls)
-- jupiter_price: 167 ok / 0 fail 
-- dexscreener_profiles: 313 ok / 0 fail 
-- dexscreener_boosts: 313 ok / 0 fail 
-- geckoterminal: 1123 ok / 129 fail - last error: err
-- rugcheck_new_tokens: 312 ok / 1 fail - last error: 502
-- dexscreener_tokens: 8582 ok / 0 fail 
-- rugcheck_report: 2357 ok / 0 fail 
+- jupiter_price: 219 ok / 0 fail 
+- dexscreener_profiles: 414 ok / 0 fail 
+- dexscreener_boosts: 414 ok / 0 fail 
+- geckoterminal: 1474 ok / 182 fail - last error: err
+- rugcheck_new_tokens: 413 ok / 1 fail - last error: 502
+- dexscreener_tokens: 12702 ok / 0 fail 
+- rugcheck_report: 3317 ok / 0 fail 
 - geckoterminal_ohlcv: 7 ok / 0 fail 
-- jupiter_quote: 114 ok / 0 fail 
+- jupiter_quote: 154 ok / 0 fail 
 
 Full log: /home/runner/work/overnight-paper-trader/overnight-paper-trader/trades.log
 State: /home/runner/work/overnight-paper-trader/overnight-paper-trader/state.json
