@@ -1,0 +1,48 @@
+# Short end-to-end test: live public APIs + commit-back. Does not touch tonight's
+# session/state at the repo root (writes under smoke-out/).
+name: smoke
+on:
+  workflow_dispatch: {}
+concurrency:
+  group: paper-trader-smoke
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Write a short in-progress smoke session
+        run: python3 scripts/smoke_session.py
+
+      - name: Smoke paper-trade (2 scan cycles or 8 minutes, whichever first)
+        env:
+          PYTHONUNBUFFERED: '1'
+          PAPER_SESSION_FILE: smoke-session.json
+          PAPER_OUT_DIR: smoke-out
+        run: |
+          set -o pipefail
+          python -u bot.py --session-file smoke-session.json --out-dir smoke-out --dry-run-cycles 2 --duration-minutes 8 2>&1 | tee smoke-out/bot.stdout
+          echo "bot exit=${PIPESTATUS[0]}"
+
+      - name: Recap smoke output
+        env:
+          PAPER_OUT_DIR: smoke-out
+        run: python recap.py && ls -la smoke-out
+
+      - name: Commit smoke results (does not overwrite tonight's root state)
+        if: always()
+        run: bash scripts/commit_results.sh smoke

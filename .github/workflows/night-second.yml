@@ -1,0 +1,65 @@
+# Second half of the night: resumes from the first job's committed state
+# around 04:30 CT and runs through 07:00 CT, then writes recap.md.
+# Cron is UTC (CT = UTC-6 in late November). Backup times cover late starts.
+name: night-second
+on:
+  schedule:
+    - cron: '28 10 * * *'  # 04:28 CT
+    - cron: '30 10 * * *'  # 04:30 CT
+    - cron: '40 10 * * *'  # 04:40 CT
+    - cron: '0 11 * * *'   # 05:00 CT
+  workflow_dispatch: {}
+concurrency:
+  group: paper-trader
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Time-window gate
+        id: gate
+        run: python3 scripts/gate.py second
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.should_run == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Install deps
+        if: steps.gate.outputs.should_run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Refresh session.json without wiping first-half state
+        if: steps.gate.outputs.should_run == 'true'
+        run: python make_session.py
+
+      - name: Paper-trade second half (simulated fills only; no wallet or keys)
+        if: steps.gate.outputs.should_run == 'true'
+        env:
+          PYTHONUNBUFFERED: '1'
+        run: |
+          set -o pipefail
+          # 07:00 CT is ~2.5h from 04:30; 160m is a safety cap (job itself is 180m).
+          timeout --signal=TERM --kill-after=30s 160m python -u bot.py 2>&1 | tee -a bot.stdout
+          exit_code=${PIPESTATUS[0]}
+          echo "bot exit=$exit_code"
+          if [ "$exit_code" -eq 0 ] || [ "$exit_code" -eq 124 ] || [ "$exit_code" -eq 143 ]; then
+            exit 0
+          fi
+          exit "$exit_code"
+
+      - name: Write recap.md
+        if: always() && steps.gate.outputs.should_run == 'true'
+        run: python recap.py || true
+
+      - name: Save state and recap back to the repo
+        if: always() && steps.gate.outputs.should_run == 'true'
+        run: bash scripts/commit_results.sh second

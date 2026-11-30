@@ -1,0 +1,71 @@
+# First half of the night, 23:00-04:30 America/Chicago.
+# GitHub-hosted jobs cap at 6 hours, so this cannot also cover 04:30-05:00
+# plus the early start/wait and recap/push. The bot exits cleanly at 04:30 CT
+# (open positions left in state.json) and night-second resumes through 07:00.
+#
+# Cron is UTC (CT = UTC-6 in late November). Several times are listed because
+# scheduled workflows can start late; the gate + concurrency make extras no-op.
+name: night-first
+on:
+  schedule:
+    - cron: '40 4 * * *'   # 22:40 CT
+    - cron: '45 4 * * *'   # 22:45 CT
+    - cron: '50 4 * * *'   # 22:50 CT
+    - cron: '0 5 * * *'    # 23:00 CT
+  workflow_dispatch: {}
+concurrency:
+  group: paper-trader
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Time-window gate
+        id: gate
+        run: python3 scripts/gate.py first
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.should_run == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Install deps
+        if: steps.gate.outputs.should_run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Write session.json (keeps tonight's state if already present)
+        if: steps.gate.outputs.should_run == 'true'
+        run: python make_session.py
+
+      - name: Paper-trade first half (simulated fills only; no wallet or keys)
+        if: steps.gate.outputs.should_run == 'true'
+        env:
+          PYTHONUNBUFFERED: '1'
+        run: |
+          set -o pipefail
+          FORCE_END=$(python3 scripts/force_end.py)
+          echo "PAPER_FORCE_END_CT=$FORCE_END"
+          export PAPER_FORCE_END_CT="$FORCE_END"
+          timeout --signal=TERM --kill-after=30s 350m python -u bot.py --force-end-ct "$FORCE_END" --max-runtime-s 20700 2>&1 | tee -a bot.stdout
+          exit_code=${PIPESTATUS[0]}
+          echo "bot exit=$exit_code"
+          if [ "$exit_code" -eq 0 ] || [ "$exit_code" -eq 124 ] || [ "$exit_code" -eq 143 ]; then
+            exit 0
+          fi
+          exit "$exit_code"
+
+      - name: Write recap.md
+        if: always() && steps.gate.outputs.should_run == 'true'
+        run: python recap.py || true
+
+      - name: Save state back to the repo
+        if: always() && steps.gate.outputs.should_run == 'true'
+        run: bash scripts/commit_results.sh first
