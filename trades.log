@@ -6898,3 +6898,1004 @@
 2026-12-02 04:29:48 CT | SIT_OUT  | no coin qualified this cycle (universe pass=1, flagged=0) - staying in cash
 2026-12-02 04:29:48 CT | SCAN     | cycle 229: watchlist=1224 pairs=503 passed_universe=1 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.29580705039477
 2026-12-02 04:30:03 CT | STATUS   | Clean handoff (force-end 2026-12-02T04:30:00 CT). Leaving 0 open position(s) for the next job; state saved.
+2026-12-02 06:36:13 CT | STATUS   | Bot (re)started, resuming state (restart #1) pid=2263 last state write=2026-12-02 04:30:03 CT
+2026-12-02 06:36:13 CT | HEARTBEAT | alive pid=2263 up 0 min | cycles=229 last_scan=2026-12-02 04:29:48 CT | open=0 cash=$79.36 equity=$79.36 | status=RUNNING | gaps so far=1
+2026-12-02 06:36:37 CT | FILTERED | KNOB (BUuJeACbFwX8yUVRVgjHyRMwr7CzRvhpPjbJW596jaS3) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | Bonk (GFm8Z2hjez4nBynEFD9h7wApLYTUpL5xjwLdXM4MRKwF) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | WARRENCOIN (EfRXBpDp3bhNFvsdfJz7rrcU4ccMwmbxSQVXNtYrb6xU) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | VIDA (4dCwM7CVvdZ8guRFiTHMwjj2aaKMrSbWBXaxuCrS8Cbp) UNIVERSE: 5m volume $0 < $25k (liq $32,128,260)
+2026-12-02 06:36:37 CT | FILTERED | Warren (ofAj6gnRjCdtbrVPXK3mrE23pJKbNQpQAkwnXy3HNwa) UNIVERSE: 5m volume $0 < $25k (liq $32,128,254)
+2026-12-02 06:36:37 CT | FILTERED | OTF (HxqDGeAftcM37LaKZJiVyYFyWgF7ziT8aey2HDFwiPTt) UNIVERSE: 5m volume $8 < $25k (liq $32,128,242)
+2026-12-02 06:36:37 CT | FILTERED | mɔ (8UbauGBin7DpHMGjmsKCdQwNaHFy58fjwjJi8yoB1wuE) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | XDC (ARjbrv4LY7CVNXTDxoTuH1uNGBs3t8CFGEjWnexnrwed) UNIVERSE: 5m volume $0 < $25k (liq $14,774,797)
+2026-12-02 06:36:37 CT | FILTERED | NIGHT (8HLg3WuTVFoQkkAoHY3hoqrixb2LdZnEuJyFfpqCLEJj) UNIVERSE: 5m volume $0 < $25k (liq $14,724,158)
+2026-12-02 06:36:37 CT | FILTERED | Warren (A1AferP14TcqvusxBQu5hSGKBJifeNAdSBzZZV6qcSqo) UNIVERSE: 5m volume $0 < $25k (liq $14,720,642)
+2026-12-02 06:36:37 CT | FILTERED | BOME (ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82) UNIVERSE: pair age 23837.2h > 6h
+2026-12-02 06:36:37 CT | FILTERED | WETH (7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs) UNIVERSE: pair age 35170.2h > 6h
+2026-12-02 06:36:37 CT | FILTERED | RAY (4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R) UNIVERSE: pair age 35170.2h > 6h
+2026-12-02 06:36:37 CT | FILTERED | CARDS (CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp) UNIVERSE: pair age 11033.7h > 6h
+2026-12-02 06:36:37 CT | FILTERED | ZEREBRO (8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn) UNIVERSE: pair age 18353.5h > 6h
+2026-12-02 06:36:37 CT | FILTERED | VIDA (qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump) UNIVERSE: 5m volume $0 < $25k (liq $1,974,887)
+2026-12-02 06:36:37 CT | FILTERED | VIDA (AMxzzCUpVWQ38TZt7BVcohR3RUryBjSF2kReuVzTpump) UNIVERSE: 5m volume $0 < $25k (liq $1,586,799)
+2026-12-02 06:36:37 CT | FILTERED | DHKK (3KeJxenxkzp9QDHVJ8NU1qvCb57mveFU32AunkMMEs7F) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | H100 (5KvnasS1Su9wvTR6JR3XaWkmHbQx27tjzBnZkFQiScpa) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | BUFFETTCOIN (B3xxTg46XRWcoBGTjwPLbkmB9vXPRKn4RZJMCRxuv9oe) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | DOPE (AUiNE3KSky2KD4Mde5sRTxmq58wQ6HHzqKTQoSAcfyjZ) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | SBALL (AZbnAEf4e2wioscRiHve6M6PedJnjiGJBWgsv4qfc6d) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | VIDACOIN (J6vbckoRtPcUizNvWpT2cdtWLBtDz8tiWUnKAshBQaW4) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | OKKZ (HyPQP5EususxT8VnjXNnssx5KpKCj4a8c6KEMhPE1Xdr) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | SI (DHKca9dCdvyjw4AntKPYcA5K7S56bwKo6nn1okKwFe15) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | OSHI (FyUG7tjwjXaGakDwLGA5iuFMvSJSvT5x6e9HAQHh5P4j) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | H100 (psdWGsH9hpuHnQPJRfRRbhb9jVPT8Dh5faqqUss3R9B) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | REY  (Hp8bTcqtbukHHhJgDKCnMfBhzoC1AbxbUxKryLgdbKKG) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | Barkshire (5MvfFmgGUJe9aGn8H6bb3KYvZTm9zr8X1KMZD19qc4Qo) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | CatBoy (H2TkZa3MsjesJSWx7qrXkdgcrBhdh9fGEfqGyg4muECX) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | Warren (H5Vkjdrvopuv5oYFZQoTg2VsZSjcATTEN3npMBnE7xvY) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | ABR (ANEufGzbUe1SSAgVsEDQt5XGd5cFyf1JZbtZYnKve8ni) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | ONE (7KuymKUK3FrYTaLkL9GUjA8iAemgGzhRQGpd8pmCjKMB) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | Warren (CMFzocVYnr2aK8L48Fspr5fCPcbzP7Fx8UNVaVPenKos) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | VIDA (4N5UMkNcdqWqohoXTCgVnGS1R7fZEW8VpCcsFNetZ4sy) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | BCH  (89ymvDebiZKzdjcupDEXRXooHaLmQLbXTHK1JHUsSMq2) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | DOPE (56ksnKJorCZSxCBRm87spfpuWbPTH4j14GkgHWgka7BH) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | FBC (HiQkRiMWkuhg9NZam11qhs5aJQsx6Pn8ZrSXgqNqKQkN) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | USAR (13NhkwsHwH4opZmZMn1QZVXX7eApotpmj7DZRTMqpump) UNIVERSE: 5m volume $0 < $25k (liq $717,493)
+2026-12-02 06:36:37 CT | FILTERED | UBTC (GWxRJpSfitFCWnmqpRz5rhZX1svkyTpN5wiNXaTgQn5M) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | OKKZ (Bw7gZxHknTf2sHhGmutgMmBgYrfXzosFL8ApLSffayE9) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | SI (DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP) UNIVERSE: pair age 1724.9h > 6h
+2026-12-02 06:36:37 CT | FILTERED | USFF (nB56adVr9j8AXnfZYeKBQHNdnHveSf5B9JbKk7Npump) UNIVERSE: 5m volume $0 < $25k (liq $421,146)
+2026-12-02 06:36:37 CT | FILTERED | WBR (m39bJuJRx15oQXiaSqTDbf3YcTZwkrLSXFTHNNGpump) UNIVERSE: 5m volume $5 < $25k (liq $380,959)
+2026-12-02 06:36:37 CT | FILTERED | SGTD (HaRNnF1NtnERohsU83P8UMDxuCBKAqGsqQudVKRCnRTo) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:37 CT | FILTERED | mihao (4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump) UNIVERSE: pair age 907.9h > 6h
+2026-12-02 06:36:37 CT | FILTERED | CBUCKS (DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump) UNIVERSE: pair age 1362.1h > 6h
+2026-12-02 06:36:37 CT | FILTERED | JOB (9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump) UNIVERSE: pair age 857.4h > 6h
+2026-12-02 06:36:37 CT | FILTERED | PAID (98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump) UNIVERSE: pair age 1865.2h > 6h
+2026-12-02 06:36:37 CT | FILTERED | VIDA (K2G3dBx7yaYgTHsXVUrxN8zhF6mrnbpMiBna5m3pump) UNIVERSE: 5m volume $288 < $25k (liq $217,688)
+2026-12-02 06:36:37 CT | FILTERED | Jellykit (DbUonbD4X4NqgD2F54wFe1SoEz1TZMNEnMjgS8Ej7mpQ) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:36:37 CT | FILTERED | OKDT (HeBo5DDZs5c2KnAoseZxCWDUbnAQAQtHBpre2ZRkhGfE) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:38 CT | FILTERED | MQX (8XyDEmKfNedwRTkNCeZcmskKqoMh577s9z32n55r6V5w) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:36:39 CT | FILTERED | Optimus (1cWVsC1eiwiyfYDkuogU6sEEc9YvHqFH6QvDegDN3d4) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:36:39 CT | FILTERED | UGSP (DTXNRqdHFpfQ29dpjGxkFaUFsGsnBHmJbKwM9xreFiNb) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:39 CT | FILTERED | NFLX (NFLX7qV57zuVxCoHy3s1jiGZyALraLNwttbxdvmYJLJ) UNIVERSE: pair age 1528.4h > 6h
+2026-12-02 06:36:39 CT | FILTERED | FOMO (PDYwfUTaXx6NME3MBHcjN9a14oHGatrkXCfYdu4rJtE) UNIVERSE: 5m volume $0 < $25k (liq $103,675)
+2026-12-02 06:36:39 CT | FILTERED | FBC (BZDDSTdFoowsZAGF8tiNZSJWSPn4mz2Cokfkndw9Codz) UNIVERSE: 5m volume $0 < $25k (liq $96,988)
+2026-12-02 06:36:39 CT | FILTERED | Jellykit (As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump) SCANNER: only 0 signal(s) [] (need 2) det={'age_min': 290.1, 'vol_spike_x': 0.56, 'buy_ratio_m5': 0.494, 'holder_growth_pct': 'n/a (need snapshot 4-20 min old)', 'SMART_MONEY': 'UNAVAILABLE', 'KOL_BUY': 'UNAVAILABLE'}
+2026-12-02 06:36:39 CT | FILTERED | EMBER (5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6) UNIVERSE: pair age 2006.2h > 6h
+2026-12-02 06:36:39 CT | FILTERED | OKKB (CZfmwfDTscxfmuTdq52WxqNvfzAPxpdDHJ7KWtu3BYbP) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:39 CT | FILTERED | OSHI (76t3j57hjGon1eHNkQK56cnWuWrmMdD6527MutE7oshi) UNIVERSE: pair age 6.6h > 6h
+2026-12-02 06:36:39 CT | FILTERED | Kibo (CHTRyf1KrnyvwjY19DZKEcz3Huz5NgBBm8hSKg5yUBvA) UNIVERSE: 5m volume $0 < $25k (liq $45,844)
+2026-12-02 06:36:39 CT | FILTERED | CINU (CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump) UNIVERSE: pair age 134.2h > 6h
+2026-12-02 06:36:39 CT | FILTERED | BIBBLOOP (Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump) UNIVERSE: pair age 7.9h > 6h
+2026-12-02 06:36:39 CT | FILTERED | UNKNOWN (BJsZ4ARqCGqwPiwYos2E9AkpHGA22Q6k2mgaa6hPQt6G) UNIVERSE: 5m volume $0 < $25k (liq $27,683)
+2026-12-02 06:36:39 CT | FILTERED | GTECH (71CoU7PbaTVvgznGCdyN7CBmneM6JUVoVodpehMUc1QD) UNIVERSE: 5m volume $0 < $25k (liq $25,558)
+2026-12-02 06:36:39 CT | FILTERED | Yoyo (EoRUUP6LbiydkTpnXweCDPpeVstqwAjiMAyKwkxm447u) UNIVERSE: 5m volume $23,841 < $25k (liq $15,771)
+2026-12-02 06:36:39 CT | FILTERED | BUTTHOLE (huHhXbnaDe8fq5YCoGjbr6DMnimx8KFpmKy2Q1RA8QJ) UNIVERSE: liquidity $14,796 < $15k
+2026-12-02 06:36:39 CT | FILTERED | SI (4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump) UNIVERSE: liquidity $14,593 < $15k
+2026-12-02 06:36:39 CT | FILTERED | UNKNOWN (7DF2Bnj9C7Z9Dh76brWjHRARRpyG1r71cBw1hS2TdF4s) UNIVERSE: liquidity $12,309 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Jellykit (1x1uYVTffhRr8WbZ9E6hP2GCJy5wRQ4gFnutZKn1H7p) UNIVERSE: liquidity $12,137 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Warren (6M5SrjKM2cbr5NGFW7ymFGVwGhLefEVmtePJd71bpump) UNIVERSE: liquidity $11,959 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Warren (HRPzFNK7FBQKNJqNRL8ERFbUcMR7BjX9f3dY9Ph3i9jo) UNIVERSE: pair age 13.4h > 6h
+2026-12-02 06:36:39 CT | FILTERED | Datacat (6JbbfT6oMW2XevvdKTskVFDmwDR2HBHcbRJ2oRN47DWo) UNIVERSE: liquidity $9,526 < $15k
+2026-12-02 06:36:39 CT | FILTERED | BILL (NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump) UNIVERSE: liquidity $7,909 < $15k
+2026-12-02 06:36:39 CT | FILTERED | JOHN (BtXaHgwgbMNZuiopvmygaJdAe4YqEMR72B2eNCvppump) UNIVERSE: liquidity $7,174 < $15k
+2026-12-02 06:36:39 CT | FILTERED | JELLYKIT (6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump) UNIVERSE: liquidity $6,463 < $15k
+2026-12-02 06:36:39 CT | FILTERED | pengi (J6h4oTDVNtLDgcGdjg4px2ikt6u1BZ6B4bLjZKEkpump) UNIVERSE: liquidity $6,432 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Social (3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump) UNIVERSE: liquidity $6,366 < $15k
+2026-12-02 06:36:39 CT | FILTERED | xia (A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump) UNIVERSE: pair age 7.7h > 6h
+2026-12-02 06:36:39 CT | FILTERED | GREMLIN (5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU) UNIVERSE: liquidity $5,864 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Goonberg (DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump) UNIVERSE: liquidity $5,750 < $15k
+2026-12-02 06:36:39 CT | FILTERED | XRP1000 (BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump) UNIVERSE: pair age 88.8h > 6h
+2026-12-02 06:36:39 CT | FILTERED | nasiko (98VpBLyvwAFKEzbyczKNqwfuqfGazgWfMkMZNwPqpump) UNIVERSE: pair age 3690.1h > 6h
+2026-12-02 06:36:39 CT | FILTERED | ILAUNCH (F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM) UNIVERSE: liquidity $3,074 < $15k
+2026-12-02 06:36:39 CT | FILTERED | BEL-0 (2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw) UNIVERSE: liquidity $3,040 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Appix0 (7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump) UNIVERSE: pair age 7.1h > 6h
+2026-12-02 06:36:39 CT | FILTERED | MI (7H21fv86vCKmxKzr44HNV9E5XY61UuBWkdBa8arGpump) UNIVERSE: liquidity $2,131 < $15k
+2026-12-02 06:36:39 CT | FILTERED | BUFFET (8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump) UNIVERSE: pair age 9.6h > 6h
+2026-12-02 06:36:39 CT | FILTERED | LAURA (7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump) UNIVERSE: pair age 8.0h > 6h
+2026-12-02 06:36:39 CT | FILTERED | EDITOOR (6krwyS3PNgVsi3AbmVHELKX9GiQgq4dvViZ3XPhkpump) UNIVERSE: liquidity $1,867 < $15k
+2026-12-02 06:36:39 CT | FILTERED | MrBeast (CN5iy9ygZoPeQ7JDKZ2a8Pr3QNw25EfByEmq6Ydhpump) UNIVERSE: liquidity $1,405 < $15k
+2026-12-02 06:36:39 CT | FILTERED | PKTBLOOP (5UJsm8oFQ8dfJNpy3Kd52887jhfi27UoPxX1SQKApump) UNIVERSE: liquidity $1,396 < $15k
+2026-12-02 06:36:39 CT | FILTERED | SI (94pXrLXzX7jMM9WfrySknrcCnYhLa2J8XpPA5S8bpump) UNIVERSE: liquidity $1,387 < $15k
+2026-12-02 06:36:39 CT | FILTERED | LOBBY4EVR (4F4xth3wub3attEYMQM7GeyrdmHJdJaazEME8Ewcpump) UNIVERSE: liquidity $1,377 < $15k
+2026-12-02 06:36:39 CT | FILTERED | カエル (BiVkR78BY1TBnQv1GpCdCr1bS3Ur9YG81NXhYfjzAsaS) UNIVERSE: liquidity $5 < $15k
+2026-12-02 06:36:39 CT | FILTERED | GREENBUFF (33GVRirE5qh3sN6Ji7YD9oRZBovXewHFD1fDpezzrA97) UNIVERSE: liquidity $3 < $15k
+2026-12-02 06:36:39 CT | FILTERED | unepcs (DJL8mcnFK6emCtJcbgB3uCJFvDMzEpFfqhcP6y7TZYGM) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Jellykit (8uwPr3JewPNBLLp5p7DED64rUmRDYVEkvRmdrxQPCXEZ) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | CATE (9MXU8D1gdr8s4UapXYjjLiJgNuo9STHM3cN2PEbuw93i) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | EVAA (DU7MfEUbwCdsZ9KMW6U3MRP44QA42z5hkPSx9c8RzmPr) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | BUFFETT (G5wowzLH7L1T8sJsFKViwi6T3Z9wz3WomGRQrAYyqg67) UNIVERSE: pair age 6.8h > 6h
+2026-12-02 06:36:39 CT | FILTERED | SOLBRO (3LewsgW9MH14YhHF8BQuyVMU41tr1qUaKFk1J3MTT8n4) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Gold (3VxPzmmzxmRwqFwHuV6YXev3o1ng7xZXJC53QFgCS88N) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Mon (4JpJXwDzJFT9vonw3jBPQ5u7YNUPHnqsveq2BrziWA3x) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | OSHI (ExneUe3nnLeavVpdr1k11ZhqvrSW3BNXsTDpLxaSW42L) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | USRD (DGkyY1EXPvi1FZTQwwtCwLfzWD63sqMoBF3y3Wgidt2M) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:36:39 CT | FILTERED | CLAUDIA (9U1QZ54hU6HkGmHHACdzMZCwmaD94azUAACjGWjW4frV) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | TED (2W2FczCeW5yNhkwjEyHfeiHamw5VPTu6xqBn7Vdv4NTa) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Buffett (3SDZUtWyqYRvgAGrLwGgjKBoTeag2ZPjQGE6ZLUpbguV) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Jellykit (Ed33FYyideqGkMNo6nrrdjQSSj922AX6biUeSk1gxyx) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Coin (4md1PsuRryR7NYicMJpuGHb5Yhrx1LrnQSTBSiWocUoS) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | ？ (B2VJEtc8r51zvnMcCXkKTYS8Hggee7wfTBMEJkRxUSWs) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Warren (ACifRnaswCvvhf96HBKE6dNvjrYk1SDTpQdMZ7xSvYGJ) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Buffett (AxBS3meie3i1mdkMUk2J56aBMHnzDeAqSVVUTXMdmY1s) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | 巴菲特 (6AQcxyz7r6mDY1RQcnngz9Cgv4XCUABQASn7q5JEm5Qi) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Warren (7Yvrv55YpCVozrCU3pSCBWz5XTJTfxHvKioSbQ8o6wWS) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | SOLBRO (EiUgummqtY4qHLgpgusk2AG7BwqT2m6nQrVUZwUnzFcu) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | 巴菲特 (hsg1Ebmfw191uNL1EJxNggDXKYNybRYKVxXtyaqUHSU) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | BUFFET (CGxLHrhHGmDAunYbbbkKgEPFpnRQT5q1oRVPrN6aRcfa) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | NEX Ai (8uKmsFBgyj6bD2sFqES9mxnheQASvVFo5AiNybem1Qs2) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | green cat (4HzjuFSCcRvdtKbzgaLHTZ3guF5fiHnzkCZbN7FrYEEU) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | SI (J1uaYNFeKtJ7XMEGmMTzJeVhLf2PZjsS25cKYdaLthDm) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | 巴菲特 (FcLH6jhb99AQVDuFLpibEsjENNPNFWf9sL8DjSd8WFgF) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Datacat (uF7HLNtV3Lw8GhQE7ZNTGSYdwCVprxJ1ZfzTqSFE4tB) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | CYBERCAB (F7iieKzc1hrxFFyEki3FMHKZTvRtxeL6LVpks9L9EbU8) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | GROKTIMUS (5DSBmNLmRMQPMTjm9iaBBjVB8mwWhJechKJNMCVoqFoL) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Forever (7GSzwChahdqSZQ6kPi3aPtbZBiwhFqaL2jqvh3QKdyve) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | EPEP (6yy7DwWRSEbMHCmPSmNXX23Ldea7nMwcJ7rGf3Vj9nVo) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | EPEP (82bzA7Pqxepw9UQQqEY7zQbgpWPYxEpXsKXe7WSmRDeL) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Hold (WZzUdUT6KzeCJnhaF8PupVRbavtvffbe9UCSo2q9Sk5) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | JENSEN (5LA63GjQ8DphkEtYtU2u1JYLvTRt7rd1iujERmcni17y) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | BUFFETT (8Tkuo8QExLG5gLXkSLzpAdyv7kz9LVVdSE9s6zoiJ2RQ) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Buffett (VnthKuA7EFj3aXxri3GaMrUtawCH6jxT6qHiisNZs3V) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | CATE (4BEFH7swkGGs68kR2uYte1KCvZYJzvVaBneUaPAcHd42) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | 巴菲特 (EdL7EZd9QN9ci8jNyXprhtGMt8WZ3cpSMZJFPNP5S1sa) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | DICE (HEmunbKSzbvWs82USwR1bNTLpuUwQDAN4oDvcznopump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | CKIT (Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | MEMEWAY (ALgmmYNNoUmv1FZgNhneayi1X5H4m3in1bBTXSEdpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | KURO (ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | encᴗde (39ti8g6CV1hoUiYkyGqVmRpcD4SFHmdmwXJTBdsdcode) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Hanukkah (FcjP3GCZYyWVUgGXtAXP686AG6C8wUpqTY1BZPEopump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | GENNYKIT (GDgQBFNei9BQTN9X8R7XPhPsc4Z4XJojKNGuXzhupump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | DANIEL (J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump) UNIVERSE: pair age 40.2h > 6h
+2026-12-02 06:36:39 CT | FILTERED | HENK (FfSm5viW1gjmB9yhSTSETfVYrueLsyXY3EUyaos3pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | 共识球 (GMcirnqcQcMcXdieRWUFcNWXWkdj2wLqJR7XUrEJdM7A) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | GrenCAT (5WxkiVW6mT6UKSvirUc24BQBWvrBXXuTojWFPvAkpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | GNB (Fc81mpGxj1Fnx9HUm955ZtpuGoDAcSMbz594MYd5pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | sol (7dBpdH2NB2noB9BXpa3wcMG4mSpprJDEsy27Bm3Spump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | GLV (BAcAfGfSkpbYDURxDWW7j3wDAp3VozGXRsKboN5Epump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Jellykit (4cCaLWkqVkoCFaKEgZX9VGEr741FYBgecwfRmPu7qBWj) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | beer (41dmg9krESnPUoRmUEUwkci53Da62xnWpnk4QXdQpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | $CCOW (7VuCYsro6VpabYqxoAeZBMnH4sz6tDopBPGazB3upump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | CNP (6vMSoGURhrRjo6YjYtaGGM3tarWGNKGNKgMPcLc3Gv6u) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | OFFICE (DdaoegMGZxwUmUUgw56P9CYEBbH8UssNfZmn5eQRpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | $ABU (6DzjnepV6fgREvPucBpy89Vj5ers61rDr7jyyhFGpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | sol (ENhrTEQ6HeCMEs1VpXWZyJyvVH3WaHGrsepEAJZJpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | GNB (GA5Wy5zLzayqQz8tzgLfYrMUReNXhjDEdShDj92Npump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | beer (ApHrVpb1usC192SVEzyHNg8K3s1kVdCZ536Zx93kpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | John Stockman (GnpMknYEBmeG7r8Vhwvet8GtVcDs3MD2EtbPPt1yZ8m5) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | CHIW (9ByTe8JQErnTpWpSdUydrroaGQBw41MsxwZ6FGvcUPVt) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | BI (3tTsGSjv7WuKrAwS12ULbtAQe4mvptuwWEbkS9PUpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Jellykit (7mDEsEkj3HsEXU9c1jK4YTb3sP1nuKmpJcKguQMaUUTz) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | PIKACHU (CBDYoMUuEiobquX6mBVr2rSDWPMsUhP36YrLfR2HHj6G) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | GNB (394Jd5FacAErETNA5zw3UCsHwh51PYrSxF2GfkXXpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Forever (FT5RirTgWJx44XqqEWbd5sT2qh8V58iuDnto2pDFHk8) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Jellykit (AQPYpUT8BMyBZGa3CmCbhuoMK1ykRteax36geULkHees) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | MrBeast (APmrRqhjbVyTUWr1nLVwN5S9ANvvYkKPiAceSLw3pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | CHIW (78VVKvKwADqxdmj4TmDSeqxyDVxBhUjXCzoxSqdGUWaG) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Tweet (FdB8uoFepVxtcdGhDhbKe4GgQeiftc7W2DXHRZQSpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | MIAK (EXowZNhmW54jh729A7aJqQ4jJDmke8xke4WE21Yjpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | Social (F1qKM6azUPYPSynr57FBpe43KC1kM8DEAPBTvobQh5Y8) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | 咪豆 (FfHSKKTgdYia1DkT23BHYecPAn9oRdsTHZS7ZZNjHZEg) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | FILTERED | OpenFile (2qrUF3euQcuVHeVk6qNA7UYGywsQ6qMfw5tXxRYryhFX) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:36:39 CT | SIT_OUT  | no coin qualified this cycle (universe pass=1, flagged=0) - staying in cash
+2026-12-02 06:36:39 CT | SCAN     | cycle 230: watchlist=903 pairs=175 passed_universe=1 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.38230283224664
+2026-12-02 06:37:42 CT | FILTERED | CATE (Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump) UNIVERSE: pair age 3092.1h > 6h
+2026-12-02 06:37:42 CT | FILTERED | CLAUDIA (2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM) UNIVERSE: pair age 1354.9h > 6h
+2026-12-02 06:37:42 CT | FILTERED | STONK (6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx) UNIVERSE: pair age 2689.8h > 6h
+2026-12-02 06:37:42 CT | FILTERED | TRUMP (6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN) UNIVERSE: pair age 16388.8h > 6h
+2026-12-02 06:37:42 CT | FILTERED | CatBoy (7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump) UNIVERSE: pair age 12.3h > 6h
+2026-12-02 06:37:42 CT | FILTERED | Jellykit (As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump) UNIVERSE: 5m volume $17,923 < $25k (liq $90,602)
+2026-12-02 06:37:42 CT | FILTERED | YENSAM (9Exxwbewrba3XjaGTd2Lr9PuvioWNk5LteUMd3UVbonk) UNIVERSE: 5m volume $3,942 < $25k (liq $89,390)
+2026-12-02 06:37:42 CT | FILTERED | HOGE (FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump) UNIVERSE: pair age 413.7h > 6h
+2026-12-02 06:37:42 CT | FILTERED | XMAS (4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump) UNIVERSE: pair age 327.4h > 6h
+2026-12-02 06:37:42 CT | FILTERED | PumpMas (EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump) UNIVERSE: pair age 423.6h > 6h
+2026-12-02 06:37:42 CT | FILTERED | $XMAS (7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump) UNIVERSE: pair age 307.8h > 6h
+2026-12-02 06:37:42 CT | FILTERED | Mirumi (3BRC7ZfRXXfXNFwYkQr1dJCPNZKDRYc4n7KGwrtzpump) UNIVERSE: pair age 8725.3h > 6h
+2026-12-02 06:37:42 CT | FILTERED | Cooke (GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump) UNIVERSE: pair age 85.4h > 6h
+2026-12-02 06:37:43 CT | FILTERED | Yoyo (EoRUUP6LbiydkTpnXweCDPpeVstqwAjiMAyKwkxm447u) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:37:43 CT | FILTERED | CNP (AoLahNiSWW4jyiMXfRFStd45f7Fx8xtQrVkKCDm8KfHZ) UNIVERSE: 5m volume $23,073 < $25k (liq $15,303)
+2026-12-02 06:37:43 CT | FILTERED | SI (4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump) UNIVERSE: 5m volume $6,634 < $25k (liq $15,098)
+2026-12-02 06:37:43 CT | FILTERED | Forever (FuebjLJqVYaqjE1HzWrfi3HwUz5oSv2qi8sDNogJEWwz) UNIVERSE: liquidity $12,360 < $15k
+2026-12-02 06:37:43 CT | FILTERED | BUFFETT (CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp) UNIVERSE: pair age 13.3h > 6h
+2026-12-02 06:37:43 CT | FILTERED | TKIT (BLBnoxDChN6qvXKpPihiUV5wQTA9e6M6deYehPAupump) UNIVERSE: liquidity $2,531 < $15k
+2026-12-02 06:37:43 CT | FILTERED | 2027 (J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump) UNIVERSE: liquidity $2,285 < $15k
+2026-12-02 06:37:43 CT | FILTERED | Moohan (Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump) UNIVERSE: liquidity $1,630 < $15k
+2026-12-02 06:37:43 CT | FILTERED | DBRX (YKZ2Hq4yq6DBoQckxfHdWhgyC46FugfF5UiRHzKCvUe) UNIVERSE: liquidity $1,450 < $15k
+2026-12-02 06:37:43 CT | FILTERED | DATI (ZSHMQJ8MCPHDBNYxARMff3vCp7K2KRRvLgaL98C2RjW) UNIVERSE: liquidity $472 < $15k
+2026-12-02 06:37:43 CT | FILTERED | INUX (gZ2qXznB2B7ptkvK6psAem6ty1vNfTrjLgFiRkDpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | Meme (Fz97fZQP86jcrd5qmDLoNxhdUYoNXDzB2FPSkt3Npump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | buffffffet (6RhBbL1fwtnFV87J7Qsv6EXG2irQijrNRriCP8YJpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | NAEST (9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | LMAO (GnbLN2yJ1awLGTMBJiH1H8uUvvSWMjkAHuczwcPZpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | GNB (DYo95Q6F8jAyj9MVtu6tUF7DS34bUF96hZLXMFfKpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | Hold (4wwpWcVhjqMPhujQTwFKaFmjSybj6oRmrN5aqT4kpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | NICE (22T7KFPr8z1To9zPptgTbEUwMj1GaT9UeCWXwU4ipump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | EPEP (9ag8CbvcSkM76gJdFGvueReA8Wtim8ARXMoKcrfepump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | EPEP (5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | FROST (3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws) UNIVERSE: pair age 38.7h > 6h
+2026-12-02 06:37:43 CT | FILTERED | XASS (DPUZgGLiadstAdWNrKbEMEufP5kCoFmUmNUVdhuBpump) UNIVERSE: pair age 18.1h > 6h
+2026-12-02 06:37:43 CT | FILTERED | $ABU (GqMpmK4MehxVNPt67uKnpFC2jgpxPZoKgPgDPJyZpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | Fat cat (4qhQ2mWkPN8viW1d13zAQoXviZMEvRqj59aLC5Nfpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | Tom (EWj7Wd7SCnxe5vckMsXBerfFSGhFZYUaYDoW48YKpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | ELEPHANT (GRLncguhXoodiEVGorDg7Vytmt8gosYAG73hn2Wwpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | ALFRED (DwKY7pZkh7FSYzvCepqrZ2oA5HtKXohUYBd64i7Hpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | Promised (42pFa7skEV9mPXp5Nw47if5y8W9ZPKFN95RzKvNhm9Ug) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | kittylick (HWKuKWnP6sLvYyXNYxreK5VMf5e8JLV8ehs3hWXUpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | CNP (HzyATBoE5CaN7i9jW98bSPArvUuYFEsANbUbrmzLPT27) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | GTA 6 (D7PtcnXPfAQfW7bTsWr35QhMUTaRmzvx9pXBJKzupump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | sol (DBvCN5fLUdmX2ac9K7w66rPw2XCknS5hit8K7GNWpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | APPLE (Fw9A8viryr5JNEHJsfJGr3uFrgsJAV9UV2pvrc2WWBXy) UNIVERSE: pair age 25.1h > 6h
+2026-12-02 06:37:43 CT | FILTERED | Forever (4U51YNVojWAvUqUoCZdjSyKMuJGnTVSuZbzx659kUmzA) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | NVIDIA (J6v3c2E1g2m6iYH2rEQco99cqyhwjs1mkRC4qYYQ9oVf) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | BUTTHOLE (Gbud5pcYcj1vMT6dJc5Hx6KaqezwErkDUQxXpAZaVGkW) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | abondant  (CY5DnwQRfNjNSnAMS4FGf7GY9nKEvJeVHJaLtsoPpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | JOHN (CfkQsET2V2ZQ38tuTvBgYw987NLJHDZrmd7UJVVP9HQW) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | uinhim (Av4uioR6WaZgMun5fpZ5Lk9BHknadxfKfYdEZS2Fpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | Chiw (A6EyG8q7QWTA3zh1YExUyBqhxiaQ6PhAAHLQxi3FUe2q) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | C&P (54sEVGq66SzDVPaQEupyVTjs3CaU2UNWmMFeWLPzg1c9) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | FILTERED | OpenFile (B6HiRPQCtKbaYX5pKigAZrhbugRw5oJEwjzrkTWKJr8M) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:37:43 CT | SIT_OUT  | no coin qualified this cycle (universe pass=0, flagged=0) - staying in cash
+2026-12-02 06:37:43 CT | SCAN     | cycle 231: watchlist=887 pairs=158 passed_universe=0 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.38230283224664
+2026-12-02 06:38:30 CT | FILTERED | Ban (9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump) UNIVERSE: pair age 18429.6h > 6h
+2026-12-02 06:38:30 CT | FILTERED | HYPE (98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g) UNIVERSE: pair age 9646.3h > 6h
+2026-12-02 06:38:33 CT | FILTERED | OpenFile (Fn6SdNSDRnTU32SWQGpcjNtSEF8Z5UKJdm3do9AeokRT) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:38:33 CT | FILTERED | CNP (AoLahNiSWW4jyiMXfRFStd45f7Fx8xtQrVkKCDm8KfHZ) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | FINE (5Qbnbnrcd5r2aGWRh6i7QaqKcqKdCBkfr4PqfeT2pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | GLV (8wvFJ7qXMms9if9mhWT8ntjbADda7WKkxYKNXDespump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | SEALED (Gc6YpEjsfsupJuPDENzJ9Mas6qZAGoca1T7D5k56pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | test (8iBhjWu6srmFruw7jx5CztCh2WXe8nv776WdnoF3ZpPd) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | CHARITYLESS (2yJZdrthL1bMU4Lwd9xaUs3sC9Ux5HPmK6kRbNxrrfkK) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | Alfred (3uhMiWLHNgiZwFE3oezQTpTnCRn6C8q8kN5cXim1pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | $ABU (oJQymHLKaeuWah3LeujQjJNF5TBGLqFjeRZYazJpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | Promised (3t4fkrRCco1Q3hnSfqHRQFtrKL6S7bNqMdyc18E5pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | SHREK2.0 (TyAuS42j2XXk83MGHv64eNZXGqPTHHj1hhUTTMapump) UNIVERSE: pair age 15422.8h > 6h
+2026-12-02 06:38:33 CT | FILTERED | FROG (2k3gdJoGyEy6ok2UdQ6789GgLWYqCtER33nUQjtTpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | 100001 (B4U6VFWuzVRtVGpi5goQwdQob2Ap7XLd9n2uUo4Mpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | FOMOCAT (E2fpHtEpeJZ8s5ZfjHZgR131apgmU5WgiS2VkApHpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | GLV (8hYYcF25ukHQwxihMQwrR8ZJpsgVbsRR4uAR8t8Rpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | CLSD (5W2QYCvXF3qw2ymSNVEiyjktg7X4U19uoGb2rpgKtTiQ) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | vrl (8DNvHoqMq7mxrCNSiVizdnjbRu2EfYvW531W4pPJpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | CNP (7zBAJ8AieLVWMQrVPUZ8TidcthXC4imG4rXJJGMURfE8) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | If (4F9btC3tmH7NdJz3ZjBcPCQtriUeeSF4UXiimy2hpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | Tweet (FSKiy4qkWtpVqBTh8HWhx7yfLYQZkrGsCQL2yhyrpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | TECH (AX8oSfDcyFAECCQnrDFmALqbPU9jYw1ab4F4yi5itech) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | SOLCEMBER (AMtZpfqCMCpW618TVfkbSqTTk3cubRCWQY8zqPrEMGYd) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | EC (6LNwCKXiSFQvtAfPucLVNrab1CUUd4FTrU7jr9vEpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | FERSPE (6oxpmMnyP2p4Mua3U75HEUAmAVAAHqgS6B8tuVhDpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | OpenFile (BxDirVwtV4kJTUrRSRtrVDjQxMd7t1qs7Ut2st9hqiN4) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | USMS (FFSgpBFw27WmfJLEgnfTKLc8LDfzijtaQQkQfDufpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | SELFISH (4fwZwEuSzjQ5UAZ3qfv2YzhVpPFv44K6ZuCSjo5qdXKg) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | FROG (8gVqzUA8sq5cYVQWRFtDwtuUbh3yKCAyugC434Szpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | JUMP (CmKr7w8m83hWSMxSgnr6LCspoZoov2JkLqWm8vv1pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | JUMP (DXFwSTCSskqZdnFVdBzKqaTp1i74B2dFh9oNPqTApump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | FILTERED | Promised (EtovfpVphW4aNewgDQg88fzoycHXkgvm5KeMSf9spump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:38:33 CT | SIT_OUT  | no coin qualified this cycle (universe pass=0, flagged=0) - staying in cash
+2026-12-02 06:38:33 CT | SCAN     | cycle 232: watchlist=917 pairs=187 passed_universe=0 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.41589821599116
+2026-12-02 06:39:20 CT | FILTERED | VIDA (K2G3dBx7yaYgTHsXVUrxN8zhF6mrnbpMiBna5m3pump) UNIVERSE: pair age 6.0h > 6h
+2026-12-02 06:39:21 CT | FILTERED | BUFFET (em5dkrtNWJ1tr8GXF1pVCqj7DCL8q5zyrbUA2rQrG9J) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:39:22 CT | FILTERED | Warren (NS3eyzxnfLkYaMAzaPEQUorn4mp7GApo3C3AJbbWAJC) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:39:22 CT | FILTERED | 小蚂蚁 (PJv3BDtTq8KaS7Tdpja6TVCPEQFekNKJiSQ3QZ5itq6) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:39:23 CT | FILTERED | OpenFile (mz8Z8mcL9CbpiVNMW5q2uuMb4woZpq7jEiRX3qepump) UNIVERSE: liquidity $12,542 < $15k
+2026-12-02 06:39:23 CT | FILTERED | Jellykit (Sznpgw1jKMmgfaXUbJCzrVkQ4BnorfsAJR9qboaCnKN) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | MK (BUS8GHqmVjmYACnLQvAGURoPY9vct82FNSTaFDPmpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | GRANNY (EABaGuR4nyXxvBM1EXqU3UtRLfSnSxS5CKhDzMVxpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | Kindness (7jwomjn8RTE5J9jjNF1JyuWcbREFFfq5vic1E2NLRbbk) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | PXCHILL (6kW7obkFupBc3fNMNczLydmKTZQrgZAGfsPZEYoppump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | OBSERVE (3VEETdNypNiNRvhEG3mU6ngaBzjRsdfzcNb8idGnpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | FROG (9ptpWK5J582wdyyymJssbj4KoPB47DnhD5MwvVAnpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | JOHN (25rvavuhKXJUsR4iB1sNiWYCX8hQtv35eL8aYUWA4Q9b) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | SNOOPY (251F7dCdGhbUkuGMCC94EiNkTNL49KWPVQ4j9YSCpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | GIBMAS (EzERfB9BJmsAQwRNDzXuCs7rYhMPWBctsUnU26GApump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | GLV (3oS2V5akduw9QLE1pREMyyoWsasDu9bckSPXqeZ1pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | Grinch (35HJ9YYvzCd3TscxhM8waRXjv782bnKKgLqQCW9Apump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | FILTERED | buffet (7xH5jnsegtzPKsMZJr6nZETpEtT61kJCsE4VNAxM2zmt) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:39:23 CT | SIT_OUT  | no coin qualified this cycle (universe pass=0, flagged=0) - staying in cash
+2026-12-02 06:39:23 CT | SCAN     | cycle 233: watchlist=940 pairs=200 passed_universe=0 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.41589821599116
+2026-12-02 06:40:03 CT | FILTERED | ANSEM (9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump) UNIVERSE: pair age 4047.6h > 6h
+2026-12-02 06:40:05 CT | FILTERED | GTA6 (F93mvd5Rq5qGmXegVaFqNDbHnP1hTsLRG6J2Jah8JERj) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:40:05 CT | FILTERED | Warren (F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4) UNIVERSE: pair age 13.4h > 6h
+2026-12-02 06:40:05 CT | FILTERED | DIGS (9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump) UNIVERSE: pair age 840.1h > 6h
+2026-12-02 06:40:06 CT | FILTERED | Bepin (HMtpjaQTdTzMqU5PDRZnpM3VnbTEJfwGGyTBU6Nf6Cfx) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:40:06 CT | FILTERED | green cat (Cmn41VKWqwiZaPmLNGt6hyfJpP8V861wRmRYxhTCyWr6) UNIVERSE: 5m volume $1,889 < $25k (liq $31,000)
+2026-12-02 06:40:06 CT | FILTERED | FINE (AKGjHSVebi5A2BgRmX2xi1cTvvAGLrW9sQPHHDbzpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | DOGE PAID (8KaAiasrkMw3J2USKaU5PiDzeLLjbVr3xpwBwNGopump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | LEEP (3maCxAG2SHV724Fzgk4RzXyfZ6NREUULVcnJDjQ3eiS8) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | CNP (BpBUpRpfA4EXPR6ME2pbV6V1g7uqP36152EP3d2AyGae) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | GTA 7 VII (ifKLizN66YgaBS6GdmjFvfeaxpHvJaFbTuzUyDypump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | jellykitc (EK857iqHpyD4SoSiMp4XxPMNFnWUwQci6wTaecabpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | FROG (6uK34cESwhDkNjcZLbxXrxG1Jj6jfhaAcJwvrMocpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | Dictator (BwjMkstKaMrHTsY2RZYcgbDWkZMPQjaKJnoAJWAdKTVz) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | SHAKI (8XGhBYtC31BUHTDMdeDRXHchbcUhtgALgwmxrFN9pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | BEL-0 (E4BNGkGuCAz27ibPCLwfnMzAheYngtuK36BNUnr519Sr) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | OpenFile (He3i82MsSaBSb3RrXzpuK4HxRh3ZKYJge3iddstheac4) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | Ninette  (9EaXwakU452UXWFQRNAitPx5H5hU7DmnhoCGZ6fMpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | GLV (7DNzHakYmrtYyfbCnkMdzV46C8q7N4hkoTKzoSvrpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | Mello (DLVhRTs8U2pmqeunNtdR4xKvyy6Nc3vja6thqTb8CgR8) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | FILTERED | TOM (AFuy4NisRkV2sF6TLD4U5VPDoQdGjorDLRSQ98kRpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:40:06 CT | SIT_OUT  | no coin qualified this cycle (universe pass=0, flagged=0) - staying in cash
+2026-12-02 06:40:06 CT | SCAN     | cycle 234: watchlist=961 pairs=225 passed_universe=0 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.36291482033717
+2026-12-02 06:41:03 CT | FILTERED | Warren (3L5E1N8e7dLRhmzf9Wg1cWTWLgK3GRiEeYgv7dBFex9n) UNIVERSE: 5m volume $3,788 < $25k (liq $29,792)
+2026-12-02 06:41:05 CT | FILTERED | OBSERVE (BRpgqmmwAinpXEvP1d27G4RUpFVzNSVPqeVWTh6syoPT) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:41:05 CT | FILTERED | Bepin (BG3awEReR9B8TXw5Uqz8d8417pCZ8XUfvYvN2JpETDaT) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | SNOOPY (Dkk1Zp9pmo4XPgmprUAizoodBrcXBbzBfGP3WynNpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | wind (G9QcR8zhXTcjGGrHrPUXGDECKsjFjmWJBXUcVms8pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | APPLE (CbvLfvRikYr38ZgzHysUN3M7Yfc65xH9uQbCijjkmFMu) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | whoops (69AAuW42RzTRGtWq8RVuHGtiWU8ggJV56sddg9zZxy7a) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | $SLJK (8Akn9TbGYxp8NbdfeX1KeVztLm2tJGwBXPED63aqpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | FROG (4agWWQPhC871bt9nCFvbWbfRgsnKqJo8MkWqWtUwpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | MISA (G8LYeDNA8WtZiMddDpk31jFRgcnecoMsWziwiPBapump) UNIVERSE: pair age 12138.8h > 6h
+2026-12-02 06:41:05 CT | FILTERED | RSI (3DQMqwPTmeZ3QetcV7yNGujYR9Hmqs8VE9FFXMtDpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | OPENFILE (5e6WzSDibTuYk1wVv37azaH2EgCnkAZ5agPqEq4BA9i) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | $LA BEAST (3yLuLK4ywCJh8KcuMtrrPdgxfEGPfc7yU53o7aGApump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | $MFRG (8Z2q6K8oHJTmRy4aezrqsHzLHHi9BMrqnpuK57s1pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | BOB (AutEpwViYGHZgZbrtJx1aT2DpPePohYeXMjRTNcqpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | FIVO (Gj4vWL3a52Dt2FTnWXrDAAMSMoiAGtggYgcXA6VRpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | RSI (D7U1rvTbk5AVDVmJV9oxeEAYgoQzVUaapNCSYMn7pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | Bob (8dj7DMwoGRqexwPqWuzBfyaBDrK61x8t21sbhETe4AvU) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | 9-5 (Gb5cEwWnp43QokCYvjHcCisaCJpyGDgJYyr4X8NLpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | FILTERED | att (CAESjimcYHHvPewFQMaBEW1Uq1j6y1cAwEUytWSTpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:41:05 CT | SIT_OUT  | no coin qualified this cycle (universe pass=0, flagged=0) - staying in cash
+2026-12-02 06:41:05 CT | SCAN     | cycle 235: watchlist=977 pairs=238 passed_universe=0 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.36291482033717
+2026-12-02 06:42:01 CT | FILTERED | buffet (2AKnuorW4EvoyepNReuzbvT4BrPvMkmXcSXVSyMrKGVz) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:42:03 CT | FILTERED | 7PAY (CUvTnwqXsBNLfYzth6VzYtvzmcppFEAmJXgRAmxv1U4X) UNIVERSE: 5m volume $4,461 < $25k (liq $33,202)
+2026-12-02 06:42:03 CT | FILTERED | FOMO (PDYwfUTaXx6NME3MBHcjN9a14oHGatrkXCfYdu4rJtE) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | MONY (7bJNJa9s92Js4WadMYVB4n8y1HMBu4BFv2tgigDUpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | BIBBLOOP (9tyuaCtcV5wijJb3i8TkJ21tvkHiSK4EQLNBeACokjzn) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | CKIT (4TGQcbzcXphAc7XDaHpX9sJyZXJ35Kc6ikonkapsEj11) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | FINE (7ccjT1iXZo6ZCkyd7dWQkqsNYmZvDS1o1fRi9j6gpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | sol (BvzwRcZK5ZExPQnbgvJaWgwxmGxXzPLSd4WsQSwBpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | Mello (HxFyC5VL4CbsnWpcuuXGx9CT4gVkM3MmuC5VZ2r9pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | GEMMA (4MkKLQqijouPmCRGFHRo3syopNV4qADPWJNL7by6a3bq) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | ch (EQQHvFELN5qUh2DgV8QCRR4o1RqMtbyxXkYsdgJpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | Santa (FQ2Wn7E2Z2EMYxtRJeqHN9Hyp7UeYhKijZK2ZGZwpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | CNP (ELCarUnnaNv6FYpRTQJnw6e7CjaaUQSbCTe16RoKfejt) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | JUMP (F31Uci6tT88igKcjheLZzgEE6LCFMxus12FGzdXvpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | STASHLY (7wxVDo8v6uZHPtZJBAMepURDTmK3cKJZtfRU81rwpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | FIGHT (4HUJ7UgMM5TmXqoRWztSBiZj3q7ySGB2Hy3Aunbxpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | MICKEY (DsihR1vMfvZDjJ7L2psbBxvDfJqJAchBg6j8wrq3pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | 灭建国 (Hyy4cd1cSAnCULoRg66Tec4HkoXo7HUhvjf347jScRaY) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | FILTERED | Yoyo (CZLotYhGytmSJNMdh2bhnqYWjsGfMxUmp3w9DrRAPSrQ) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:42:03 CT | SIT_OUT  | no coin qualified this cycle (universe pass=0, flagged=0) - staying in cash
+2026-12-02 06:42:03 CT | SCAN     | cycle 236: watchlist=1007 pairs=264 passed_universe=0 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.3331313641991
+2026-12-02 06:43:03 CT | FILTERED | Bepin (9q5epRbf34kD1ek5MSrxZ6sWRwkyds3Gpvh8ijMrHvdM) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:43:03 CT | FILTERED | Buffett (Exc6dVdoVtdkNZC5YF6fvuWB8gubz5kVQMc81DTbzZhX) UNIVERSE: 5m volume $2,798 < $25k (liq $31,014)
+2026-12-02 06:43:04 CT | FILTERED | Optimus (1cWVsC1eiwiyfYDkuogU6sEEc9YvHqFH6QvDegDN3d4) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | OBSERVE (BRpgqmmwAinpXEvP1d27G4RUpFVzNSVPqeVWTh6syoPT) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | $BBLNET (FYxVVGV7mGfcwwvpjhrtfCZ8JKnAPx1RPB1xF3XLpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | BEC (5yWkBPjTLrYbFyWHTdm4nqJSCKimkYAAhXDUtuRtbjeX) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | DOOB (BToAoEBXHUWhBjq7sDQaHsTFwPXck4SbNW4crN9Npump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | EPEP (HkaWAYkThysZJGsJF13hLG9ys8F2VU35xWzfYFtLpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | ดุบ่ (GcYdF9H8GnUBbMqD9ZStFzniygsHKwF37miozybAv1w6) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | FIGHT (Co59EVXw1xL9L6ssWGMZTVgBG2pKs7KLb7PY2mVzpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | BBC (BPW3dNLex355snJpptJ2v6jf32KveQ9kqcZh4Wo6pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | Jellykit (8rxv5RbbLoUC1WucENepzGug59UmW897gPjQUEHadrVi) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | YOU (A7UWKuXqUN7h1Vbn3JARobCF4vkQZWsKXhuxS7x5pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | RICK (GrwrEvNA8rtwvWpgVsbQgKAeLsrLkAdp68ArA1wXpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | #yanan (9yJd3SsMpzr6vDdk5a9qiacfMm6Ji3UKp4VSmrzapump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | ดุบ่ (WTqbHNegLxEo6PPZWNcC31y5MGrG3iEUynQdStsB7qR) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | FILTERED | HIGHER (3xVM4V9hYAcpERmRpMHmhodskW7BH37GrgT1U8Repump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:04 CT | SIT_OUT  | no coin qualified this cycle (universe pass=1, flagged=0) - staying in cash
+2026-12-02 06:43:04 CT | SCAN     | cycle 237: watchlist=1022 pairs=271 passed_universe=1 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.3331313641991
+2026-12-02 06:43:54 CT | FILTERED | Jellykit (LM6gU8hv2PCtk6HDsnJx4v3jBgCH9hLeJ1JSL9ffqcF) UNIVERSE: 5m volume $3,620 < $25k (liq $84,100)
+2026-12-02 06:43:55 CT | FILTERED | Buffett (G8UwcRU4tHDvzFyhrLJEZ63hAWtcujuQ1WMTCUCoasGe) UNIVERSE: 5m volume $3,700 < $25k (liq $31,551)
+2026-12-02 06:43:55 CT | FILTERED | BPROP (7Eeq12NqvPjt7Xxm5d9jXQPHCLFEAnrMVS5zNVbvSTNK) UNIVERSE: liquidity $14,997 < $15k
+2026-12-02 06:43:55 CT | FILTERED | Bepin (HMtpjaQTdTzMqU5PDRZnpM3VnbTEJfwGGyTBU6Nf6Cfx) UNIVERSE: liquidity $10 < $15k
+2026-12-02 06:43:55 CT | FILTERED | yanansnip (ESktbJyR79uCvbupSyMqSJoawPGqX1GT91BgdpUqpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | CatBoy (DREn7kSk2jnzwxphkD3JfCUnMXBWm2PRnSQVG8DCpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | YOU (5K86CGyHrxfbua5tLmbLic8k8a3arMkZqZm4Brohpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | $ABU (9pPhYBLZq3NQwLsjkYGa3dxAamv5Tf9gfvfAEoakpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | WEIRDCAT (FPK99ha5sJT9A4oMVh5PPG7uTc5AuvizVrUJ7uwwpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | $ABU (GbsX2Ug4D3RVy1rzgvdanNU8ggJpwVTsUPAsosbqpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | $——$ (3wWrRK8wKdbTwRqCLz38uTtLZGisSCv2fD8D1cdupump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | DOOYET (DNDpu6W4GfGu94RNJuhRCJmY1HWzJbunt8LsWNcApump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | ดุบ่ (AHGmrM2JnUHSAK9KshZyzCnAizktYciJSpd2CezqrX7) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | Jellykit (E3eFHBE989jWDM42iDEayPLTKQLvAz5JAiBcrB2z53q5) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | ISSE (5fugNwryGqP12nVT6roKu2iog5wZBjGCN3dFL42Wpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | Trip  (DsgjRANovapVyLPCLuh4zeGBE9uACVbeq1dvyxYKpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | Hitch (5grPJ4BZM4km3nPYBvLGn9Qm1JVYqmY3AGVc85eXpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | Mememory (HVS2hzCCxK7r2JPVo9nJiUPLnm1RLkJH2h19UUWWpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | SNOOPYMAS (4rcdiw4NKrob6kmM1RF8PfbjaxQxtqgaFFsmo6Yjpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | DUNETE (9N6qLaTzob7bMVJ5AQ6CyN9NQt4h3ehvcNxem6o2pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | FILTERED | $ABU (62gaH14UiWwYEaL4P4wgWMXUMUxMDd35W6Mpvqufpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:43:55 CT | SIT_OUT  | no coin qualified this cycle (universe pass=1, flagged=0) - staying in cash
+2026-12-02 06:43:55 CT | SCAN     | cycle 238: watchlist=1043 pairs=288 passed_universe=1 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.28250060229007
+2026-12-02 06:44:47 CT | FILTERED | ILAUNCH (GztZWx23PuHGV3jvRhLaJGvNcW6n7izpaYg7oeChMngX) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:44:50 CT | FILTERED | Jellykit (LM6gU8hv2PCtk6HDsnJx4v3jBgCH9hLeJ1JSL9ffqcF) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:44:50 CT | FILTERED | SI (4dsXxjLEhgMDWq6BmXZEiakqFHxKPvbdbWrWW7DmfYBW) UNIVERSE: 5m volume $7,110 < $25k (liq $22,031)
+2026-12-02 06:44:51 CT | FILTERED | ดุบ่ (5BdRvNTKDGEmebRRwpw7XqBKH8ngm3s9TnMHgjtgVvJu) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:44:51 CT | FILTERED | YENSAM (9Exxwbewrba3XjaGTd2Lr9PuvioWNk5LteUMd3UVbonk) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | FINE (2DE5UC1imoJadNQeGeTP6kvRQhZZsx2NRcK3hVFgpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | ดุบ่ (Dhcm2QwRb45zzt4swaA7JHZB495vMiHCDGufu1UFpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | YOU (3VG2HsANXt1upwPvgvcJY6PMv89nFMcNnsoEA1aLpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | DOGE PAID (4JXZDyaUe4bhooTHc4apwKLN9siMRxuEVdoNwbnxpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | WEIRDCAT (DmJfqwyy5JxLtuSicksyqWV5xf1EjiDTUo5hbj9spump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | LEAP (Gk7JkFBmA1BcnvBxfwaiMsTGiS7KC45FYzFaoajfEb7g) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | BUFFETT (AkCoaQp6jiSEGGuUjmtxYtaTXtRFxDG96pb25bYFpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | SP (FNypBCxUN9hAc5W4DEhNKRJasLUqyjRVRrKTmEJfpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | Lone (EtZ9AaV1Ua9pyhYboNdQP55Y8foWhfXjyVb411Jpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | $——$ (AmaRei9Y1thDAzrr439pdF1wZo5QjLCPpevL3p7Apump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | Flash (8iFccggHhR8vW1o6XNWLzx8ihAGMWm5nr2TSLDKjpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | Kaiya (C7ndiAYLH9ceaHXdHMRTYd8qdDinzJPDNiWzPk68XGyT) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | beer (55oZD3jeTmYkYLrtnbxjQj5bNTtKbDsC1RRkDThmpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | AIRDROP (28PaC7ZQUQfn4Unsd8nAgCsvh1sWxcJMzkfhMAqqpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | NAEST (CCQEyGSd7umeb4CcpTEaeWWZinqrw8ww9B8imiADpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | JKTN (EpefrE2nRXbeUgk1G71xajheFFiBCnUGNSKC6gHrpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | SI (J8tsBXc98CYJ7WtSpVZMg6WHmPDyL5Xwj6MJUr9n3wxD) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | YOU (5iKziZ2TkwJXSvStSUVi1XnNUwQ2rVnPyvdiP6XRpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | $ABU (67cAgZuoGBEDYia2vE45niNdHzusCRp3rAxrGJuApump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | Warren (nm5zafDe9E8CrGdVQf8x6KFZw1LGvdJXFo2c22epump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | MAG (aDF1UerE5SmyiNWTtGKnatKce5RxnFcyXEWbjfPpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | FILTERED | CatClut (25gnjBgGziyPurLMhUEdWJEuNpmNzSf2f6mHJ6rypump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:44:51 CT | SIT_OUT  | no coin qualified this cycle (universe pass=1, flagged=0) - staying in cash
+2026-12-02 06:44:51 CT | SCAN     | cycle 239: watchlist=1070 pairs=316 passed_universe=1 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.28250060229007
+2026-12-02 06:45:48 CT | FILTERED | DUNETE (DecPH3kfJXf3Cdd9GNBEKegRvDDeNn7JKxkLVrcygnG1) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:45:48 CT | FILTERED | PARK (7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5) UNIVERSE: pair age 1847.9h > 6h
+2026-12-02 06:45:48 CT | FILTERED | SANTA (9idVKqe2GaPScJiqQLnPyBMpgPGHkfVMVtjzuSNX39ti) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:45:48 CT | FILTERED | Fiona (4Eu4PqigcT8GQfS4SeYrUQqAvGf5iVzJSaBGVo5f5fUg) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | unc (FuSbBGQTHsfaoHBLgKxxB77uEk8GnW5gU4PWQsxCxvgc) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | MCL (36bAHRfEYoPDrHSXECSb1U87YtzL4BfD5X8gzwUFpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | $ABU (3NReBz1uvhibYvSec4bVvLqaJDVkKCS1Axhz5uTvpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | DERP (CLDyfa2x9XxHajSuafeKw5qcFzDaEv66iuHw55hMpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | Potatoes (DxU2fYjeeKi3SiiXgbH8Eiuy2WrsEWsKx5tyEyCApump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | PUMP (D7gjp4xNd7ScMeyP3ouR5HjcT8sg58KHfEh9YFnopump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | vrl (8cN4Bzmcsq5CxjJz9SMng9pJGyVoh6MXRpczMaN5pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | DICE (4oorsK8VqXeDvm2f3Yg9XTvTF7HdaQVDfq14M8sGpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | WEIRDCAT (3CP2WHuuBK9H938M15pDYh9BTVcFMaWZxFkzgGq4pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | BUFFETT (BCpXvVLP5DxzBKMa2inChDhBL1c6vJDM2GaUYWgppump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | Jellykit (2Xzpqq4dkEnmNJwDdSEzwWCTeG2FgBqbAmWE4djGYpnX) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | CKIT (9rgXB3whE2Rd4a877JzNe3rVyTJ2mXd1Z6ecLsJrx9HU) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | LEAPP (6L9CnXtFVHPfq3E65Vf3yPRRrNH35onq7haB85rzA9jo) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | OBSERVE (GPXdmuGbh6T7SYzoUkK59Q5KjKz3SjbWNdp9kNsGpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | MEMEGEN (Dz9HmdTJaSFm8My4kDGVvKs8iZQvgGNxSXuJyUQupump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | FOTRON (DWsU28ZTWtv1mp3KuJHDRd7xdjFraBaNQpSbFxKTpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | USMS (BNPBYgTjTW4VoNUcGJwcoTWJtYpgqQGyuYR7x9SJpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | YOU (EAMQsyo9vZnCQDEfChB8fSQ6sJ3i2HkE4kceXMEjpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | CHARITYLESS (9pbWidCNiXvMKiYLtMHdeipVmMxR5Hsh4NECzYhk1yTj) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | $SLJK (DDoDiNu3zN3iWwsoEpYym7H9wQE7qTa7PCQ7Sf4pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | FILTERED | WRAPPED (Ac8mKCEkimKqbXJYyX2BskCtJcCCt61oKB2fFBCkpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:45:48 CT | SIT_OUT  | no coin qualified this cycle (universe pass=1, flagged=0) - staying in cash
+2026-12-02 06:45:48 CT | SCAN     | cycle 240: watchlist=1093 pairs=337 passed_universe=1 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.29361176920061
+2026-12-02 06:46:41 CT | FILTERED | VIDA (AMxzzCUpVWQ38TZt7BVcohR3RUryBjSF2kReuVzTpump) UNIVERSE: pair age 6.0h > 6h
+2026-12-02 06:46:45 CT | FILTERED | BPROP (7Eeq12NqvPjt7Xxm5d9jXQPHCLFEAnrMVS5zNVbvSTNK) UNIVERSE: 5m volume $15,715 < $25k (liq $15,127)
+2026-12-02 06:46:45 CT | FILTERED | Bepin (9q5epRbf34kD1ek5MSrxZ6sWRwkyds3Gpvh8ijMrHvdM) UNIVERSE: liquidity $5 < $15k
+2026-12-02 06:46:45 CT | FILTERED | UNMASK (CqnHg2Bo2oKrJpcXfFSVLqsvm8Ksn2FNEWTxU475pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | PJ (4Cc3KkGqUEPiBPFr4QLWpaUpHFomHZoNnWjLBjDMxy7Q) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | vrl (2r3TcFYJno2NbofA6t9MfPoKpn1gamgNxTdKKAukpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | GINGO (41TyRv4wr7daz4142x98DMGYNUQUydHr6EdY3FVhpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | CULT (EWWtHwfywLVvgdfkAbtH3hmVupaEwsfwvDvSK8vWpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | trench (BSJ8XdhahvPqZETshbHX5U6cAtYPQ1Nesm1nuqkppump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | PRICELESS (6uL4FndpzXT1BUzfFbvniWvBGafPUd5xFMBZE4Yqpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | WEIRDCAT (9N52tuKbKXZG9yr2psQwZmWjw1VjCrpBXcBfDJjMpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | PERIJOVE (2ZnB2sv5G2XoGm4saxS6oUW3KS3Hv4CUMDdbe4BGDQM3) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | $ABU (8HbPogiLw37Fzm6b77nbuKUw2zVjc3pUdnZ9Trqvpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | $ABU (2GEWR1heg5juKjaDd4Ban1GQrkQM6AU3zYgJ553Bpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | PJ.2.1 (HGbn5Q31n2B9SgZie4KiQspxW2V1qSqLC7JnCNMac5iF) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | GG (G4iNVuBV4xFg7pbG5eVCPqcCTKbn6eyitMtbBbEvbK2q) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | PJ.2.1 (EvnbdZT65P2zU1dWLrWSxiZ615y8bnkSp7YWrnVQpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | Yoyo (DXiywBX4qJEtcGaDJ8i4c5xicG18jtDo33MQxUGdN8R4) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | FINE (5SypVjDZrEpsZBZwnpz6tUwDCZvLR2P8QjWiszbwpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | sol (39eC3N5Vs1EyNatRgi5DE1soLnmbxTrvUZdnJjSZpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | PERIJOVE (Eha6SXWJwb7txWPgwJzvNx3xNtGyiQgHWvvqocFMTUqU) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | BUFFETT (5XrY5ZRedfr3uyuvuS2T6bLiQhkNRjR3tsNYzbi4pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | charity (J1rzwXmsdFb5kwdYdtjpUgXq1qxCnLZDGzk1KY81aVPY) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | SXSN (EKYWgahy5U84zk5eX1mybyQHnagANB5yj3s7gNJzpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | MIAK (DHztzEhnSpJKbC6y7ffuQSyzC4i3HNEAwyxgaLXdpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | RICK (YH5Z3Pu1MTG3o5yxHxjkEc7tsmJoogDEhq7HTnzpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | ARCHER (4Ha329xwdiXKUD7KWFCDyxP91ntRHsxs4tCfGU86Gi2Z) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | LEEP (GbKHKG9L4nY3QjynT7zLJwJxpWc5SLJ2FH1HpUT3473V) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | GG (4VMCqw42jLGC3ZivsE5xDyxgYUMewVBouQDVkrRdpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | trench (CbaUeeYHtY7HeRK2u8KbRouMwb1HarvxLF8ZH9b3pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | $ABU (8trCTHmvNmqNfYpJJURvuWTa2Ep53EsMcMbzqJwCpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | WEIRDCAT (3hTrTM28X7hwXsygyBz6m1JFUELYqSkqQEtiqeWCpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | YOU (9nrScSs7axKEEbVozEpZ2BHhA9d2gShqw2ESibiwpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | NCAT (DUSemT8eCq6YFd5NfxmXp7kxJrvhDNpJXf8yjMcVpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | GG (78TUX7iyyB7BxR29A66vpQvYzm4vRxNX8DtmAzxCpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | FILTERED | Change (5MjCL2Qm2u7e28xDKcKKShZ63KDqxbqYEBnT5dx3pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:46:45 CT | SIT_OUT  | no coin qualified this cycle (universe pass=1, flagged=0) - staying in cash
+2026-12-02 06:46:45 CT | SCAN     | cycle 241: watchlist=1128 pairs=374 passed_universe=1 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.29361176920061
+2026-12-02 06:47:00 CT | HEARTBEAT | alive pid=2263 up 11 min | cycles=241 last_scan=2026-12-02 06:46:45 CT | open=0 cash=$79.36 equity=$79.36 | status=RUNNING | gaps so far=1
+2026-12-02 06:47:43 CT | FLAG     | GTA6 (F93mvd5Rq5qGmXegVaFqNDbHnP1hTsLRG6J2Jah8JERj) SCANNER flagged NEW_PAIR+BUY_RATIO det={'age_min': 9.0, 'vol_spike_x': 'n/a (pair < 15 min old)', 'buy_ratio_m5': 0.749, 'holder_growth_pct': 'n/a (need snapshot 4-20 min old)', 'SMART_MONEY': 'UNAVAILABLE', 'KOL_BUY': 'UNAVAILABLE'} liq=$105,686 v5m=$301,969 h1=34.35% holders=821
+2026-12-02 06:47:43 CT | FILTERED | GTA6 (F93mvd5Rq5qGmXegVaFqNDbHnP1hTsLRG6J2Jah8JERj) RUGCHECK FAIL: dev wallet 99.48% >= 5% det={'dev_pct': 99.484, 'top10_pct': 0.34, 'rugcheck_risks': ['Low Liquidity'], 'insider_network_pct': 0.0, 'lp_locked_pct': 100, 'rugcheck_score_norm': 34}
+2026-12-02 06:47:45 CT | FILTERED | Dubo (6EAeUzQutPYTH3wRPx32fknztp9KLaHeSFqHjpDeXKV5) UNIVERSE: liquidity $11,147 < $15k
+2026-12-02 06:47:45 CT | FILTERED | Eurotemp (Bs58tjCsEUr3Zbr81sMX5JKXxDiXhi6MFbaAY3eomoon) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | SI (4dsXxjLEhgMDWq6BmXZEiakqFHxKPvbdbWrWW7DmfYBW) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | YOU (BF34NZ1LtXgrFtE72wbeF6ATgGJdtKVyY8yRsz8Lpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | Nina (CtVazfG9g1jaToGtutkJbxcKNxhCtedZ4W2FF4KKpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | PJMAXI (Dnzidn9f343q2nZPrkDE2N7NBoExWcdxabix5h92YHJu) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | PJ.2.1 (5ydGDuo13Wo6x4ZZv7caszzPYkKeh24uaxZu5wW2S53j) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | GINGO (CnwSqDHidTyTTF9L3kb53mUt2tgsNXeDHDyX6QsXpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | TOAD (3GvHfv13NtyTNYFXfe1HWBGNGCSF56bQgA5ap1Zzpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | GG (8ikvRRLGG4BGcT7BcZvf6ozLgAA5ax1bm1zuD4R2kZbE) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | MEMEROT (7XCSKGdzqRM4nSjNMkcGtb6NE5oAahi6AnXxqkYZpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | ULTRA (8rib3Lbi9Sxyackc8FU1WMatDcVFVw1xM1VSptZQpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | $——$ (5CorR7gDz5t2RkHwfiBBYsbLwZrsTAgArzaXVCVdpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | Fiona (3T75RDRgyVLyemnvf6dASMyaZHPLr5WV7bjcq5bz9jof) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | TRAINDOG (5W1EC7Z4ArNrq8Uqa2ooygdQcHDnMnXdaWdWLp3cpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | YOU (8BwHfQ6szADqWgJzcjHwfC3YF81F83Uxa1L8oGX2pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | $ABU (9YWBgoYH6tyhveurhURz4PMNPrRpMi5wQ9kjb5Cvpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | WEIRDCAT (GsFfq3LGfqrcRTaTgnQ9FAv4CaMbeJ5FdPYRDjQhpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | 404 (3rYceFj9DRt1zdFxq9VEZUrabpQH7woWWoFZ6J8apump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | SCAN (H4AkUwTU6JyS5thHiCxGSi31v72VZXjT3GaS8vGvpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | PJ.2.1 (EVPtwDXM7EAMY3RDyWowj3GaPWYLbFkoP5fwmRm7n1qN) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | FINE (31HQFPx4KumnnLmkfcyziQa7NAP4hdK1qSL1Yih6pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | wilson (8MbEEcPW52oUsDgCE9j81tuuHZdAgwBwouneTLjYpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | WEIRDCAT (DQ8zAZzSNgnkzdPnCETsSukgaAik1aoaupMC7F6Mpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | FILTERED | RI (8D79NNugd1EHQCbYzDxcejedB6rzTMoiE31gXQvTsQ5b) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:47:45 CT | SIT_OUT  | no coin qualified this cycle (universe pass=2, flagged=1) - staying in cash
+2026-12-02 06:47:45 CT | SCAN     | cycle 242: watchlist=1153 pairs=399 passed_universe=2 flagged=['GTA6'] open=0 cash=$79.36 equity=$79.36 SOL=$72.3092286888467
+2026-12-02 06:48:44 CT | FILTERED | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) SCANNER: only 1 signal(s) ['NEW_PAIR'] (need 2) det={'age_min': 4.9, 'vol_spike_x': 'n/a (pair < 15 min old)', 'buy_ratio_m5': 0.602, 'holder_growth_pct': 'n/a (need snapshot 4-20 min old)', 'SMART_MONEY': 'UNAVAILABLE', 'KOL_BUY': 'UNAVAILABLE'}
+2026-12-02 06:48:44 CT | FILTERED | GTA6 (F93mvd5Rq5qGmXegVaFqNDbHnP1hTsLRG6J2Jah8JERj) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | Dictator (DTWVmLGGZ6aMifE8pv3qH4EENorFT6d5rgBdfAnUpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | Jellykink (9tisEjAmcRdDQVJRwfLs3ZkDQsoNMK92jzC4iQcspump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | speedrun (DBfziPaHtPwpSQ33VC5dtcidxE6awrnYvoWcVDL6pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | Kaiya (91dSaUYGW3jE9B6anrenPZiUnNjhfbGa6vuLUhKsnmwN) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | SEEN (BjzG1kQKc1ShPA6JsUXj3yYFQGJcmxb8gg7dgBy6pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | ARCHER (BV3o2oxsbSWvRHN8Uoy5MLBQujNkrq92QcfApsXi8PKk) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | PERIJOVE (JBBGKDokxdonr76npANcGEN5UXU66gU4SRLgfvnWTY1v) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | OOPS (B7YEKaLJTroWFg7ZygFADev7aNdhNAD8HfRssbPfXL3j) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | WIF (9LtaQ8nNhSsUzfzJtAMQmDX1im2a6UqaonZY7UQLpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | PJ.2.1 (9JmGgPr13twsWyX7h1mRLSG9gHptUuNhveii2q9xMLi1) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | OOPS (8MqqEFPR3ZcVpM9T6KY7hLbuQDjLpbbqnTLjL825SqiW) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | OPYN (FjCDYoVkdRHD4jXkftVCLCscXWQcCxDdUocndgiJpump) UNIVERSE: pair age 13855.5h > 6h
+2026-12-02 06:48:44 CT | FILTERED | OOPS (FXRusfH3nQbDdRQE9cc6NSJVgFH94gRTn8LTi3cEJp3V) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | here (B28JhztcLKAqanSFrmDegbADiQeHKNTDoBpXCwdkpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | WEIRDCAT (9QdxtSg9wd3HFMmyvaxM2t1jJ7bEW7tVxnPVhnhBpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | WIF (NWcWhBTPfxc7qzFNTm2GDqivCSQQ6oeTHUgLWhWHfYs) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | Charm (9yevQQi2jqectKBGhVaKHnL33dfgi23WyZKBogL4pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | 吊图 (CKGQXHLbQY8i2j9CXi2R32mKfAnGYmwubN1opXWJbFqb) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | MGOAT (B1Seohf8CoJqqWaYFVP8e6m5pyuzGC31PdG5SXvpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | $ABU (8Uhw1ovt7r7pSkQcpBt4bBVrEgSxbff6PNDpSLMhpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | speedrun (E28wQ885pJW2Lw6u2oqzLtxeWEE8zGETbp6VUmFDpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | YOU (3NeDAXrcxM4ph4AyG64nJ7nRGkw44FghUptpAS3gpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | MEMER (HfVGf7bEkLoMRk6h1KdrbJ9KJkwMJ5ggSkGeWuCepump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | HOLDPAD (817kakWZQmkL4y1ZwJw77PCvfd9rC9s9fUiQsiazhpad) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | PJ.2.1 (8XquFFdurjsvPW1NALBVutNX6hiRHfByQtQYTrTcHvMJ) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | ULTRA (8xk5bNtcmQwrzmfcVzpjrjcZkPG1jneHp45jA3Agpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | FILTERED | MEMER (5cQWYwEWWoEuPDSVGUKsD2SAPUYiNzNUKoGy5WSgpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:48:44 CT | SIT_OUT  | no coin qualified this cycle (universe pass=2, flagged=0) - staying in cash
+2026-12-02 06:48:44 CT | SCAN     | cycle 243: watchlist=1178 pairs=423 passed_universe=2 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.3092286888467
+2026-12-02 06:49:39 CT | FILTERED | ดุบ่ (5BdRvNTKDGEmebRRwpw7XqBKH8ngm3s9TnMHgjtgVvJu) UNIVERSE: liquidity $38 < $15k
+2026-12-02 06:49:39 CT | FILTERED | OpenFile (Fn6SdNSDRnTU32SWQGpcjNtSEF8Z5UKJdm3do9AeokRT) UNIVERSE: liquidity $9 < $15k
+2026-12-02 06:49:39 CT | FILTERED | MEMER (3oQUVXgJThZzSKbC5kMPc4En4jE6gnokTmYP6Qjxpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:49:39 CT | FILTERED | INUX (CcP3y31k9y8jNxXtjN36667HHVYi7ic4k6RG4TMwpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:49:39 CT | FILTERED | YOU (2gY3R8JXSpTosh5gbvX2S3rWYaaZsgtH8tnRs1i9pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:49:39 CT | FILTERED | NDA9K (84UxvJD2Z7sd4gXUxTHg4kHHZRShHWwkVG5nNNMGm82s) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:49:39 CT | FILTERED | NDA9K (8DQ8hr34V3sAmCqNf62iDiMXwHLQcRQGGHXJ8ykxutXg) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:49:39 CT | FILTERED | NDA9K (3ibmEtzLEScwkCiEaEAJnPJW1bxzCKtVWCEwtTYaQafq) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:49:39 CT | FILTERED | NDA9K (DWVQvAUKdBJHptC7dDB4GqSWneMSqWqdd1yQZKMh8nuR) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:49:39 CT | FILTERED | NDA9K (51k9Jg7ZadsQ7s6CLsQWcdSVgt1nnHpruNAWZLScFuhG) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:49:39 CT | SIT_OUT  | no coin qualified this cycle (universe pass=1, flagged=0) - staying in cash
+2026-12-02 06:49:39 CT | SCAN     | cycle 244: watchlist=1187 pairs=430 passed_universe=1 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.36152086287937
+2026-12-02 06:50:31 CT | FILTERED | ASTWIZ (7KS6t3so5CivgUMsnyWxBdNni5dfgcNb47kHvoHwmoon) UNIVERSE: 5m volume $8,316 < $25k (liq $91,710)
+2026-12-02 06:50:33 CT | FILTERED | Warren (3L5E1N8e7dLRhmzf9Wg1cWTWLgK3GRiEeYgv7dBFex9n) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:50:33 CT | FILTERED | VAMP (29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp) UNIVERSE: 5m volume $7,826 < $25k (liq $25,143)
+2026-12-02 06:50:34 CT | FILTERED | GG (8duo3ym3QrRAu87q7TyzpwTo5vYdu4w4ZwssG4hnpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:50:34 CT | SIT_OUT  | no coin qualified this cycle (universe pass=2, flagged=0) - staying in cash
+2026-12-02 06:50:34 CT | SCAN     | cycle 245: watchlist=1206 pairs=441 passed_universe=2 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.36152086287937
+2026-12-02 06:51:23 CT | FILTERED | Pokémon (Bv6pNPdbz74VipQoL5bXk3b2G3LsUpiGRSuXojfsmdrh) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:51:23 CT | FILTERED | PJ.2.1 (82rX34XP2ab8sDRoDLdArHUKucHK7ChnQU3DbYSwYdYb) UNIVERSE: 5m volume $7,174 < $25k (liq $38,324)
+2026-12-02 06:51:24 CT | FILTERED | CAN (EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump) UNIVERSE: pair age 9.8h > 6h
+2026-12-02 06:51:24 CT | FILTERED | ดุบ่ (5TzbYXYfzaKwzzgq3pEqFfdEwsJMpXJYBkQk1NURqNxi) UNIVERSE: 5m volume $10,994 < $25k (liq $19,345)
+2026-12-02 06:51:24 CT | FILTERED | AMP (td3GymA2xuYdW2J6aENMDmZgJBQTMpsoGfYQsQ5pump) UNIVERSE: liquidity $7,958 < $15k
+2026-12-02 06:51:24 CT | FILTERED | PJ.2.1 (EXM96E1p4JrAoV9PyyicBb1oAJYSEeiedcHk8HNETJt7) UNIVERSE: liquidity $2 < $15k
+2026-12-02 06:51:24 CT | FILTERED | Ms. Rachel (A8NkDunwTAwmRtwuEk7zxuaUU3eL5fCqfamayuqUpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | MEMER (DAGFCm5rH866bzYcG6QW63H9fXuAidaEfrTvEbajpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | REWARD (5YJcWaBb5qNDKyMvNx9jXNksm7B9a9UWXHwKt4FKpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | FOTRON (8cy1NmU1yg5LTkav3ZyGWzp482fsPBnxA74SQ668pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | YOU (8P2Mku4iidARUX3ABEiFLFUY2Ygz99hGAV5x7gEpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | elon (GmyfUj7FkTLE7nxecagqRDThDkwq2EmscL5rWojr4W1Z) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | $COPE (CqD9KYuZUELyMdz5WNWrc6YjnQDdtGsDtuyoQABDpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | $ABU (EGovaepnYmBfBKijtBpBbEEipPnGL5oTbDamVQ7Tpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | COVID19 (DCDfCYRnJBGAkG8XkzU35GhRMMPkmUvXrfyoEbXSpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | YOU (8Dqqe6iwRKgVFGdf2BEWhCA2xYEtgH6N88dv715fpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | TDD (CtfCTPMgSoVvMkB7AaLAmoY3BHnoErGH6LKua3kmpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | CI (6BAU4oRqkN9CcfmHhkWeBpC9mzS4fmAhQutt2KWbpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | MATRIXSH (2RJHtjWpMuXP1sGumwoJbwfyZBpicMMywinGhYKQpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | Yui (AqzSV88ZeHXHH5xDZcYPjx41otQH76x1q2XU3nrZpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | MEMER (Cpc2GXBcuqK2yHMcUPgcY2wCeorrCoXUuATXdQfWpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | trench (SbdyNeoo9KhGp3EwCaSBu7WAAoMzxmMbiFUHQHepump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | Error (AAqY1q9F7Zi3DwNY3AYVisLHC39UXnmoVeYgPHs9pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | RI (F9vf43Auk3pvb6UJg8UpTxqu6AWktoNrZcJTMdhCrDwf) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | DOORCAT (D5iDVKh3Cdt7y7wBmWQnwC68VyZvgy1DqAiUvRsfpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | PJ.2.1 (AQeUDzw1tuAnJiDnR31KiwfpwfZWdNVbEHR4Mwr3pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | speedrun (3yLgJkUwZycn3v44WC7yTzLw53L68kAnPf26yKH6pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | PERIJOVE (J2HAhopXQgWndHKrZjCgg2vq7BYnPjxrPvjGQzmd91fh) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | MDT (2XpXjsDgWZ69z5tMqgzeU9kuyHSCriXsYMyWjnxHpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | OFCAT (8oWP4eyuHz5T9JEMh1k7LysepRzpT6X72TqWJCYrpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | LMAO (9gEYTnoaiEDy91V8eTifcrpdRfdvdUojLgntsxjypump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | charity (2kurE6Gosx3jF2xk6i7kj7RVkfzTbaCGCiAcGqxYgZZn) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | charity (5kMwFVQHa9MnUCBegCLCkqcBcJhcMe3xVoYimeGCfB96) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | charity (DGnBzDuwn5voCdLzUC9adgiYG6n6LWRA1WRLEKUZUPcF) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | FILTERED | MEMER (9GX7NUAnmytvR7T6EY6gmC1x64nHdLc1FcfxiHiRpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:51:24 CT | SIT_OUT  | no coin qualified this cycle (universe pass=2, flagged=0) - staying in cash
+2026-12-02 06:51:24 CT | SCAN     | cycle 246: watchlist=1230 pairs=467 passed_universe=2 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.33595056824939
+2026-12-02 06:52:15 CT | FILTERED | Warren (NS3eyzxnfLkYaMAzaPEQUorn4mp7GApo3C3AJbbWAJC) SCANNER: only 1 signal(s) ['NEW_PAIR'] (need 2) det={'age_min': 43.7, 'vol_spike_x': 1.05, 'buy_ratio_m5': 0.611, 'holder_growth_pct': 'n/a (need snapshot 4-20 min old)', 'SMART_MONEY': 'UNAVAILABLE', 'KOL_BUY': 'UNAVAILABLE'}
+2026-12-02 06:52:18 CT | FILTERED | GANG (HCYz7zVJp1Aufgy2aQvKq1E6Mu9nP5ixSCwrtPqm8wPu) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:52:18 CT | FILTERED | PJ.2.1 (82rX34XP2ab8sDRoDLdArHUKucHK7ChnQU3DbYSwYdYb) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:52:20 CT | FILTERED | HR (8cFXbph2GEtq9CmrEfvp8St9FWTd5ocvffjBMUF7o6vV) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | CR (8ef3oQ4u3QMKBU6NU3HKD6qDiPuZPnRw9YwEyPwyffQy) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | REWARD (9JCdeE6Vmaqn7fZ5vJ3bJqVuDMHarZ9XkFV6ZpdWMtHi) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | Buffet (NRLvEB1jEo2BESYhprbK9pRs1Bhyt7xUnB8kNyCpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | CHARITY (13XURqE3k9mr9J3r3MyHBhFXMpnn9h1GiUDT9N1pACWz) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | mayhem (C2ZvxH2EYvt27Uk41W6zuBJbQ8ST5NGAzpXyaPhVpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | higher (7CH6k2gnSHeN3fzpTSxbGxXYYTMLU5zS7LZSnW9qpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | BUFFETT (23EzkD1BXD9z7xMDwBPhn7qiZdUDBnwRjYbP2h5wpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | $ABU (Eaf8bgeKomxvCam7EZ8BDWdVBWzADZ4LRqEA3FQxpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | Apple (RbPDCzJJZQQxtxpjBQvj6wqgFqJvr79upD3vdyNpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | Bouncemarket (G4jkLgnezP7fAZhStUEwtDhGaayiuFiEPRu593fpXfcY) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | ch (EmkF4pehpPCRn3xg8WWkUYzEAVkue7hqyb435kd6pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | PJ.2.1 og (5AEaRqGUG5WUwf9uN78kzpqB4AU25HECN7rGEBd4uX69) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | HOLDERS (EvuFpmPewTb2tHmafbTtm9AjobfNWGBaqD1R5kMfU64i) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | LARPCOIN (Er87peSGQ3FVwW8MZewcCdokLW4p6dnRTXP7cZpUpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | HOLDERS (DFGcTEwUeh2RKXjLwffGtWqRWWrga27gEztDhRETpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | CashCat (7Z65gjUq4xfEU2nWbGTiwxRBvyRCKevvp79uyJQjuaEH) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | Apple (HkZUCesqNUhxKnUdNhBJn1RXsCXuukug1cHXJHDNpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | YOU (4minsSzDkCsxa97jqqoBBaTQx1tufDV6xWWXvFTjpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | GOOPER (GuFRUGKnEruUeeGimxQ8beyW9vq6AANobwHhLngDpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | RI (4BDNJRAr4mKMdXdkRsZLkWCNbxMUTc2MxHsCwxSSpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | FILTERED | Sol (JpbHxcLCPc31kTAoe8akV5dzfN9WUFVHhdPRMmgpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:52:20 CT | SIT_OUT  | no coin qualified this cycle (universe pass=3, flagged=0) - staying in cash
+2026-12-02 06:52:20 CT | SCAN     | cycle 247: watchlist=1257 pairs=495 passed_universe=3 flagged=[] open=0 cash=$79.36 equity=$79.36 SOL=$72.33595056824939
+2026-12-02 06:53:08 CT | FILTERED | PJ.2.1 (4rdbVEqZCQW2W9p9gCGZxNjxqH1nrcur8MSpKEViCnLq) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:53:09 CT | FILTERED | ดุบ่ (5TzbYXYfzaKwzzgq3pEqFfdEwsJMpXJYBkQk1NURqNxi) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:53:09 CT | FLAG     | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) SCANNER flagged NEW_PAIR+HOLDER_GROWTH det={'age_min': 9.3, 'vol_spike_x': 'n/a (pair < 15 min old)', 'buy_ratio_m5': 0.603, 'holder_growth_pct': 26.01, 'SMART_MONEY': 'UNAVAILABLE', 'KOL_BUY': 'UNAVAILABLE'} liq=$17,939 v5m=$147,632 h1=96.81% holders=843
+2026-12-02 06:53:09 CT | ENTER    | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) part 1/2 size=$7.93 (20% of equity $79.36 split 2) fill=$8.3638313e-05 slip=1.69% (jupiter) fee=$0.01 | signals=NEW_PAIR+HOLDER_GROWTH | rug=PASS dev=0.0% top10=4.66% LP=100% sellsim_rt_loss=2.7% | liq=$17,939 holders=843 | https://dexscreener.com/solana/bcxrdd8zrjv1qvghrfjbenlstu6yy6h7tnjewfqougkw
+2026-12-02 06:53:09 CT | FILTERED | Datacat (96ZHRNdzexgjAWYqtUUdWQgt5kEZE6DBsxYvucD17vcg) UNIVERSE: liquidity $8,843 < $15k
+2026-12-02 06:53:09 CT | FILTERED | Jellykit (DbUonbD4X4NqgD2F54wFe1SoEz1TZMNEnMjgS8Ej7mpQ) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | Warren (NS3eyzxnfLkYaMAzaPEQUorn4mp7GApo3C3AJbbWAJC) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | cCat (74sCB7zz7BFH2vEMuod11rMcNKiEBcp1JFXJ2y7qpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | YOU (GMK71uhgcznc4CSQgTVsXdJVKDGx1r2mV7z2uhSNpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | RR (78NnSxpzfnW5Ga2DUpeVer349h4JmL5TyF2Eve6Z2cFq) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | RI (8TSbzHB7CmB7NPZqKBGK18LfSozYDFbzqxv2KuLcpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | CI (H4xqSbSHwCwVrn6oCA9SbjU2GwRUggWQtkNQhSicaHHX) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | BetOnBlak (jA7Jw5tu2B2TdG27dgjL18DK8E7ZkCuvp4ouS9mpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | coin (22Wn8ZJid8g8RCnFytohhhWuxeCvb72ViPMvWgTdpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | lptp (Cyk8NbakLkozMAx376X6hsRvEhxoAxpvLBoPVrxpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | cCat (XQZwceLvwBChMHCitYLG1dewPR71vC76Qc7Sn3CTJtb) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | test (F7czggnXh5mnA1mjE9unGjoTW6h8c9V6jiEH6WtApump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | MONY (9gnTDQ3WS4b4Yqn7Rd2WKNkh3tAGzvGvg4MJzRKDpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | INUX (7UM6Zhe7zP3vtbKcVsP3dAEgSwFedU9AXCZTTLNmpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | RR (DTpah89gJNjcADxqR2DKgWnmJZTZx6zKgGn5XWDU6Swd) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | REWARDKUN (Ahjzyg2Z3SGg7KrcNBq2mK4cv2q1hBAWbzkb3vWSf5id) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | RI (1wT29rUJ5YsceyF8A6KZGzfYpNzBv5K4JzDq8dJpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED |  $DUKE (4BA11KQwuuWzu8nkzHmDjFXtodbStTBnoxDpaW2qpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | $loading (93brU2QyKG4WjJSXw96hZzdnYXRZtBNswPeGLndmpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | $ABU (9QzezKxpMhpob2nr2tPTjscarkHMPGKsDXmM6QBPpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | CashCat (3EmtRmUByDRmW6raPS49XMV8FRj54oHEf8d1nYdDpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | RR (BsBDmrrhDWhrqd3DX31xuSsHNedDJVKtU26XuAExeK5p) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | RI (28PaZahjwQ7mXVhLaErRqoXgQV7PKmEr45emiedqpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | LUCKY (GGiXC3rqHB6DcFrqDUgGF736zuNzyVBBrCM2ZLZpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | RR (HSR8n2rVFop2BiCmi655x4dmaPDXajoB27wnF1gipump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | RRR (EVzovyrvhtQWk7Y6SA7cdnPrJ5mQwMwCmsFYSuszJkts) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | GINGO (HDutpC9uPAi3MRQ69XQyxXUy3KHVepgC5NGa3LZ8pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | YOU (7Z3qvoeLf9aQvgrdhjZK3TpfCRMmDyf3eCxqnyYEpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | RI (2tbgRSEJKiQavhgu8yeQAAWrNQoo3yjLiMDiapbupump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | FILTERED | VYTH (75u6p9JDd8HJ2twBKrF4GNC2Fpc7G2v9gWqnNiaTFcdL) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:09 CT | SCAN     | cycle 248: watchlist=1290 pairs=519 passed_universe=1 flagged=['ดุบ่'] open=1 cash=$71.42 equity=$79.36 SOL=$72.3050665049847
+2026-12-02 06:53:25 CT | ENTER    | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) part 2/2 size=$7.93 fill=$6.5778225e-05 slip=0.08% (jupiter) | total cost=$15.87 avg entry=$7.3640841e-05 cash=$63.47
+2026-12-02 06:53:53 CT | FILTERED | Warren (ofAj6gnRjCdtbrVPXK3mrE23pJKbNQpQAkwnXy3HNwa) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:53:53 CT | FILTERED | OKDT (HeBo5DDZs5c2KnAoseZxCWDUbnAQAQtHBpre2ZRkhGfE) UNIVERSE: pair age 6.0h > 6h
+2026-12-02 06:53:54 CT | FILTERED | GTA6 (FaeyHib1f4KVhaS2AKd22paEEqWFDhEpBtPzHjei8oiN) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:53:57 CT | FILTERED | charity (8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump) UNIVERSE: pair age 17.1h > 6h
+2026-12-02 06:53:57 CT | FILTERED | TOASTbull (7x7fhixQTAYbo7ExpRFNHncGnxzTArxdHspcGQGppump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | Apple (CVyoeuiKk1BpGLMpnA3GtihT94pChvtbQxP6A13epump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | RI (28PagH68KU6AN6bkwViMhjmGaLPiKTdmycv5E2JZpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | charity (F6pUWNgANDw67g6sL76w9CnLSVktuYrxyqVaequ3y42S) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | Eth (Hf8ud64NB5JjCaA7LLzHBpVyAx8kmBShX21xz1NBpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | $ABU (6NZy4CwgFvaBvYRUfPtES7FUSWkajnbBTvtem5vSpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | breast (2NXw1SeJ2zF9TV97FV76ZAcGASZLhfbTnPWscRxGQ4VG) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | charity (3W3fDMnyDgUP1KBNcaSUaWUdcvDtwLxr75fQiBcBzJK6) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | REWARD (8D3BZuDN5vcAFsR6NjSs8UN2arJSLVt17bdCCdZ8CA6Q) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | YOU (F1azqiVxzpGypLfedhNTcRmnVrprcrRFcBEQNE8cpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | franky (5Tq2NhrUeHoR9FefF5AUawX35RvqsRDUCKqqWKp1pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | FIGHT (4WubENiJHbRCQgggAPmvA6NgpsJW4PnWqSzkbJHhpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | HALH (ByV8Y4MR3LvjqFPtxwGWfyoNwz4X69oSE9VMZeawpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | breast (A3aSUkCXfcB7DzmuhbUeYQntXTqkX2Qs8NWqhQPJFGTB) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | $——$ (D6mswTd3JCLxtJbL5zMaXeGk69GfH4wDZ78JGnWzpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | CashCat (GPxuNV1wCgePZngTqEqhuKjDMNHVLWsVAMfsMz487U5y) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | CashCat (H8VoydPyY4x8rFjHv15rKrnifDgx62BMbxTgep8vzUVb) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | NGA (6YVTbURLsczGee3fd6oGq9ZRDQcruVYTvpN7esAwpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | CashCat (BEPUJwZ4cUdWx646JJysgHZgXjioPNEZ8VwbUJd8cn6G) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | $MURK (3y4qasKcGYVd1bHsXZtpMdb7hz4hBQ5S5SXqza5fpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | Hustle (GjUbkbNJvMmoHdogSGsYubResaLgcuCFkffyy1xKpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | YOU (8MWrv6ajiZzzGT58AX2uUBK9mBiHAydtaf8y3dGGpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | USMS (5EF6LDqcpfBguEn7299bKuAty4vHfX8U4f5Qrjxjpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | ElysFom (ALUhMYPubFkt6NV2vs3BCGQsmQfPQHZQRUf2Yv34pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | $ABU (6RUsB1YvZG52aXW7kSsZyWFPjCBjXCVpqiFfnvqNpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | Barron (GBxu9TRE19mYiHErWeT4CqNmqnRt6bR9LHDnbQm1pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | INUU (CYSrELKGqrdjKMkrbvPVWX6XXCouNTJELYnLHGoGvCZ7) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | Inu (FRQRmnrDRenDekHwhx9Xhro3s71YQNaZdLUPd3LWpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | $LA BEAST (AsFXCtLvTsahDSRHGQVcubsb6NDTbA3EdPVEpNQ5pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | FILTERED | Inu (BfwLnYZJkmFz8nU5GByRnY3jc8AW2betDmSeRDBuRQiy) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:53:57 CT | SCAN     | cycle 249: watchlist=1321 pairs=555 passed_universe=0 flagged=[] open=1 cash=$63.47 equity=$80.20 SOL=$72.3050665049847
+2026-12-02 06:54:12 CT | EXIT     | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) reason=HARD_STOP -27.0% sold=2.155e+05 tok (ALL) fill=$5.7528438e-05 (jupiter) proceeds=$12.39 legPnL=$-3.48 (-21.9%) cash=$75.86
+2026-12-02 06:54:12 CT | CLOSED   | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) total PnL=$-3.50 (-22.1%) held 1.1 min | W/L 1/2 | cash=$75.86 equity=$75.86
+2026-12-02 06:54:53 CT | FILTERED | 巴菲特 (B6Ur4dGGT53ozckFFQRHgZpv4MXxX6kcXY3viQv1x7GL) UNIVERSE: 5m volume $6,488 < $25k (liq $31,218)
+2026-12-02 06:54:53 CT | FILTERED | BPROP (7Eeq12NqvPjt7Xxm5d9jXQPHCLFEAnrMVS5zNVbvSTNK) SCANNER: only 1 signal(s) ['NEW_PAIR'] (need 2) det={'age_min': 12.8, 'vol_spike_x': 'n/a (pair < 15 min old)', 'buy_ratio_m5': 0.615, 'holder_growth_pct': 'n/a (need snapshot 4-20 min old)', 'SMART_MONEY': 'UNAVAILABLE', 'KOL_BUY': 'UNAVAILABLE'}
+2026-12-02 06:54:55 CT | FLAG     | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) SCANNER flagged NEW_PAIR+HOLDER_GROWTH det={'age_min': 11.1, 'vol_spike_x': 'n/a (pair < 15 min old)', 'buy_ratio_m5': 0.622, 'holder_growth_pct': 37.52, 'SMART_MONEY': 'UNAVAILABLE', 'KOL_BUY': 'UNAVAILABLE'} liq=$17,124 v5m=$146,994 h1=102% holders=920
+2026-12-02 06:54:55 CT | ENTER    | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) part 1/2 size=$7.58 (20% of equity $75.86 split 2) fill=$4.7280801e-05 slip=0.09% (jupiter) fee=$0.01 | signals=NEW_PAIR+HOLDER_GROWTH | rug=PASS dev=0.0% top10=6.79% LP=100% sellsim_rt_loss=2.7% | liq=$17,124 holders=920 | https://dexscreener.com/solana/bcxrdd8zrjv1qvghrfjbenlstu6yy6h7tnjewfqougkw
+2026-12-02 06:54:55 CT | FILTERED | ADA (3LYp6ZTxMWAQZjxC8cbAY3KRXAz4DDYx8X5M9g1mpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | $BWIZ (GuM9ax1gqem9RJQCt3ZqdkQCP2MoGY2rSJYVLwtPpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | XXX (9rghPti7P6U1ezmUBwBojYzaGH6ShR6KzsoZBE2dpump) UNIVERSE: pair age 13892.2h > 6h
+2026-12-02 06:54:55 CT | FILTERED | LUCKY (DLfnciwX9cG8SngRsz2jmqKkgS6VXQFSsvfYaEEtpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | DC (DfJUzzrT2EqRiHj9ro95BQcXqJSe32fsJUXQpvdmpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | YOU (uEseG2uogmxRsLC4NgTy68Ns3TXJuNcXSjG8shipump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | GrenCAT (EejRVq8aSWhBrqvs5T25f4XmFxjvgYKkwqj3acTapump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | YOU (QD3FJHfvB8GWvdkc8Awhsq5UmQCQWMpN6u9rg4bpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | DOOYET (BhgNiBdAPUimjyVbQCFss9h7PQ88R4f9oS5BeV5spump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | uinhim (6R6my7sxur1bHoALGgW9VS5gP8n9KmC9ptyp7rxMpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | Lone (7r6HjHq2sM1cJ2mmRGQxfbPpwuFNcecqUUQqRjeGpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | DS (FFBDYBd5DRiLsnccsVsQBCcLjFnU1TbaMtRGzkTdpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | SELFISH (DYghocyAazunyfT4mkyDCgfoh7uoWZnbopuqzn5nrNvE) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | Buffet (FkYDx2TN6TfuAxtMV2tX1xSSemeaEW6WCPPyQaFXpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | $——$ (3YC4jwTpF5xx8MHLDmqZCGFXxe32a1eLRXts8igTpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | FIGHT (Ho4chyvybeXJ4QTupMU2EAm4LMxZWSG3AmfG8pCjpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | FIONA (H9EQdnXMqGhiAgcXqfNDgG4jQa6bt7UmqaGQto4dpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | BUFFER (irTtQyQnvrBaUeta9TXyuNgX9UGzXWGVpavjSQBpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | DS (4y7dXW4ocKkCjAxJNP5VkEWVQbscjxeDjd6heJ4Tpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | notremoved (FcHBKUXRpY7A9kT6UtuF99YdDX4fTQoCxakEoYmJZYGr) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | FILTERED | Bob (jhZCbgRwoLLgJWgzrgtsEjHHBmbVAz7ZvTeMy7t3bY8) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:54:55 CT | SCAN     | cycle 250: watchlist=1336 pairs=567 passed_universe=2 flagged=['ดุบ่'] open=1 cash=$68.27 equity=$75.86 SOL=$72.32012032664893
+2026-12-02 06:55:10 CT | ENTER    | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) part 2/2 size=$7.58 fill=$4.7762139e-05 slip=0.09% (jupiter) | total cost=$15.17 avg entry=$4.7520251e-05 cash=$60.67
+2026-12-02 06:55:52 CT | FILTERED | RI (DGKqpXHSUC48p2K8y5HKkx6XQMM7a22eseF644A2a4bc) UNIVERSE: 5m volume $17,014 < $25k (liq $29,015)
+2026-12-02 06:55:52 CT | FILTERED | AMP (G1RF6fubrcKAFytccpa56bzTSZ1wsfnE4PdMEqRN6HDg) UNIVERSE: liquidity $10,889 < $15k
+2026-12-02 06:55:52 CT | FILTERED | SANTA (9idVKqe2GaPScJiqQLnPyBMpgPGHkfVMVtjzuSNX39ti) UNIVERSE: liquidity $10 < $15k
+2026-12-02 06:55:52 CT | FILTERED | PJ.2.1 (82rX34XP2ab8sDRoDLdArHUKucHK7ChnQU3DbYSwYdYb) UNIVERSE: liquidity $4 < $15k
+2026-12-02 06:55:52 CT | FILTERED | dipdip (G6NuLSZYHZxC8Di3f3hhFCWTipUmNjQHSbMfRSCpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | Democat (HVyszYDgGMfCSexwVJJHzkXZb1WSXzhuQpPQstgiRsn1) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | GG (HA1shcmq38ZhKBaTrixsZsJ1ZjFjzCWNLwdy1J8Spump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | YOU (AEE5cyWH9tjbXNdXnkyin7qATbjTD9EGAUvvQdcJpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | GETPAID (HvXrQGn14j7M7EKAAEfV8BWxhWbw6SD1ZPcoedxopump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | LUCKY (3fS9pyJCoCuT8DbYKUSd63bajY8ENuPHu7My8CLUpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | TOAD (GMx5etNKgHTH5oKRxfcxnyQKXTWnaLLY6wTfEiiqpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | Shib (5jp4CvTVPMkg7dhUWxHvYtxWBSqodnqE6uX8HZXEpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | DS (EqMdLKiFZHhDxe6fxutECWuw6pPmwt3rBayeLfjcpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | CHINMAI (7W1nskM6rdwDSgp1qsuqr1o83zdUnj6btyfCoMFXpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | test (HzbbxN5h6hjk3GpJR3mSrtbCSkvu4UNgJMWSVoB1FrVp) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | YOU (EEoy1p4V3ioD4Frm3k6xXrVkEyUA5kg22VUjaDdpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | HI (AFDXWwJmTSp2B4FbS3rW8WWezzTkooZUNC5WGHEJ2kY4) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | BBS (5SozNXznEfZVRx1CcKuT6gVwxMexMpWZYHNKx6mSpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | Inu (EHMXReK8XMdVm6aTnyvwtRhyLTyDtRWmGWE7YBHSq5Bt) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | DS (7ZiLSG8gh5FhquCA3U2Uo69AQKvQaAKnUQF5Qs59pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | CashCat (EjXSUmny6wCSxqhzFtCVwjNDsbL5rbad9VPd7vfdDLDf) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | RR (CCWkQFJJiFPdBwWzuXW513xcF8jET69FzvvL5YR8pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | PUMP (6hvz5WzXQKA2tN33Ah7NyCsZ7kBRwKaWATRXdSa3pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | NIHAO (JcBoez78bTiKmLb4rU4bX6ALBrpYrsGHSwAV685iVNk) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | YOU (BkzsDH4Kj2fSoGCQsn7NxqrH6goDJCAe7ngxXLNzpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | DICE (Dpn4srpPnC3NhSmNQehGqRYKLF8McGKvRSwMzneVpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | MOONZAP (479WcxULp1AR8bQEeoMu1QRwBhVEnyNkZJv3Yk5fpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | FILTERED | FIGHT (A5brvhKnQknsC18K6pnuN91haLRy5gkkrLRPC6Jgpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:55:52 CT | SCAN     | cycle 251: watchlist=1369 pairs=594 passed_universe=1 flagged=[] open=1 cash=$60.67 equity=$76.69 SOL=$72.32012032664893
+2026-12-02 06:56:48 CT | FILTERED | KNOB (BUuJeACbFwX8yUVRVgjHyRMwr7CzRvhpPjbJW596jaS3) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | Bonk (GFm8Z2hjez4nBynEFD9h7wApLYTUpL5xjwLdXM4MRKwF) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | WARRENCOIN (EfRXBpDp3bhNFvsdfJz7rrcU4ccMwmbxSQVXNtYrb6xU) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | Warren (ofAj6gnRjCdtbrVPXK3mrE23pJKbNQpQAkwnXy3HNwa) UNIVERSE: 5m volume $15,002 < $25k (liq $32,137,937)
+2026-12-02 06:56:48 CT | FILTERED | VIDA (4dCwM7CVvdZ8guRFiTHMwjj2aaKMrSbWBXaxuCrS8Cbp) UNIVERSE: 5m volume $0 < $25k (liq $32,128,260)
+2026-12-02 06:56:48 CT | FILTERED | OTF (HxqDGeAftcM37LaKZJiVyYFyWgF7ziT8aey2HDFwiPTt) UNIVERSE: 5m volume $6 < $25k (liq $32,128,251)
+2026-12-02 06:56:48 CT | FILTERED | mɔ (8UbauGBin7DpHMGjmsKCdQwNaHFy58fjwjJi8yoB1wuE) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | XDC (ARjbrv4LY7CVNXTDxoTuH1uNGBs3t8CFGEjWnexnrwed) UNIVERSE: 5m volume $0 < $25k (liq $14,774,797)
+2026-12-02 06:56:48 CT | FILTERED | NIGHT (8HLg3WuTVFoQkkAoHY3hoqrixb2LdZnEuJyFfpqCLEJj) UNIVERSE: 5m volume $0 < $25k (liq $14,724,158)
+2026-12-02 06:56:48 CT | FILTERED | Warren (A1AferP14TcqvusxBQu5hSGKBJifeNAdSBzZZV6qcSqo) UNIVERSE: 5m volume $0 < $25k (liq $14,720,642)
+2026-12-02 06:56:48 CT | FILTERED | VIDA (qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump) UNIVERSE: 5m volume $0 < $25k (liq $1,980,866)
+2026-12-02 06:56:48 CT | FILTERED | DHKK (3KeJxenxkzp9QDHVJ8NU1qvCb57mveFU32AunkMMEs7F) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | H100 (5KvnasS1Su9wvTR6JR3XaWkmHbQx27tjzBnZkFQiScpa) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | BUFFETTCOIN (B3xxTg46XRWcoBGTjwPLbkmB9vXPRKn4RZJMCRxuv9oe) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | DOPE (AUiNE3KSky2KD4Mde5sRTxmq58wQ6HHzqKTQoSAcfyjZ) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | SBALL (AZbnAEf4e2wioscRiHve6M6PedJnjiGJBWgsv4qfc6d) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | VIDACOIN (J6vbckoRtPcUizNvWpT2cdtWLBtDz8tiWUnKAshBQaW4) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | OKKZ (HyPQP5EususxT8VnjXNnssx5KpKCj4a8c6KEMhPE1Xdr) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | SI (DHKca9dCdvyjw4AntKPYcA5K7S56bwKo6nn1okKwFe15) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | OSHI (FyUG7tjwjXaGakDwLGA5iuFMvSJSvT5x6e9HAQHh5P4j) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | H100 (psdWGsH9hpuHnQPJRfRRbhb9jVPT8Dh5faqqUss3R9B) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | REY  (Hp8bTcqtbukHHhJgDKCnMfBhzoC1AbxbUxKryLgdbKKG) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | Barkshire (5MvfFmgGUJe9aGn8H6bb3KYvZTm9zr8X1KMZD19qc4Qo) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | CatBoy (H2TkZa3MsjesJSWx7qrXkdgcrBhdh9fGEfqGyg4muECX) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | Warren (H5Vkjdrvopuv5oYFZQoTg2VsZSjcATTEN3npMBnE7xvY) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | ABR (ANEufGzbUe1SSAgVsEDQt5XGd5cFyf1JZbtZYnKve8ni) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | ONE (7KuymKUK3FrYTaLkL9GUjA8iAemgGzhRQGpd8pmCjKMB) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | Warren (CMFzocVYnr2aK8L48Fspr5fCPcbzP7Fx8UNVaVPenKos) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | VIDA (4N5UMkNcdqWqohoXTCgVnGS1R7fZEW8VpCcsFNetZ4sy) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | BCH  (89ymvDebiZKzdjcupDEXRXooHaLmQLbXTHK1JHUsSMq2) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | DOPE (56ksnKJorCZSxCBRm87spfpuWbPTH4j14GkgHWgka7BH) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | FBC (HiQkRiMWkuhg9NZam11qhs5aJQsx6Pn8ZrSXgqNqKQkN) UNIVERSE: dex 'fluxbeam' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | USAR (13NhkwsHwH4opZmZMn1QZVXX7eApotpmj7DZRTMqpump) UNIVERSE: 5m volume $0 < $25k (liq $717,493)
+2026-12-02 06:56:48 CT | FILTERED | UBTC (GWxRJpSfitFCWnmqpRz5rhZX1svkyTpN5wiNXaTgQn5M) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | OKKZ (Bw7gZxHknTf2sHhGmutgMmBgYrfXzosFL8ApLSffayE9) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | USFF (nB56adVr9j8AXnfZYeKBQHNdnHveSf5B9JbKk7Npump) UNIVERSE: 5m volume $0 < $25k (liq $420,343)
+2026-12-02 06:56:48 CT | FILTERED | WBR (m39bJuJRx15oQXiaSqTDbf3YcTZwkrLSXFTHNNGpump) UNIVERSE: 5m volume $0 < $25k (liq $380,959)
+2026-12-02 06:56:48 CT | FILTERED | SGTD (HaRNnF1NtnERohsU83P8UMDxuCBKAqGsqQudVKRCnRTo) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:48 CT | FILTERED | CBUCKS (DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump) UNIVERSE: pair age 1362.4h > 6h
+2026-12-02 06:56:48 CT | FILTERED | MQX (8XyDEmKfNedwRTkNCeZcmskKqoMh577s9z32n55r6V5w) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:56:48 CT | FILTERED | UGSP (DTXNRqdHFpfQ29dpjGxkFaUFsGsnBHmJbKwM9xreFiNb) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:50 CT | FILTERED | FBC (BZDDSTdFoowsZAGF8tiNZSJWSPn4mz2Cokfkndw9Codz) UNIVERSE: 5m volume $13 < $25k (liq $96,988)
+2026-12-02 06:56:50 CT | FILTERED | OKKB (CZfmwfDTscxfmuTdq52WxqNvfzAPxpdDHJ7KWtu3BYbP) UNIVERSE: dex 'orca' not pump.fun/Raydium/Meteora
+2026-12-02 06:56:50 CT | FILTERED | Kibo (CHTRyf1KrnyvwjY19DZKEcz3Huz5NgBBm8hSKg5yUBvA) UNIVERSE: 5m volume $0 < $25k (liq $45,807)
+2026-12-02 06:56:51 CT | FILTERED | 智能伙伴 (CnRu5wrtk1RZvU9DEWNVkD4Gezs5EnNW2k8qb5XCbKAx) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:56:52 CT | FILTERED | CINU (CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump) UNIVERSE: pair age 134.5h > 6h
+2026-12-02 06:56:53 CT | FILTERED | RI (DGKqpXHSUC48p2K8y5HKkx6XQMM7a22eseF644A2a4bc) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:56:53 CT | FILTERED | UNKNOWN (BJsZ4ARqCGqwPiwYos2E9AkpHGA22Q6k2mgaa6hPQt6G) UNIVERSE: 5m volume $0 < $25k (liq $27,683)
+2026-12-02 06:56:53 CT | FILTERED | BIBBLOOP (Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump) UNIVERSE: pair age 8.3h > 6h
+2026-12-02 06:56:53 CT | FILTERED | GTECH (71CoU7PbaTVvgznGCdyN7CBmneM6JUVoVodpehMUc1QD) UNIVERSE: 5m volume $0 < $25k (liq $25,558)
+2026-12-02 06:56:54 CT | FILTERED | ดุบ่ (3ee9XhES4HTfVeMkRthHYnnvLwpcHaNxKfgdXPxDY9su) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:56:54 CT | FILTERED | Warren (6M5SrjKM2cbr5NGFW7ymFGVwGhLefEVmtePJd71bpump) UNIVERSE: liquidity $14,186 < $15k
+2026-12-02 06:56:54 CT | FILTERED | BUTTHOLE (huHhXbnaDe8fq5YCoGjbr6DMnimx8KFpmKy2Q1RA8QJ) UNIVERSE: liquidity $13,452 < $15k
+2026-12-02 06:56:54 CT | FILTERED | UNKNOWN (7DF2Bnj9C7Z9Dh76brWjHRARRpyG1r71cBw1hS2TdF4s) UNIVERSE: liquidity $12,309 < $15k
+2026-12-02 06:56:54 CT | FILTERED | SI (4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump) UNIVERSE: liquidity $11,117 < $15k
+2026-12-02 06:56:54 CT | FILTERED | Warren (HRPzFNK7FBQKNJqNRL8ERFbUcMR7BjX9f3dY9Ph3i9jo) UNIVERSE: pair age 13.7h > 6h
+2026-12-02 06:56:54 CT | FILTERED | INUMAS (CJgMKV9N5Uajtdb67tSKF4KemUUQAqYeF6kbk8EUpump) UNIVERSE: liquidity $9,105 < $15k
+2026-12-02 06:56:54 CT | FILTERED | BILL (NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump) UNIVERSE: liquidity $7,630 < $15k
+2026-12-02 06:56:54 CT | FILTERED | Social (3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump) UNIVERSE: liquidity $7,482 < $15k
+2026-12-02 06:56:54 CT | FILTERED | pengi (J6h4oTDVNtLDgcGdjg4px2ikt6u1BZ6B4bLjZKEkpump) UNIVERSE: liquidity $7,153 < $15k
+2026-12-02 06:56:54 CT | FILTERED | JELLYKIT (6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump) UNIVERSE: liquidity $5,911 < $15k
+2026-12-02 06:56:54 CT | FILTERED | XRP1000 (BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump) UNIVERSE: pair age 89.1h > 6h
+2026-12-02 06:56:54 CT | FILTERED | Appix0 (7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump) UNIVERSE: pair age 7.4h > 6h
+2026-12-02 06:56:54 CT | FILTERED | BUFFET (8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump) UNIVERSE: pair age 10.0h > 6h
+2026-12-02 06:56:54 CT | FILTERED | MONY (865wvWtorfJdHQNsgJPqb1uhFu2hMUqUigEN9gzYpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | DOOROC (D2ZPpZ8pKb9aAHmsoUbi8Nhvs391eaGHjWkFUmwYpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | GAME (Ajm2Ch9G35a7tJJeSqFtsmDGrjJyDP4AAtaXimJopump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | retardednigge (GMb4t59awLyvRrh7YZeqmmt6Yj8Li2FifQHNiLMapump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | DANIEL (J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump) UNIVERSE: pair age 40.5h > 6h
+2026-12-02 06:56:54 CT | FILTERED | MEMER (2WceMr4FLeaDUPAcHxxD9s7kA2GMqpoBgKoAaPYRFhQz) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | DD (HnUqxfotpmoR86XzUVTn3FhnPLDbjavGYBSHN1ANVV3c) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | $TDD (HNC1ZRDyfW22wniXog2KDhBX9ohoXMiNpjf3TvKdpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | P=NPVerse (54sY2HQoePuCoyQKrt6pJyywMFy87RpATWMrLjifpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | DS (EEZhcChD122cahhRXZP3x63nVbmubFmMK3AibMQJpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | charity (4Wj47HmZ8WM9BrSsFdgopVtquR7N7F9Yb7Y83qvL4rhQ) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | Democat (7qyX8BzrPf6jLA3KsbQvKQJiWANhxnZufFvP3wY8ioTr) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | PJ (28PaisdXc6wJQo2zaTGANR6AYzGUZipCMyFAUoTvpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | charity (CP7bGqs57PUNdv1xMhM3LVJkgjiQCcT4kTrPfDVzJoRf) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | DICE (Am5bmvfxJhgqxRTm1CRncRLK1E6ZZPBe7roTLWy9pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | YOU (DmFsxGQFt1pmvCRd61JutjDapNADjMtzsQAy4Thnpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | LUCKY (C6rEL6CL9u5LN6v5S99kWbSUUM6RSxs4xeGhHbotpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | FILTERED | JELLYKIT (BqfGjoBtYimhQDXbio5D1h1KpDq1H2ERFYwC8Lb8w111) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:56:54 CT | SCAN     | cycle 252: watchlist=1337 pairs=557 passed_universe=1 flagged=[] open=1 cash=$60.67 equity=$80.30 SOL=$72.28962575680049
+2026-12-02 06:57:09 CT | HEARTBEAT | alive pid=2263 up 21 min | cycles=252 last_scan=2026-12-02 06:56:54 CT | open=1 cash=$60.67 equity=$80.30 | status=RUNNING | gaps so far=1
+2026-12-02 06:57:51 CT | FILTERED | ONE (7KuymKUK3FrYTaLkL9GUjA8iAemgGzhRQGpd8pmCjKMB) UNIVERSE: pair age 6.0h > 6h
+2026-12-02 06:57:51 CT | FILTERED | STONK (6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx) UNIVERSE: pair age 2690.1h > 6h
+2026-12-02 06:57:52 CT | FILTERED | CatBoy (7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump) UNIVERSE: pair age 12.7h > 6h
+2026-12-02 06:57:53 CT | FILTERED | Jellykit (As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump) UNIVERSE: 5m volume $9,692 < $25k (liq $90,502)
+2026-12-02 06:57:54 CT | FILTERED | HOGE (FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump) UNIVERSE: pair age 414.0h > 6h
+2026-12-02 06:57:54 CT | FILTERED | XMAS (4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump) UNIVERSE: pair age 327.7h > 6h
+2026-12-02 06:57:54 CT | FLAG     | BPROP (7Eeq12NqvPjt7Xxm5d9jXQPHCLFEAnrMVS5zNVbvSTNK) SCANNER flagged NEW_PAIR+VOLUME_SPIKE det={'age_min': 15.9, 'vol_spike_x': 5.54, 'buy_ratio_m5': 0.615, 'holder_growth_pct': 'n/a (need snapshot 4-20 min old)', 'SMART_MONEY': 'UNAVAILABLE', 'KOL_BUY': 'UNAVAILABLE'} liq=$37,373 v5m=$79,928 h1=752% holders=816
+2026-12-02 06:57:55 CT | FILTERED | BPROP (7Eeq12NqvPjt7Xxm5d9jXQPHCLFEAnrMVS5zNVbvSTNK) NO CHASE: h1 +752% with only -23.7% pullback from 1h high
+2026-12-02 06:57:55 CT | FILTERED | BUFFETT (HCMhmj4w9zKgiVvzz2CjqbjTW3vVM3ZnFpaEkdjPpAY1) UNIVERSE: 5m volume $4,152 < $25k (liq $31,968)
+2026-12-02 06:57:55 CT | FILTERED | INUMAS (9UFwhPvj6TL3xMMDpMUJBppZ5ErRMvfepb2TSHuqrPwe) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:57:55 CT | FILTERED | $XMAS (7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump) UNIVERSE: pair age 308.1h > 6h
+2026-12-02 06:57:55 CT | FILTERED | Cooke (GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump) UNIVERSE: pair age 85.7h > 6h
+2026-12-02 06:57:55 CT | FILTERED | Mirumi (3BRC7ZfRXXfXNFwYkQr1dJCPNZKDRYc4n7KGwrtzpump) UNIVERSE: pair age 8725.6h > 6h
+2026-12-02 06:57:56 CT | FILTERED | Yoyo (EoRUUP6LbiydkTpnXweCDPpeVstqwAjiMAyKwkxm447u) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:57:56 CT | FILTERED | CKIT (Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump) UNIVERSE: liquidity $10,164 < $15k
+2026-12-02 06:57:56 CT | FILTERED | BUFFETT (CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp) UNIVERSE: pair age 13.7h > 6h
+2026-12-02 06:57:56 CT | FILTERED | ILAUNCH (F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM) UNIVERSE: liquidity $3,007 < $15k
+2026-12-02 06:57:56 CT | FILTERED | TKIT (BLBnoxDChN6qvXKpPihiUV5wQTA9e6M6deYehPAupump) UNIVERSE: liquidity $2,503 < $15k
+2026-12-02 06:57:56 CT | FILTERED | JOHN (BtXaHgwgbMNZuiopvmygaJdAe4YqEMR72B2eNCvppump) UNIVERSE: liquidity $2,492 < $15k
+2026-12-02 06:57:56 CT | FILTERED | BEL-0 (2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw) UNIVERSE: liquidity $2,385 < $15k
+2026-12-02 06:57:56 CT | FILTERED | 2027 (J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump) UNIVERSE: liquidity $2,333 < $15k
+2026-12-02 06:57:56 CT | FILTERED | MI (7H21fv86vCKmxKzr44HNV9E5XY61UuBWkdBa8arGpump) UNIVERSE: liquidity $2,123 < $15k
+2026-12-02 06:57:56 CT | FILTERED | EDITOOR (6krwyS3PNgVsi3AbmVHELKX9GiQgq4dvViZ3XPhkpump) UNIVERSE: liquidity $1,796 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Moohan (Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump) UNIVERSE: liquidity $1,780 < $15k
+2026-12-02 06:57:56 CT | FILTERED | DATI (ZSHMQJ8MCPHDBNYxARMff3vCp7K2KRRvLgaL98C2RjW) UNIVERSE: liquidity $158 < $15k
+2026-12-02 06:57:56 CT | FILTERED | ASTWIZ (7KS6t3so5CivgUMsnyWxBdNni5dfgcNb47kHvoHwmoon) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Hold (4wwpWcVhjqMPhujQTwFKaFmjSybj6oRmrN5aqT4kpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | NICE (22T7KFPr8z1To9zPptgTbEUwMj1GaT9UeCWXwU4ipump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | EPEP (9ag8CbvcSkM76gJdFGvueReA8Wtim8ARXMoKcrfepump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | EPEP (5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | $ABU (GqMpmK4MehxVNPt67uKnpFC2jgpxPZoKgPgDPJyZpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Fat cat (4qhQ2mWkPN8viW1d13zAQoXviZMEvRqj59aLC5Nfpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Tom (EWj7Wd7SCnxe5vckMsXBerfFSGhFZYUaYDoW48YKpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | ELEPHANT (GRLncguhXoodiEVGorDg7Vytmt8gosYAG73hn2Wwpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | ALFRED (DwKY7pZkh7FSYzvCepqrZ2oA5HtKXohUYBd64i7Hpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Promised (42pFa7skEV9mPXp5Nw47if5y8W9ZPKFN95RzKvNhm9Ug) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | kittylick (HWKuKWnP6sLvYyXNYxreK5VMf5e8JLV8ehs3hWXUpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | CNP (HzyATBoE5CaN7i9jW98bSPArvUuYFEsANbUbrmzLPT27) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | GTA 6 (D7PtcnXPfAQfW7bTsWr35QhMUTaRmzvx9pXBJKzupump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | sol (DBvCN5fLUdmX2ac9K7w66rPw2XCknS5hit8K7GNWpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Forever (4U51YNVojWAvUqUoCZdjSyKMuJGnTVSuZbzx659kUmzA) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | NVIDIA (J6v3c2E1g2m6iYH2rEQco99cqyhwjs1mkRC4qYYQ9oVf) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | BUTTHOLE (Gbud5pcYcj1vMT6dJc5Hx6KaqezwErkDUQxXpAZaVGkW) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | abondant  (CY5DnwQRfNjNSnAMS4FGf7GY9nKEvJeVHJaLtsoPpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | JOHN (CfkQsET2V2ZQ38tuTvBgYw987NLJHDZrmd7UJVVP9HQW) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | uinhim (Av4uioR6WaZgMun5fpZ5Lk9BHknadxfKfYdEZS2Fpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Chiw (A6EyG8q7QWTA3zh1YExUyBqhxiaQ6PhAAHLQxi3FUe2q) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | C&P (54sEVGq66SzDVPaQEupyVTjs3CaU2UNWmMFeWLPzg1c9) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | OpenFile (B6HiRPQCtKbaYX5pKigAZrhbugRw5oJEwjzrkTWKJr8M) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | LEAP (7gmBFixrKC6URqS44KVQeM5C8ezv1a9RjXccj5FUpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | YOU (y1EG5hsWkr9jmy8QX49Q4b4SQBGCWhRE1avcSiVpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Fastest (8Kq4PzfWZDoFJDhaCUvxni6XNf3qzk589EX7eoWFpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Atika (21BsqbCcBV3fmYaTkfinHPi2ydt66FNed7p6XAkppump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | LOST (83FqQpXzQve3sTzTTdG3qJho9kygn9DeezUiL1MNpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | RI (9NZPWb6gWUXCtg5rcWShFMBngMXkd5DCehg5huZhpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | MEMEWAY (ALgmmYNNoUmv1FZgNhneayi1X5H4m3in1bBTXSEdpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | KURO (ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | encᴗde (39ti8g6CV1hoUiYkyGqVmRpcD4SFHmdmwXJTBdsdcode) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Hanukkah (FcjP3GCZYyWVUgGXtAXP686AG6C8wUpqTY1BZPEopump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | GENNYKIT (GDgQBFNei9BQTN9X8R7XPhPsc4Z4XJojKNGuXzhupump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | FROST (3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws) UNIVERSE: pair age 39.0h > 6h
+2026-12-02 06:57:56 CT | FILTERED | XASS (DPUZgGLiadstAdWNrKbEMEufP5kCoFmUmNUVdhuBpump) UNIVERSE: pair age 18.4h > 6h
+2026-12-02 06:57:56 CT | FILTERED | Elysian (D1UPEevGPKAynMLfZVeG829ws73HsMRzwP1QhLdGpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | DD (2fsw8nAP825bGkjXAKURBjbP4AmsYWzXE8usBVYgpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | DS (8R6fUXwJbZs9tih353rREw4thKxyJ3Lf3jay2E3pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | 9LIVES (3aarVqS6sHMaxjVCoUDMcG77EuH93ptfALZD9fMLpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | B2 (D5XSVtoqrjFePUNvb4WxEQEc5XGhf77zMqvU22Erpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | HOLDERS (TJ6TfuVQ6CGjhPwGsUhxbCnmHfvc85HKMmE7YrXmYMq) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Apple (B4yySpoD5ayHLXgmZ6M8Hc3qXZ9ZgyoX7cQDW5s5pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | LIMITS (FTTJPKDG8qpMcjTQ3rAfy5hdFyiSMEPVkmvsaJkApump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Fast (7EdM4rvpTzAyv9KbA53XbzuQM1yvzeFqW1XHesxbpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | ดุบ่ (Ek6MCYJ7PqQHQdRrLcYnD2Ur1VnERQpjtBBpyB7o9GSs) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Jellykit (4cCaLWkqVkoCFaKEgZX9VGEr741FYBgecwfRmPu7qBWj) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | Social (F1qKM6azUPYPSynr57FBpe43KC1kM8DEAPBTvobQh5Y8) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | SHRINCS (79yfuz57b8zYFpZxTsKkVk5PnsTupKoDNc8WDN511iD7) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | RabbiHip (HBjbWC7r5RxZ3bgJVtAApaGRqpYSy2j6eqFjfC5tpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | $TDD (2Z9LJDrukMMBhatMLX3gMbtmZmPo6n2oavek2daTpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | GAS (FvRtKHV2KqSY1Lt63h98tia8LTZ8W41WLgQs1KRDpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | STENKS (3X4ihQemCnB8kouvSHp4nHDrWKwkzFxoDEX2r4Vvpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | $CAT (AtSMsryKDvoiCuD6VjtPbPVYjGkTGFPnU9HnCrt2pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | $ABU (9XJBEvqax2z4if9SKYX628R8yo76rm8duAyukjVupump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | CHAROC (8FWS9WQGBLftPbotUivhWJPGrJUv31JRF7AHyc45pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | NICK (HJuDyV5EtgMp7Bz8HXyVL5n47TeYuBNY5jkhbAdppump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | FILTERED | TF (7E2gyLgPtmUYQbQD17UscG1JgrJd5fceS5C5225Mpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:57:56 CT | SCAN     | cycle 253: watchlist=1375 pairs=601 passed_universe=1 flagged=['BPROP'] open=1 cash=$60.67 equity=$85.70 SOL=$72.2576832175165
+2026-12-02 06:58:11 CT | EXIT     | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) reason=TP1 2x (x2.24) sold=1.277e+05 tok (40% of orig) fill=$9.6516619e-05 (jupiter) proceeds=$12.31 legPnL=$+6.25 (+102.9%) cash=$72.99
+2026-12-02 06:58:50 CT | FILTERED | Bonk (DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) UNIVERSE: pair age 34510.0h > 6h
+2026-12-02 06:58:53 CT | FILTERED | Jellykit (PuhGsss1RqsCphdjdbi3GWMXzS2g7wZ6NAz5JEg43is) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:58:55 CT | FLAG     | BPROP (7Eeq12NqvPjt7Xxm5d9jXQPHCLFEAnrMVS5zNVbvSTNK) SCANNER flagged NEW_PAIR+VOLUME_SPIKE+HOLDER_GROWTH det={'age_min': 16.9, 'vol_spike_x': 6.09, 'buy_ratio_m5': 0.595, 'holder_growth_pct': 74.09, 'SMART_MONEY': 'UNAVAILABLE', 'KOL_BUY': 'UNAVAILABLE'} liq=$32,791 v5m=$94,170 h1=583% holders=1095
+2026-12-02 06:58:55 CT | FILTERED | BPROP (7Eeq12NqvPjt7Xxm5d9jXQPHCLFEAnrMVS5zNVbvSTNK) ENTRY BLOCKED: <5 min to session end
+2026-12-02 06:58:55 CT | FILTERED | CKIT (4ifesHBRFATeJk5JtNC3PyJVbhQvtvVkS1u1fM3VtWJH) UNIVERSE: 5m volume $1,026 < $25k (liq $31,782)
+2026-12-02 06:58:55 CT | FILTERED | Democat (GheZ9vKTLiSVt7chB63J9jjDaDghSGptVRTzNnpCZdzq) UNIVERSE: 5m volume $5,195 < $25k (liq $30,684)
+2026-12-02 06:58:56 CT | FILTERED | Warren (GYSHHcAvYJuNgUuLW74at4P4TsUtN9bKBo9x6PwUkhXd) UNIVERSE: 5m volume $4,532 < $25k (liq $30,053)
+2026-12-02 06:58:57 CT | FILTERED | Warren (6M5SrjKM2cbr5NGFW7ymFGVwGhLefEVmtePJd71bpump) UNIVERSE: 5m volume $2,937 < $25k (liq $15,117)
+2026-12-02 06:58:57 CT | FILTERED | DUNETE (DecPH3kfJXf3Cdd9GNBEKegRvDDeNn7JKxkLVrcygnG1) UNIVERSE: liquidity $12 < $15k
+2026-12-02 06:58:57 CT | FILTERED | 中文币 (8ZbZerRCWq5FHnghzyXnzoPzuddq9wNKyNkd7aQsBvhp) UNIVERSE: liquidity $9 < $15k
+2026-12-02 06:58:57 CT | FILTERED | REWARD (5zo4CAsZZNcZjgrrMWgoSGaBAC69kLHk6mVGCm42pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | KISL (GfkSRecoaRWJzpgL9MGwWb2TZ1PjyG9Lc5UcpGDLpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | PAIRLESS (J8s2wfWkmWMVTokor771F6ioeyUT1WC8ChS2pMeg19iM) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | TURD (CgeYFMLuKkDwefF8928B6qj7JJnJNC6QaPSUoAuBpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | pairless (5jHNMYqL5c63ab6yxA6ZZ7wFpqGi4EK6ExMghtgvpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | REWARD (EmNhjGkKFX4tEKZjtNPfDNZ75KYm3o9FDBurPCVppump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | kittylick (6WQYYD6fe4H6ufxTWN6ZVD2Q5hh2L23y6QNsuNZJpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | TEST (GDLzUSTuoe6m1bL8Gn5JVCHtiJjr1fa5fh6TRR4Ppump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | HH (GUbfQF95ZSveMibWETutmAs8BMSNWnT2VUF4uyrqYmT3) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | Twinrun (D6VspPTyttSs5BfaADQDhhxHnQusanbSiTnZmaMrpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | $CAT (2zDRTFEbWygzHGc4k8CGxaManWKtnqaW9YAACf3Wpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | pairless (E3zzsorT3NurUHcWYWoQCbeKh6BDQxRtjFMJgp7oeKZ6) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | DS (GehhDpBcWXjyjts2g1xdPfX7GrfUkaDukEhzTw2Qpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | LUCKY (7pv5LT1MEuigxDLrCLfeXVEZgkDhNUzfn4PbUDUHpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | FHC (4mMrUzrjb9WAZEuuFtT1QRxfFTy7PRpvq7H8Nefvpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | BITTY (6imMM778hjirjWAxYPTkwKX12M7TkdgwzDXxDXk1pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | PVPLESS (DgZuuxV2oPpcjZeCd3Hdi5b8peMSvjwdNDEojMpVAV6w) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | GrenCAT (HAtvk46D5QJ25QSAdCZNunWXwXHwtETMvThGent4pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | Kindness (Ga6rhRHnosx7cKuQ8TmELZz9vpbUUQFZugpY3E3fpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | GOAL (Hamm9EKNh1QivsGzyZZzPWbSjmxf67bK9xfxDrnKpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | OpenFile (Jrf3AN8aP2vYM7TZsCgSJsR5vjPjfHBSno8uyXspump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | BUFDAQ (5pYhdpmkHPFZh8NqMS18zavQVM88A5jiPvY2Yjeapump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | test (GNyQXfiJyK3hX5vezy6e1vJHhxCxQKsivjsF1m2QTCbW) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | UNSEEN (3mGmWC4KZTmYkSFtU5DeTnSHCeeq67JRfJeXQcGZpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | FILTERED | Kindness (5CXxvdfosV2in3q8GkSGbFwER8W7ft5UC6VCvp5Rpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 06:58:57 CT | SCAN     | cycle 254: watchlist=1345 pairs=569 passed_universe=1 flagged=['BPROP'] open=1 cash=$72.99 equity=$93.36 SOL=$72.26713640630086
+2026-12-02 06:59:57 CT | FILTERED | BUFFET (em5dkrtNWJ1tr8GXF1pVCqj7DCL8q5zyrbUA2rQrG9J) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 06:59:58 CT | FILTERED | 小蚂蚁 (PJv3BDtTq8KaS7Tdpja6TVCPEQFekNKJiSQ3QZ5itq6) SCANNER: only 1 signal(s) ['NEW_PAIR'] (need 2) det={'age_min': 40.1, 'vol_spike_x': 0.73, 'buy_ratio_m5': 0.658, 'holder_growth_pct': 'n/a (need snapshot 4-20 min old)', 'SMART_MONEY': 'UNAVAILABLE', 'KOL_BUY': 'UNAVAILABLE'}
+2026-12-02 06:59:58 CT | FILTERED | Warren (BHC6ZUM9wVu7szMLfDqw1GzTZiHHTYENADgpkYAJhJho) UNIVERSE: 5m volume $3,606 < $25k (liq $97,129)
+2026-12-02 07:00:01 CT | FILTERED | CKIT (4ifesHBRFATeJk5JtNC3PyJVbhQvtvVkS1u1fM3VtWJH) UNIVERSE: LP unlocked (locked/burned 0%)
+2026-12-02 07:00:01 CT | FLAG     | BPROP (7Eeq12NqvPjt7Xxm5d9jXQPHCLFEAnrMVS5zNVbvSTNK) SCANNER flagged NEW_PAIR+HOLDER_GROWTH det={'age_min': 18.0, 'vol_spike_x': 3.15, 'buy_ratio_m5': 0.608, 'holder_growth_pct': 74.09, 'SMART_MONEY': 'UNAVAILABLE', 'KOL_BUY': 'UNAVAILABLE'} liq=$29,686 v5m=$78,809 h1=454% holders=1095
+2026-12-02 07:00:01 CT | FILTERED | OpenFile (mz8Z8mcL9CbpiVNMW5q2uuMb4woZpq7jEiRX3qepump) UNIVERSE: liquidity $7,944 < $15k
+2026-12-02 07:00:01 CT | FILTERED | PJ.2.1 (4rdbVEqZCQW2W9p9gCGZxNjxqH1nrcur8MSpKEViCnLq) UNIVERSE: liquidity $5 < $15k
+2026-12-02 07:00:01 CT | FILTERED | Warren (GYSHHcAvYJuNgUuLW74at4P4TsUtN9bKBo9x6PwUkhXd) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | GTA6 (FaeyHib1f4KVhaS2AKd22paEEqWFDhEpBtPzHjei8oiN) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | YOU (Vbg17Xvy6wod26BZCk9BvroSXaZEcEbHsk8erMQpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | WUF (6Rd9tgzh2g8yohy4PoMj3hWfW3MCFWYB4DoWEYCXpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | DS (587h9rHMGc6eCWYVk1dUr9g5hWsKJK8EMdLu3ofCpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | PAIRLESSOS (2C4dx4S9kHgGt3x71wj2E53acqnwKpz95TEeeQaUb5GQ) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | pairless (CR4794ub8pbQHdSh9REkg2WrAo57qSywQUxMM8DVpDWy) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | pairless (3vdZwQaCLVE2w1ohAqjSi4JV2jz7bMRPKjQYfNKYAgtT) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | Momo (35qqN8g7CvkCQKyWPmCv9EJRGkHxMFJRDRFbXKShpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | JUMP (C8hdmH7tVd4v5JchrhKxXEfG3NwkWjK5xghn8XATpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | OpenFile (BxDirVwtV4kJTUrRSRtrVDjQxMd7t1qs7Ut2st9hqiN4) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | BANJO (GoPyvtYwLqaLeEB562nRtNFEqfk9kg2gv1mG3Bc4puci) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | Jellykit (r9sPYyN7RY9uBoVH6qqtpAnaJ8Ywib4qbUgSVw8N3L3) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | $ANUCAT (GNFRqvwkMxwnnMcp7XFhWBMZ3UKjpFRwo24D4bgspump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | SI (AnPoS5hMDm4a9tNnezmL7m5dUywsT9rhpJWZv4Yef1QP) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | $MFRG (GoR9WGvTuKRY6R1QHio9aXUhNLNn7hCgnvWA1NB8pump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | FILTERED | LUCKY (3C5RnQ6Qhgn46FSjD7WNTTH2FTMxZLHnaZkhyjsPpump) UNIVERSE: liquidity $0 < $15k
+2026-12-02 07:00:01 CT | SCAN     | cycle 255: watchlist=1346 pairs=569 passed_universe=2 flagged=['BPROP'] open=1 cash=$72.99 equity=$93.37 SOL=$72.26770981849417
+2026-12-02 07:00:16 CT | EXIT     | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) reason=SESSION_END 07:00 CT sold=1.915e+05 tok (ALL) fill=$0.00013512239 (jupiter) proceeds=$25.87 legPnL=$+16.77 (+184.2%) cash=$98.86
+2026-12-02 07:00:16 CT | CLOSED   | ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) total PnL=$+23.00 (+151.6%) held 5.4 min | W/L 2/2 | cash=$98.86 equity=$98.86
+2026-12-02 07:00:16 CT | STATUS   | Session finished. End balance $98.86 (start $70.00), trades=4, W/L 2/2, gaps=1

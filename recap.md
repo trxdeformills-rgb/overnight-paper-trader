@@ -1,51 +1,56 @@
 # Overnight paper-trading recap (SIMULATED - no real trades)
 
-Generated 2026-12-02 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:00:00 CT. Status: **HANDOFF** force-end 2026-12-02T04:30:00 CT
+Generated 2026-12-02 07:00 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:00:00 CT. Status: **FINISHED** 07:00 CT session end
 
 ## Balance
 - Start balance: $70.00
-- End balance (cash): $79.36
-- End equity (incl. any open): $79.36
-- Net P/L: $+9.36 (+13.4%)
-- Peak equity: $79.36 | max drawdown from peak: -10.1%
+- End balance (cash): $98.86
+- End equity (incl. any open): $98.86
+- Net P/L: $+28.86 (+41.2%)
+- Peak equity: $98.86 | max drawdown from peak: -10.1%
 - Drawdown pause triggered: no
 
 ## Trades
-- Total trades (closed positions): 2 | wins 1 / losses 1 | win rate 50%
+- Total trades (closed positions): 4 | wins 2 / losses 2 | win rate 50%
 - Open positions at recap time: 0
-- Best trade: Jellykit (As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump) $+14.00 (+107.1%), exit: LP_PULL/RUG (rugged=False, LP locked 0%)
+- Best trade: ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump) $+23.00 (+151.6%), exit: SESSION_END 07:00 CT
 - Worst trade: LAURA (7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump) $-4.64 (-33.1%), exit: HARD_STOP -32.9%
-- Avg trade P/L: $+4.68; avg hold: n/a
+- Avg trade P/L: $+7.21; avg hold: n/a
 
 ## Top 3 coins by profit
-1. Jellykit (As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump): $+14.00
-2. LAURA (7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump): $-4.64
+1. ดุบ่ (9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump): $+19.49
+2. Jellykit (As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump): $+14.00
+3. LAURA (7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump): $-4.64
 
 ## Exit reasons
-- HARD_STOP: 1
+- HARD_STOP: 2
 - LP_PULL/RUG: 1
+- SESSION_END: 1
 
 ## All trades
 | # | Coin | Entry (CT) | Cost | P/L $ | P/L % | Signals | Final exit |
 |---|---|---|---|---|---|---|---|
 | 1 | LAURA | 2026-12-02 01:04:39 CT | $14.00 | -4.64 | -33.1% | BUY_RATIO+HOLDER_GROWTH | HARD_STOP -32.9% |
 | 2 | Jellykit | 2026-12-02 02:46:26 CT | $13.07 | +14.00 | +107.1% | NEW_PAIR+HOLDER_GROWTH | LP_PULL/RUG (rugged=False, LP locked 0%) |
+| 3 | ดุบ่ | 2026-12-02 06:53:09 CT | $15.87 | -3.50 | -22.1% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -27.0% |
+| 4 | ดุบ่ | 2026-12-02 06:54:55 CT | $15.17 | +23.00 | +151.6% | NEW_PAIR+HOLDER_GROWTH | SESSION_END 07:00 CT |
 
 ## Scanner / filter stats
-- Scan cycles: 229 | unique tokens discovered: 5087 | pair evaluations: 105303 | filter hits: 105286 | errors: 0 | restarts: 0
-- universe_liq: 86304
-- universe_vol: 8087
-- universe_age: 3614
-- universe_dex: 3582
-- universe_lp: 3333
-- scanner_lt2: 310
+- Scan cycles: 255 | unique tokens discovered: 5781 | pair evaluations: 115522 | filter hits: 115497 | errors: 0 | restarts: 1
+- universe_liq: 94464
+- universe_vol: 8645
+- universe_dex: 4396
+- universe_age: 3969
+- universe_lp: 3632
+- scanner_lt2: 331
 - universe_holders: 18
-- rugcheck_fail: 15
+- rugcheck_fail: 16
 - rugcheck_unavailable: 15
-- no_chase: 8
+- no_chase: 9
+- session_end: 2
 
 ## Scan coverage
-- Cycles: 229 | first: 2026-12-02 00:46:09 CT | last: 2026-12-02 04:29:48 CT | heartbeats: 22
+- Cycles: 255 | first: 2026-12-02 00:46:09 CT | last: 2026-12-02 07:00:01 CT | heartbeats: 25
 - Gaps > 5 min: 1, total 106 min uncovered
   - 2026-12-01 23:00:00 CT -> 2026-12-02 00:45:52 CT (105.9 min, bot first ran late (box/supervisor not running at session start))
 
@@ -58,15 +63,15 @@ Generated 2026-12-02 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:0
 - KOL_BUY: UNAVAILABLE - user confirmed no KOL wallet list is coming; signal dropped. Never counted as fired.
 
 ## Data sources (ok / fail calls)
-- jupiter_price: 131 ok / 0 fail 
-- dexscreener_profiles: 229 ok / 0 fail 
-- dexscreener_boosts: 229 ok / 0 fail 
-- geckoterminal: 825 ok / 91 fail - last error: err
-- rugcheck_new_tokens: 229 ok / 0 fail 
-- dexscreener_tokens: 6418 ok / 1 fail - last error: err
-- rugcheck_report: 1966 ok / 15 fail - last error: 400
-- jupiter_quote: 20 ok / 18 fail - last error: 400
-- geckoterminal_ohlcv: 11 ok / 0 fail 
+- jupiter_price: 147 ok / 0 fail 
+- dexscreener_profiles: 255 ok / 0 fail 
+- dexscreener_boosts: 255 ok / 0 fail 
+- geckoterminal: 913 ok / 107 fail - last error: err
+- rugcheck_new_tokens: 255 ok / 0 fail 
+- dexscreener_tokens: 7433 ok / 1 fail - last error: err
+- rugcheck_report: 2140 ok / 15 fail - last error: 400
+- jupiter_quote: 41 ok / 18 fail - last error: 400
+- geckoterminal_ohlcv: 14 ok / 0 fail 
 
 Full log: /home/runner/work/overnight-paper-trader/overnight-paper-trader/trades.log
 State: /home/runner/work/overnight-paper-trader/overnight-paper-trader/state.json
