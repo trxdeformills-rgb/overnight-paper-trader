@@ -1,6 +1,6 @@
 # Overnight paper-trading recap (SIMULATED - no real trades)
 
-Generated 2026-12-03 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:00:00 CT. Status: **HANDOFF** force-end 2026-12-03T04:30:00 CT
+Generated 2026-12-03 07:00 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:00:00 CT. Status: **FINISHED** 07:00 CT session end
 
 ## Balance
 - Start balance: $70.00
@@ -40,13 +40,13 @@ Generated 2026-12-03 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:0
 | 7 | q/acc | 2026-12-03 02:37:08 CT | $25.47 | +7.37 | +28.9% | NEW_PAIR+HOLDER_GROWTH | TIME_STOP 25 min (x1.32) |
 
 ## Scanner / filter stats
-- Scan cycles: 482 | unique tokens discovered: 11317 | pair evaluations: 225567 | filter hits: 225483 | errors: 0 | restarts: 2
-- universe_liq: 187049
-- universe_vol: 14751
-- universe_age: 8391
-- universe_dex: 8031
-- universe_lp: 6700
-- scanner_lt2: 440
+- Scan cycles: 498 | unique tokens discovered: 11785 | pair evaluations: 230592 | filter hits: 230508 | errors: 0 | restarts: 3
+- universe_liq: 190837
+- universe_vol: 15093
+- universe_age: 8736
+- universe_dex: 8512
+- universe_lp: 6768
+- scanner_lt2: 441
 - rugcheck_unavailable: 62
 - universe_holders: 24
 - rugcheck_fail: 24
@@ -54,7 +54,7 @@ Generated 2026-12-03 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:0
 - session_end: 2
 
 ## Scan coverage
-- Cycles: 482 | first: 2026-12-02 00:46:09 CT | last: 2026-12-03 04:30:03 CT | heartbeats: 45
+- Cycles: 498 | first: 2026-12-02 00:46:09 CT | last: 2026-12-03 06:59:56 CT | heartbeats: 47
 - Gaps > 5 min: 1, total 106 min uncovered
   - 2026-12-01 23:00:00 CT -> 2026-12-02 00:45:52 CT (105.9 min, bot first ran late (box/supervisor not running at session start))
 
@@ -67,13 +67,13 @@ Generated 2026-12-03 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:0
 - KOL_BUY: UNAVAILABLE - user confirmed no KOL wallet list is coming; signal dropped. Never counted as fired.
 
 ## Data sources (ok / fail calls)
-- jupiter_price: 271 ok / 0 fail 
-- dexscreener_profiles: 482 ok / 0 fail 
-- dexscreener_boosts: 482 ok / 0 fail 
-- geckoterminal: 1734 ok / 194 fail - last error: err
-- rugcheck_new_tokens: 477 ok / 5 fail - last error: 502
-- dexscreener_tokens: 14911 ok / 1 fail - last error: err
-- rugcheck_report: 3803 ok / 62 fail - last error: 502
+- jupiter_price: 282 ok / 0 fail 
+- dexscreener_profiles: 498 ok / 0 fail 
+- dexscreener_boosts: 498 ok / 0 fail 
+- geckoterminal: 1791 ok / 201 fail - last error: err
+- rugcheck_new_tokens: 493 ok / 5 fail - last error: 502
+- dexscreener_tokens: 15646 ok / 1 fail - last error: err
+- rugcheck_report: 3842 ok / 62 fail - last error: 502
 - jupiter_quote: 72 ok / 18 fail - last error: 400
 - geckoterminal_ohlcv: 15 ok / 0 fail 
 
