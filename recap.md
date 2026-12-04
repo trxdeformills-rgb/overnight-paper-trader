@@ -1,32 +1,32 @@
 # Overnight paper-trading recap (SIMULATED - no real trades)
 
-Generated 2026-12-04 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:00:00 CT. Status: **HANDOFF** force-end 2026-12-04T04:30:00 CT
+Generated 2026-12-04 07:00 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:00:00 CT. Status: **FINISHED** 07:00 CT session end
 
 ## Balance
 - Start balance: $70.00
-- End balance (cash): $180.06
-- End equity (incl. any open): $235.26
-- Net P/L: $+165.26 (+236.1%)
-- Peak equity: $243.86 | max drawdown from peak: -12.4%
+- End balance (cash): $209.20
+- End equity (incl. any open): $209.20
+- Net P/L: $+139.20 (+198.9%)
+- Peak equity: $243.86 | max drawdown from peak: -16.2%
 - Drawdown pause triggered: no
 
 ## Trades
-- Total trades (closed positions): 15 | wins 7 / losses 8 | win rate 47%
-- Open positions at recap time: 1
+- Total trades (closed positions): 20 | wins 9 / losses 11 | win rate 45%
+- Open positions at recap time: 0
 - Best trade: Jesus (4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump) $+60.82 (+225.8%), exit: RUNNER_TRAIL_STOP 25% off peak (x4.06)
-- Worst trade: HI (FHDLdens5Yg4UEK4om7Do9jv3joSJ9NmsvPAD44Npump) $-9.09 (-23.6%), exit: HARD_STOP -20.7%
-- Avg trade P/L: $+7.51; avg hold: n/a
+- Worst trade: COTUS (Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump) $-18.11 (-40.0%), exit: HARD_STOP -39.3%
+- Avg trade P/L: $+6.96; avg hold: n/a
 
 ## Top 3 coins by profit
-1. Jesus (4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump): $+60.82
-2. q/acc (HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump): $+39.50
-3. DCTY (ae9Pkqg1WPT4xZLLYxULj2Ck41a5qQGj2yZiTjQpump): $+19.84
+1. DCTY (ae9Pkqg1WPT4xZLLYxULj2Ck41a5qQGj2yZiTjQpump): $+77.90
+2. Jesus (4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump): $+60.82
+3. q/acc (HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump): $+39.50
 
 ## Exit reasons
-- HARD_STOP: 9
-- TIME_STOP: 3
+- HARD_STOP: 12
+- TIME_STOP: 4
+- SESSION_END: 2
 - LP_PULL/RUG: 1
-- SESSION_END: 1
 - RUNNER_TRAIL_STOP: 1
 
 ## All trades
@@ -47,24 +47,29 @@ Generated 2026-12-04 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:0
 | 13 | DCTY | 2026-12-04 01:07:04 CT | $18.50 | +19.84 | +107.2% | NEW_PAIR+BUY_RATIO | TIME_STOP 25 min (x2.11) |
 | 14 | Banger | 2026-12-04 01:34:05 CT | $40.12 | -8.92 | -22.2% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -19.5% |
 | 15 | HI | 2026-12-04 04:11:57 CT | $38.50 | -9.09 | -23.6% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -20.7% |
+| 16 | DCTY | 2026-12-04 04:04:49 CT | $38.34 | +58.07 | +151.4% | VOLUME_SPIKE+BUY_RATIO | TIME_STOP 25 min (x2.65) |
+| 17 | COTUS | 2026-12-04 05:52:47 CT | $48.13 | -14.22 | -29.5% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -29.8% |
+| 18 | COTUS | 2026-12-04 05:55:48 CT | $45.29 | -18.11 | -40.0% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -39.3% |
+| 19 | MUSK | 2026-12-04 05:57:48 CT | $20.84 | -3.65 | -17.5% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -17.1% |
+| 20 | Suzy | 2026-12-04 06:39:16 CT | $20.47 | +4.51 | +22.0% | NEW_PAIR+HOLDER_GROWTH | SESSION_END 07:00 CT |
 
 ## Scanner / filter stats
-- Scan cycles: 818 | unique tokens discovered: 19111 | pair evaluations: 396790 | filter hits: 396543 | errors: 0 | restarts: 4
-- universe_liq: 329821
-- universe_vol: 26000
-- universe_age: 14583
-- universe_dex: 13785
-- universe_lp: 11563
-- scanner_lt2: 592
-- rugcheck_fail: 65
+- Scan cycles: 908 | unique tokens discovered: 21535 | pair evaluations: 442433 | filter hits: 442155 | errors: 0 | restarts: 5
+- universe_liq: 367218
+- universe_vol: 28957
+- universe_dex: 16382
+- universe_age: 16085
+- universe_lp: 12687
+- scanner_lt2: 617
+- rugcheck_fail: 70
+- universe_holders: 63
 - rugcheck_unavailable: 62
-- universe_holders: 58
 - no_chase: 11
 - session_end: 2
 - executor_reject: 1
 
 ## Scan coverage
-- Cycles: 818 | first: 2026-12-02 00:46:09 CT | last: 2026-12-04 04:29:54 CT | heartbeats: 75
+- Cycles: 908 | first: 2026-12-02 00:46:09 CT | last: 2026-12-04 06:59:49 CT | heartbeats: 85
 - Gaps > 5 min: 1, total 106 min uncovered
   - 2026-12-01 23:00:00 CT -> 2026-12-02 00:45:52 CT (105.9 min, bot first ran late (box/supervisor not running at session start))
 
@@ -77,15 +82,15 @@ Generated 2026-12-04 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:0
 - KOL_BUY: UNAVAILABLE - user confirmed no KOL wallet list is coming; signal dropped. Never counted as fired.
 
 ## Data sources (ok / fail calls)
-- jupiter_price: 455 ok / 0 fail 
-- dexscreener_profiles: 818 ok / 0 fail 
-- dexscreener_boosts: 818 ok / 0 fail 
-- geckoterminal: 2916 ok / 356 fail - last error: err
-- rugcheck_new_tokens: 812 ok / 6 fail - last error: err
-- dexscreener_tokens: 26779 ok / 1 fail - last error: err
-- rugcheck_report: 6462 ok / 62 fail - last error: 502
-- jupiter_quote: 171 ok / 18 fail - last error: 400
-- geckoterminal_ohlcv: 19 ok / 0 fail 
+- jupiter_price: 521 ok / 0 fail 
+- dexscreener_profiles: 908 ok / 0 fail 
+- dexscreener_boosts: 908 ok / 0 fail 
+- geckoterminal: 3237 ok / 395 fail - last error: err
+- rugcheck_new_tokens: 902 ok / 6 fail - last error: err
+- dexscreener_tokens: 31706 ok / 1 fail - last error: err
+- rugcheck_report: 7086 ok / 62 fail - last error: 502
+- jupiter_quote: 212 ok / 18 fail - last error: 400
+- geckoterminal_ohlcv: 20 ok / 0 fail 
 
 Full log: /home/runner/work/overnight-paper-trader/overnight-paper-trader/trades.log
 State: /home/runner/work/overnight-paper-trader/overnight-paper-trader/state.json
