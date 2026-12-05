@@ -1,6 +1,6 @@
 # Overnight paper-trading recap (SIMULATED - no real trades)
 
-Generated 2026-12-05 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:00:00 CT. Status: **HANDOFF** force-end 2026-12-05T04:30:00 CT
+Generated 2026-12-05 07:00 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:00:00 CT. Status: **FINISHED** 07:00 CT session end
 
 ## Balance
 - Start balance: $70.00
@@ -56,22 +56,22 @@ Generated 2026-12-05 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:0
 | 22 | NO | 2026-12-05 02:20:55 CT | $42.18 | +7.28 | +17.2% | NEW_PAIR+HOLDER_GROWTH | TIME_STOP 25 min (x1.21) |
 
 ## Scanner / filter stats
-- Scan cycles: 1161 | unique tokens discovered: 27580 | pair evaluations: 559185 | filter hits: 558877 | errors: 0 | restarts: 6
-- universe_liq: 466252
-- universe_vol: 35764
-- universe_age: 20543
-- universe_dex: 19134
-- universe_lp: 16214
-- scanner_lt2: 717
-- rugcheck_fail: 102
-- universe_holders: 71
+- Scan cycles: 1266 | unique tokens discovered: 30129 | pair evaluations: 603796 | filter hits: 603488 | errors: 0 | restarts: 7
+- universe_liq: 502232
+- universe_vol: 38591
+- universe_age: 22991
+- universe_dex: 21545
+- universe_lp: 17137
+- scanner_lt2: 726
+- rugcheck_fail: 105
+- universe_holders: 80
 - rugcheck_unavailable: 62
-- no_chase: 15
+- no_chase: 16
 - session_end: 2
 - executor_reject: 1
 
 ## Scan coverage
-- Cycles: 1161 | first: 2026-12-02 00:46:09 CT | last: 2026-12-05 04:30:02 CT | heartbeats: 108
+- Cycles: 1266 | first: 2026-12-02 00:46:09 CT | last: 2026-12-05 07:00:44 CT | heartbeats: 119
 - Gaps > 5 min: 1, total 106 min uncovered
   - 2026-12-01 23:00:00 CT -> 2026-12-02 00:45:52 CT (105.9 min, bot first ran late (box/supervisor not running at session start))
 
@@ -84,15 +84,15 @@ Generated 2026-12-05 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:0
 - KOL_BUY: UNAVAILABLE - user confirmed no KOL wallet list is coming; signal dropped. Never counted as fired.
 
 ## Data sources (ok / fail calls)
-- jupiter_price: 652 ok / 0 fail 
-- dexscreener_profiles: 1161 ok / 0 fail 
-- dexscreener_boosts: 1161 ok / 0 fail 
-- geckoterminal: 4128 ok / 516 fail - last error: err
-- rugcheck_new_tokens: 1155 ok / 6 fail - last error: err
-- dexscreener_tokens: 41427 ok / 1 fail - last error: err
-- rugcheck_report: 8971 ok / 62 fail - last error: 502
+- jupiter_price: 715 ok / 0 fail 
+- dexscreener_profiles: 1266 ok / 0 fail 
+- dexscreener_boosts: 1266 ok / 0 fail 
+- geckoterminal: 4510 ok / 554 fail - last error: err
+- rugcheck_new_tokens: 1260 ok / 6 fail - last error: err
+- dexscreener_tokens: 49070 ok / 1 fail - last error: err
+- rugcheck_report: 9462 ok / 62 fail - last error: 502
 - jupiter_quote: 232 ok / 18 fail - last error: 400
-- geckoterminal_ohlcv: 25 ok / 0 fail 
+- geckoterminal_ohlcv: 26 ok / 0 fail 
 
 Full log: /home/runner/work/overnight-paper-trader/overnight-paper-trader/trades.log
 State: /home/runner/work/overnight-paper-trader/overnight-paper-trader/state.json
