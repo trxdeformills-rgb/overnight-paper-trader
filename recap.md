@@ -1,21 +1,21 @@
 # Overnight paper-trading recap (SIMULATED - no real trades)
 
-Generated 2026-12-06 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:00:00 CT. Status: **HANDOFF** force-end 2026-12-06T04:30:00 CT
+Generated 2026-12-06 07:00 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:00:00 CT. Status: **FINISHED** 07:00 CT session end
 
 ## Balance
 - Start balance: $70.00
-- End balance (cash): $210.04
-- End equity (incl. any open): $210.04
-- Net P/L: $+140.04 (+200.1%)
-- Peak equity: $271.87 | max drawdown from peak: -22.7%
+- End balance (cash): $211.17
+- End equity (incl. any open): $211.17
+- Net P/L: $+141.17 (+201.7%)
+- Peak equity: $271.87 | max drawdown from peak: -24.8%
 - Drawdown pause triggered: no
 
 ## Trades
-- Total trades (closed positions): 31 | wins 12 / losses 19 | win rate 39%
+- Total trades (closed positions): 33 | wins 13 / losses 20 | win rate 39%
 - Open positions at recap time: 0
 - Best trade: Jesus (4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump) $+60.82 (+225.8%), exit: RUNNER_TRAIL_STOP 25% off peak (x4.06)
 - Worst trade: COTUS (Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump) $-18.11 (-40.0%), exit: HARD_STOP -39.3%
-- Avg trade P/L: $+4.52; avg hold: n/a
+- Avg trade P/L: $+4.28; avg hold: n/a
 
 ## Top 3 coins by profit
 1. DCTY (ae9Pkqg1WPT4xZLLYxULj2Ck41a5qQGj2yZiTjQpump): $+77.90
@@ -23,9 +23,9 @@ Generated 2026-12-06 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:0
 3. Pinu (GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump): $+46.76
 
 ## Exit reasons
-- HARD_STOP: 20
+- HARD_STOP: 21
 - TIME_STOP: 7
-- SESSION_END: 2
+- SESSION_END: 3
 - LP_PULL/RUG: 1
 - RUNNER_TRAIL_STOP: 1
 
@@ -63,24 +63,26 @@ Generated 2026-12-06 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:0
 | 29 | SI | 2026-12-06 02:48:40 CT | $21.93 | +9.43 | +43.0% | NEW_PAIR+HOLDER_GROWTH | TIME_STOP 25 min (x1.42) |
 | 30 | SI | 2026-12-06 03:50:05 CT | $45.74 | -10.73 | -23.4% | NEW_PAIR+VOLUME_SPIKE | HARD_STOP -19.2% |
 | 31 | SI | 2026-12-06 03:52:40 CT | $43.59 | -7.91 | -18.1% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -16.0% |
+| 32 | Thanos | 2026-12-06 06:29:41 CT | $21.00 | -4.14 | -19.7% | NEW_PAIR+HOLDER_GROWTH | HARD_STOP -19.4% |
+| 33 | Blip | 2026-12-06 06:52:50 CT | $20.59 | +5.26 | +25.6% | NEW_PAIR+HOLDER_GROWTH | SESSION_END 07:00 CT |
 
 ## Scanner / filter stats
-- Scan cycles: 1597 | unique tokens discovered: 36728 | pair evaluations: 761588 | filter hits: 761184 | errors: 0 | restarts: 8
-- universe_liq: 635371
-- universe_vol: 48859
-- universe_age: 28054
-- universe_dex: 26349
-- universe_lp: 21389
-- scanner_lt2: 833
-- rugcheck_fail: 134
-- universe_holders: 114
-- rugcheck_unavailable: 62
+- Scan cycles: 1714 | unique tokens discovered: 39055 | pair evaluations: 815548 | filter hits: 815128 | errors: 0 | restarts: 9
+- universe_liq: 678459
+- universe_vol: 52380
+- universe_dex: 30486
+- universe_age: 30094
+- universe_lp: 22513
+- scanner_lt2: 854
+- rugcheck_fail: 138
+- universe_holders: 117
+- rugcheck_unavailable: 68
 - no_chase: 16
 - session_end: 2
 - executor_reject: 1
 
 ## Scan coverage
-- Cycles: 1597 | first: 2026-12-02 00:46:09 CT | last: 2026-12-06 04:30:07 CT | heartbeats: 148
+- Cycles: 1714 | first: 2026-12-02 00:46:09 CT | last: 2026-12-06 07:00:16 CT | heartbeats: 159
 - Gaps > 5 min: 1, total 106 min uncovered
   - 2026-12-01 23:00:00 CT -> 2026-12-02 00:45:52 CT (105.9 min, bot first ran late (box/supervisor not running at session start))
 
@@ -93,14 +95,14 @@ Generated 2026-12-06 04:30 CT. Session 2026-12-02 00:45:52 CT -> 2026-12-02T07:0
 - KOL_BUY: UNAVAILABLE - user confirmed no KOL wallet list is coming; signal dropped. Never counted as fired.
 
 ## Data sources (ok / fail calls)
-- jupiter_price: 892 ok / 0 fail 
-- dexscreener_profiles: 1597 ok / 0 fail 
-- dexscreener_boosts: 1597 ok / 0 fail 
-- geckoterminal: 5700 ok / 688 fail - last error: err
-- rugcheck_new_tokens: 1591 ok / 6 fail - last error: err
-- dexscreener_tokens: 58338 ok / 1 fail - last error: err
-- rugcheck_report: 11751 ok / 62 fail - last error: 502
-- jupiter_quote: 323 ok / 18 fail - last error: 400
+- jupiter_price: 952 ok / 0 fail 
+- dexscreener_profiles: 1714 ok / 0 fail 
+- dexscreener_boosts: 1714 ok / 0 fail 
+- geckoterminal: 6120 ok / 736 fail - last error: err
+- rugcheck_new_tokens: 1708 ok / 6 fail - last error: err
+- dexscreener_tokens: 63312 ok / 1 fail - last error: err
+- rugcheck_report: 12350 ok / 68 fail - last error: 400
+- jupiter_quote: 343 ok / 18 fail - last error: 400
 - geckoterminal_ohlcv: 26 ok / 0 fail 
 
 Full log: /home/runner/work/overnight-paper-trader/overnight-paper-trader/trades.log
