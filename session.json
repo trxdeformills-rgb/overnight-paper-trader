@@ -1,6 +1,6 @@
 {
-  "session_start_ct": "2026-12-07T23:00:00",
-  "session_end_ct": "2026-12-08T07:00:00",
+  "session_start_ct": "2026-12-08T23:00:00",
+  "session_end_ct": "2026-12-09T07:00:00",
   "min_liq_usd": 15000,
   "start_balance": 70.0,
   "note": "GitHub Actions run; same rules as night 2 ($15k liquidity floor, $70 start, paper only)."
