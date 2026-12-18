@@ -1,6 +1,6 @@
 # Overnight paper-trading recap (SIMULATED - no real trades)
 
-Generated 2026-12-18 04:30 CT. Session 2026-12-15 23:17:04 CT -> 2026-12-16T07:00:00 CT. Status: **HANDOFF** force-end 2026-12-18T04:30:00 CT
+Generated 2026-12-18 07:00 CT. Session 2026-12-15 23:17:04 CT -> 2026-12-16T07:00:00 CT. Status: **FINISHED** 07:00 CT session end
 
 ## Balance
 - Start balance: $70.00
@@ -8,7 +8,7 @@ Generated 2026-12-18 04:30 CT. Session 2026-12-15 23:17:04 CT -> 2026-12-16T07:0
 - End equity (incl. any open): $47.29
 - Net P/L: $-22.71 (-32.4%)
 - Peak equity: $75.77 | max drawdown from peak: -37.6%
-- Drawdown pause triggered: YES - force-end 2026-12-18T04:30:00 CT
+- Drawdown pause triggered: YES - 07:00 CT session end
 
 ## Trades
 - Total trades (closed positions): 5 | wins 1 / losses 4 | win rate 20%
@@ -37,21 +37,21 @@ Generated 2026-12-18 04:30 CT. Session 2026-12-15 23:17:04 CT -> 2026-12-16T07:0
 | 5 | ZERO | 2026-12-16 02:21:53 CT | $20.17 | -19.95 | -98.9% | NEW_PAIR+BUY_RATIO+HOLDER_GROWTH | HARD_STOP -98.7% |
 
 ## Scanner / filter stats
-- Scan cycles: 1277 | unique tokens discovered: 33856 | pair evaluations: 735252 | filter hits: 735207 | errors: 0 | restarts: 4
-- universe_liq: 649271
-- universe_vol: 40981
-- universe_age: 22294
-- universe_lp: 12469
-- universe_dex: 9536
-- scanner_lt2: 282
+- Scan cycles: 1401 | unique tokens discovered: 37357 | pair evaluations: 810258 | filter hits: 810213 | errors: 0 | restarts: 5
+- universe_liq: 712818
+- universe_vol: 46977
+- universe_age: 24330
+- universe_lp: 13486
+- universe_dex: 11942
+- scanner_lt2: 285
 - rugcheck_unavailable: 174
 - dd_pause: 64
-- universe_holders: 58
+- universe_holders: 59
 - rugcheck_fail: 44
 - no_chase: 34
 
 ## Scan coverage
-- Cycles: 1277 | first: 2026-12-15 23:17:16 CT | last: 2026-12-18 04:30:03 CT | heartbeats: 114
+- Cycles: 1401 | first: 2026-12-15 23:17:16 CT | last: 2026-12-18 06:59:54 CT | heartbeats: 126
 - Gaps > 5 min: 1, total 17 min uncovered
   - 2026-12-15 23:00:00 CT -> 2026-12-15 23:17:04 CT (17.1 min, bot first ran late (box/supervisor not running at session start))
 
@@ -64,13 +64,13 @@ Generated 2026-12-18 04:30 CT. Session 2026-12-15 23:17:04 CT -> 2026-12-16T07:0
 - KOL_BUY: UNAVAILABLE - user confirmed no KOL wallet list is coming; signal dropped. Never counted as fired.
 
 ## Data sources (ok / fail calls)
-- jupiter_price: 670 ok / 0 fail 
-- dexscreener_profiles: 1277 ok / 0 fail 
-- dexscreener_boosts: 1277 ok / 0 fail 
-- geckoterminal: 4392 ok / 716 fail - last error: err
-- rugcheck_new_tokens: 1277 ok / 0 fail 
-- dexscreener_tokens: 52922 ok / 0 fail 
-- rugcheck_report: 6707 ok / 174 fail - last error: 400
+- jupiter_price: 739 ok / 0 fail 
+- dexscreener_profiles: 1401 ok / 0 fail 
+- dexscreener_boosts: 1401 ok / 0 fail 
+- geckoterminal: 4800 ok / 804 fail - last error: err
+- rugcheck_new_tokens: 1401 ok / 0 fail 
+- dexscreener_tokens: 59479 ok / 0 fail 
+- rugcheck_report: 7242 ok / 174 fail - last error: 400
 - jupiter_quote: 51 ok / 0 fail 
 - geckoterminal_ohlcv: 72 ok / 0 fail 
 
